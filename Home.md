@@ -14,45 +14,45 @@ Idealerweise sollte bei der Migration alle Aufrufe angepasst werden zu denen die
 | Komp. | Alte API Funktion                 | Neue API Funktion                 |
 |-------|-----------------------------------|-----------------------------------|
 | 🟧 | [[ActivateIO]] | InteractiveObjectActivate |
-| 🟩 | [[AddEntityTypePlaceholder]] | AddEntityTypePlaceholder |
+| 🟩 | AddEntityTypePlaceholder | AddEntityTypePlaceholder |
 | 🟧 | [[AddHotKey]] | AddShortcutEntry |
-| 🟩 | [[AddNamePlaceholder]] | AddNamePlaceholder |
+| 🟩 | AddNamePlaceholder | AddNamePlaceholder |
 | 🟥 | [[AddSaveGameAction]] | Ersetzt durch Event |
-| 🟩 | [[ClearNotes]] | ClearNotes |
+| 🟩 | ClearNotes | ClearNotes |
 | 🟪 | [[Confront]] |  |
-| 🟩 | [[ConvertPlaceholders]] | ConvertPlaceholders |
+| 🟩 | ConvertPlaceholders | ConvertPlaceholders |
 | 🟧 | [[DeactivateIO]] | InteractiveObjectDeactivate |
-| 🟩 | [[EndJob]] | EndJob |
+| 🟩 | EndJob | EndJob |
 | 🟧 | [[EnsureScriptName]] | CreateEntityName |
-| 🟩 | [[FailQuest]] | FailQuest |
-| 🟩 | [[GetDistance]] | GetDistance |
-| 🟨 | [[GetEntitiesOfCategoryInTerritory]] | SearchEntitiesOfCategoryInTerritory |
-| 🟩 | [[GetQuestID]] | GetQuestID |
-| 🟩 | [[Install]] | Install |
+| 🟩 | FailQuest | FailQuest |
+| 🟩 | GetDistance | GetDistance |
+| 🟨 | GetEntitiesOfCategoryInTerritory | SearchEntitiesOfCategoryInTerritory |
+| 🟩 | GetQuestID | GetQuestID |
+| 🟩 | Install | Install |
 | 🟥 | [[InstanceTable]] | table.copy |
 | 🟪 | [[IsLoadscreenVisible]] |  |
-| 🟩 | [[IsValidQuest]] | IsValidQuest |
-| 🟩 | [[JobIsRunning]] | JobIsRunning |
-| 🟨 | [[LocateEntity]] | GetPosition |
-| 🟩 | [[LookAt]] | LookAt |
-| 🟩 | [[Message]] | Message |
-| 🟩 | [[RealTimeGetSecondsPassedSinceGameStart]] | RealTimeGetSecondsPassedSinceGameStart |
+| 🟩 | IsValidQuest | IsValidQuest |
+| 🟩 | JobIsRunning | JobIsRunning |
+| 🟨 | LocateEntity | GetPosition |
+| 🟩 | LookAt | LookAt |
+| 🟩 | Message | Message |
+| 🟩 | RealTimeGetSecondsPassedSinceGameStart | RealTimeGetSecondsPassedSinceGameStart |
 | 🟧 | [[RealTimeWait]] | StartRealTimeDelay |
 | 🟧 | [[RemoveHotKey]] | RemoveShortcutEntry |
-| 🟩 | [[ReplaceEntity]] | ReplaceEntity |
-| 🟩 | [[RestartQuest]] | RestartQuest |
-| 🟩 | [[ResumeJob]] | ResumeJob |
+| 🟩 | ReplaceEntity | ReplaceEntity |
+| 🟩 | RestartQuest | RestartQuest |
+| 🟩 | ResumeJob | ResumeJob |
 | 🟪 | [[Round]] | Scheint zu fehlen, war in 3.0 eigentlich drin |
-| 🟩 | [[SendCart]] | SendCart |
+| 🟩 | SendCart | SendCart |
 | 🟧 | [[StartEventJob]] | StartJobByEventType |
-| 🟩 | [[StartHiResJob]] | StartHiResJob |
-| 🟩 | [[StartJob]] | StartJob |
-| 🟩 | [[StartQuest]] | StartQuest |
-| 🟩 | [[StaticNote]] | StaticNote |
-| 🟩 | [[StopQuest]] | StopQuest |
+| 🟩 | StartHiResJob | StartHiResJob |
+| 🟩 | StartJob | StartJob |
+| 🟩 | StartQuest | StartQuest |
+| 🟩 | StaticNote | StaticNote |
+| 🟩 | StopQuest | StopQuest |
 | 🟥 | [[TraverseTable]] | table.contains |
 | 🟧 | [[ValidatePosition]] | IsValidPosition |
-| 🟩 | [[WinQuest]] | WinQuest |
+| 🟩 | WinQuest | WinQuest |
 |  | [[YieldJob]] | YieldJob |
 |  | [[Debug]] |  |
 |  | [[Error]] |  |
