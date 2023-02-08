@@ -2,8 +2,8 @@ Reine Namensänderung.
 
 Aus
 
-`API.ActivateIO("Haus1", 0)`
+`API.AddHotKey(_Key, _Description)`
 
 Wird
 
-`API.InteractiveObjectActivate("Haus1", 0)`
+`API.AddShortcutEntry(_Key, _Description)`
