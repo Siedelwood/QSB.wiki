@@ -13,4 +13,6 @@ Idealerweise sollte bei der Migration alle Aufrufe angepasst werden zu denen die
 
 | Komp. | Alte API Funktion                 | Neue API Funktion                 |
 |-------|-----------------------------------|-----------------------------------|
-| 🟥 | [[API.Sonstwas]]                  | API.WasAnderes                    | 
+| 🟥 | [[Sonstwas]]                  | API.WasAnderes                    | 
+| 🟧 | [[ActivateIO]] | InteractiveObjectActivate |
+|  | [[]] | |
