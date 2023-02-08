@@ -53,7 +53,7 @@ Idealerweise sollte bei der Migration alle Aufrufe angepasst werden zu denen die
 | 🟥 | [[TraverseTable]] | table.contains |
 | 🟧 | [[ValidatePosition]] | IsValidPosition |
 | 🟩 | WinQuest | WinQuest |
-| 🟩 | [[YieldJob]] | YieldJob |
+| 🟩 | YieldJob | YieldJob |
 |  | [[Debug]] |  |
 |  | [[Error]] |  |
 |  | [[Info]] |  |
