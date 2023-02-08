@@ -33,14 +33,31 @@ Idealerweise sollte bei der Migration alle Aufrufe angepasst werden zu denen die
 | 🟪 | [[IsLoadscreenVisible]] |  |
 | 🟩 | [[IsValidQuest]] | IsValidQuest |
 | 🟩 | [[JobIsRunning]] | JobIsRunning |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
-|  | [[]] |  |
+| 🟨 | [[LocateEntity]] | GetPosition |
+| 🟩 | [[LookAt]] | LookAt |
+| 🟩 | [[Message]] | Message |
+| 🟩 | [[RealTimeGetSecondsPassedSinceGameStart]] | RealTimeGetSecondsPassedSinceGameStart |
+| 🟧 | [[RealTimeWait]] | StartRealTimeDelay |
+| 🟧 | [[RemoveHotKey]] | RemoveShortcutEntry |
+| 🟩 | [[ReplaceEntity]] | ReplaceEntity |
+| 🟩 | [[RestartQuest]] | RestartQuest |
+| 🟩 | [[ResumeJob]] | ResumeJob |
+| 🟪 | [[Round]] | Scheint zu fehlen, war in 3.0 eigentlich drin |
+| 🟩 | [[SendCart]] | SendCart |
+| 🟧 | [[StartEventJob]] | StartJobByEventType |
+| 🟩 | [[StartHiResJob]] | StartHiResJob |
+| 🟩 | [[StartJob]] | StartJob |
+| 🟩 | [[StartQuest]] | StartQuest |
+| 🟩 | [[StaticNote]] | StaticNote |
+| 🟩 | [[StopQuest]] | StopQuest |
+| 🟥 | [[TraverseTable]] | table.contains |
+| 🟧 | [[ValidatePosition]] | IsValidPosition |
+| 🟩 | [[WinQuest]] | WinQuest |
+|  | [[YieldJob]] | YieldJob |
+|  | [[Debug]] |  |
+|  | [[Error]] |  |
+|  | [[Info]] |  |
+|  | [[Log]] |  |
+| 🟧 | [[SetLoggingLevel]] | SetLogLevel |
+|  | [[Warn]] |  |
 |  | [[]] |  |
