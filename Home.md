@@ -1,6 +1,6 @@
 # Migrations-Wiki 2.14.8 nach 3.0
 
-Auf dieser Seite sind alle API Funktionen der QSB 2.14.8 aufgelistet. Die erste Funktion gibt Auskunft darüber wie Kompatible diese beiden versionen sind. In der jeweils dritten Spalte der Tabelle steht das Equivalent der QSB 3. Die alte API Funktion ist jeweils auch ein Link auf eine Informationsseite zu der Schnittstelle der Funktion und wie diese sich verändert hat.
+Auf dieser Seite sind alle API Funktionen der QSB 2.14.8 aufgelistet. Die erste Funktion gibt Auskunft darüber wie Kompatible diese beiden versionen sind. In der jeweils dritten Spalte der Tabelle steht das Equivalent der QSB 3. Falls es Änderungen gibt, die gemacht werden müssen, damit altes Coding weiterhin funktioniert, so ist die alte API Funktion jeweils auch ein Link auf eine Informationsseite zu der Schnittstelle der Funktion und wie diese sich verändert hat.
 
 | Komp. | Bedeutung |
 |-------|-----------|
