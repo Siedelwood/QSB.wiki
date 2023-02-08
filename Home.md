@@ -3,6 +3,7 @@
 Auf dieser Seite sind alle API Funktionen der QSB 2.16 aufgelistet. Die erste Funktion gibt Auskunft darüber wie Kompatible diese beiden versionen sind. In der jeweils dritten Spalte der Tabelle steht das Equivalent der QSB 3. Die alte API Funktion ist jeweils auch ein Link auf eine Informationsseite zu der Schnittstelle der Funktion und wie diese sich verändert hat.
 
 | Komp. | Bedeutung |
+|-------|-----------|
 | 🟥 | Restlos entfernt |
 | 🟧 | Schnittstelle ist angepasst |
 | 🟨 | Alias vorhanden |
