@@ -13,6 +13,34 @@ Idealerweise sollte bei der Migration alle Aufrufe angepasst werden zu denen die
 
 | Komp. | Alte API Funktion                 | Neue API Funktion                 |
 |-------|-----------------------------------|-----------------------------------|
-| 🟥 | [[Sonstwas]]                  | API.WasAnderes                    | 
 | 🟧 | [[ActivateIO]] | InteractiveObjectActivate |
-|  | [[]] | |
+| 🟩 | [[AddEntityTypePlaceholder]] | AddEntityTypePlaceholder |
+| 🟧 | [[AddHotKey]] | AddShortcutEntry |
+| 🟩 | [[AddNamePlaceholder]] | AddNamePlaceholder |
+| 🟥 | [[AddSaveGameAction]] | Ersetzt durch Event |
+| 🟩 | [[ClearNotes]] | ClearNotes |
+| 🟪 | [[Confront]] |  |
+| 🟩 | [[ConvertPlaceholders]] | ConvertPlaceholders |
+| 🟧 | [[DeactivateIO]] | InteractiveObjectDeactivate |
+| 🟩 | [[EndJob]] | EndJob |
+| 🟧 | [[EnsureScriptName]] | CreateEntityName |
+| 🟩 | [[FailQuest]] | FailQuest |
+| 🟩 | [[GetDistance]] | GetDistance |
+| 🟨 | [[GetEntitiesOfCategoryInTerritory]] | SearchEntitiesOfCategoryInTerritory |
+| 🟩 | [[GetQuestID]] | GetQuestID |
+| 🟩 | [[Install]] | Install |
+| 🟥 | [[InstanceTable]] | table.copy |
+| 🟪 | [[IsLoadscreenVisible]] |  |
+| 🟩 | [[IsValidQuest]] | IsValidQuest |
+| 🟩 | [[JobIsRunning]] | JobIsRunning |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
+|  | [[]] |  |
