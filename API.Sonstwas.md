@@ -1,1 +1,0 @@
-Hier sind detailierte Beschreibungen dazu wie diese Funktion in der 3.0 verwendet wird.
