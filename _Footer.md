@@ -1,1 +1,1 @@
-[Übersicht](./Home.md)
+[Übersicht](https://github.com/Siedelwood/QSB/wiki)
