@@ -13,10 +13,9 @@ Setze die Kosten für den Rückbau von Gebäuden
 
 #### Parameters:
 
-_Amount
-<span class="type">number</span>
- Setze Kosten für den Rückbau von Gebäuden
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Amount | <span class="type">number</span> |  Setze Kosten für den Rückbau von Gebäuden |
 
 
 
@@ -52,10 +51,9 @@ Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Downgrade nutzen
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Downgrade nutzen |
 
 
 
@@ -89,10 +87,9 @@ Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglic
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Single Reserve nutzen
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Single Reserve nutzen |
 
 
 
@@ -127,10 +124,9 @@ Aktiviert oder deaktiviert die Single Stop Buttons.  Single Stop ermöglicht
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Single Stop nutzen
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Single Stop nutzen |
 
 
 

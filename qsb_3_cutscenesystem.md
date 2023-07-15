@@ -17,33 +17,25 @@ Ermöglicht die Verwendung von echten Kameraflügen.
 
 Events, auf die reagiert werden kann.
 
-CutsceneStarted
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| CutsceneStarted |  |
 <pre><code>       Eine Cutscene beginnt (Parameter: PlayerID, CutsceneTable)
 </code></pre>
-
-
-CutsceneEnded
-
+ |
+| CutsceneEnded |  |
 <pre><code>         Eine Cutscene endet (Parameter: PlayerID, CutsceneTable)
 </code></pre>
-
-
-CutsceneSkipButtonPressed
- Der Spieler beschleunigt die Wiedergabegeschwindigkeit (Parameter: PlayerID)
-
-CutsceneFlightStarted
-
+ |
+| CutsceneSkipButtonPressed |  |  Der Spieler beschleunigt die Wiedergabegeschwindigkeit (Parameter: PlayerID) |
+| CutsceneFlightStarted |  |
 <pre><code> Ein Flight wird gestartet (Parameter: PlayerID, PageIndex, Duration)
 </code></pre>
-
-
-CutsceneFlightEnded
-
+ |
+| CutsceneFlightEnded |  |
 <pre><code>   Ein Flight ist beendet (Parameter: PlayerID, PageIndex)
 </code></pre>
-
-
+ |
 
 
 
@@ -58,10 +50,9 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 
 #### Parameters:
 
-_Cutscene
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Cutscene Definition
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene Definition |
 
 
 #### Rückgabe:
@@ -91,10 +82,9 @@ Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -167,21 +157,14 @@ Startet eine Cutscene.
 
 #### Parameters:
 
-_Cutscene
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Definition der Cutscene
-
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition der Cutscene |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Name der Cutscene
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- Empfänger der Cutscene
-
+ |
+| _PlayerID | <span class="type">number</span> |  Empfänger der Cutscene |
 
 
 
@@ -293,11 +276,11 @@ Erzeugt einen neuen Flight für die Cutscene.
 
 #### Parameters:
 
-_Data
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Data |  |
 
-
-
-
+ |
 
 
 
@@ -331,14 +314,10 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Bezeichner des Cutscene
-
-_Cutscene
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Funktionsname als String
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Bezeichner des Cutscene |
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Funktionsname als String |
 
 
 
@@ -353,14 +332,10 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Bezeichner des Cutscene
-
-_Cutscene
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Funktionsname als String
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Bezeichner des Cutscene |
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Funktionsname als String |
 
 
 
@@ -372,21 +347,14 @@ Prüft, ob ein Cutscene beendet ist und startet dann den Quest.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Bezeichner des Cutscene
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Waittime
-<span class="type">number</span>
- (optional) Wartezeit in Sekunden
-
+ |
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Waittime | <span class="type">number</span> |  (optional) Wartezeit in Sekunden |
 
 
 

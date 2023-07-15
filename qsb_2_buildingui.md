@@ -10,33 +10,25 @@ Ermöglicht es zusätzliche Buttons im Gebäudemenü platzieren.
 
 Events, auf die reagiert werden kann.
 
-UpgradeStarted
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| UpgradeStarted |  |
 <pre><code> Ein Ausbau wurde gestartet. (Parameter: EntityID, PlayerID)
 </code></pre>
-
-
-UpgradeCanceled
-
+ |
+| UpgradeCanceled |  |
 <pre><code>Ein Ausbau wurde abgebrochen. (Parameter: EntityID, PlayerID)
 </code></pre>
-
-
-FestivalStarted
-
+ |
+| FestivalStarted |  |
 <pre><code>Ein Fest wurde gestartet. (Parameter: PlayerID)
 </code></pre>
-
-
-SermonStarted
-
+ |
+| SermonStarted |  |
 <pre><code>  Eine Predigt wurde gestartet. (Parameter: PlayerID)
 </code></pre>
-
-
-TheatrePlayStarted
- Ein Schauspiel wurde abgebrochen. (Parameter: EntityID, PlayerID)
-
+ |
+| TheatrePlayStarted |  |  Ein Schauspiel wurde abgebrochen. (Parameter: EntityID, PlayerID) |
 
 
 
@@ -53,18 +45,11 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 
 #### Parameters:
 
-_Action
-<span class="type">function</span>
-  Funktion für die Aktion beim Klicken
-
-_Tooltip
-<span class="type">function</span>
- Funktion für die angezeigte Beschreibung
-
-_Update
-<span class="type">function</span>
-  Funktion für Anzeige und Verfügbarkeit
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Action | <span class="type">function</span> |   Funktion für die Aktion beim Klicken |
+| _Tooltip | <span class="type">function</span> |  Funktion für die angezeigte Beschreibung |
+| _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
 #### Rückgabe:
@@ -124,32 +109,19 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
 #### Parameters:
 
-_X
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _X | <span class="type">number</span> |
 <pre><code>   X-Position des Button
 </code></pre>
-
-
-_Y
-<span class="type">number</span>
-
+ |
+| _Y | <span class="type">number</span> |
 <pre><code>   Y-Position des Button
 </code></pre>
-
-
-_Action
-<span class="type">function</span>
-  Funktion für die Aktion beim Klicken
-
-_Tooltip
-<span class="type">function</span>
- Funktion für die angezeigte Beschreibung
-
-_Update
-<span class="type">function</span>
-  Funktion für Anzeige und Verfügbarkeit
-
+ |
+| _Action | <span class="type">function</span> |   Funktion für die Aktion beim Klicken |
+| _Tooltip | <span class="type">function</span> |  Funktion für die angezeigte Beschreibung |
+| _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
 #### Rückgabe:
@@ -210,31 +182,21 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 #### Parameters:
 
-_ScriptName
-<span class="type">function</span>
- Scriptname des Entity
-
-_Action
-<span class="type">function</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <span class="type">function</span> |  Scriptname des Entity |
+| _Action | <span class="type">function</span> |
 <pre><code> Funktion für die Aktion beim Klicken
 </code></pre>
-
-
-_Tooltip
-<span class="type">function</span>
-
+ |
+| _Tooltip | <span class="type">function</span> |
 <pre><code>Funktion für die angezeigte Beschreibung
 </code></pre>
-
-
-_Update
-<span class="type">function</span>
-
+ |
+| _Update | <span class="type">function</span> |
 <pre><code> Funktion für Anzeige und Verfügbarkeit
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -270,45 +232,29 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 #### Parameters:
 
-_ScriptName
-<span class="type">function</span>
- Scriptname des Entity
-
-_X
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <span class="type">function</span> |  Scriptname des Entity |
+| _X | <span class="type">number</span> |
 <pre><code>      X-Position des Button
 </code></pre>
-
-
-_Y
-<span class="type">number</span>
-
+ |
+| _Y | <span class="type">number</span> |
 <pre><code>      Y-Position des Button
 </code></pre>
-
-
-_Action
-<span class="type">function</span>
-
+ |
+| _Action | <span class="type">function</span> |
 <pre><code> Funktion für die Aktion beim Klicken
 </code></pre>
-
-
-_Tooltip
-<span class="type">function</span>
-
+ |
+| _Tooltip | <span class="type">function</span> |
 <pre><code>Funktion für die angezeigte Beschreibung
 </code></pre>
-
-
-_Update
-<span class="type">function</span>
-
+ |
+| _Update | <span class="type">function</span> |
 <pre><code> Funktion für Anzeige und Verfügbarkeit
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -344,25 +290,15 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 #### Parameters:
 
-_Type
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Type | <span class="type">number</span> |
 <pre><code>Typ des Gebäudes
 </code></pre>
-
-
-_Action
-<span class="type">function</span>
-  Funktion für die Aktion beim Klicken
-
-_Tooltip
-<span class="type">function</span>
- Funktion für die angezeigte Beschreibung
-
-_Update
-<span class="type">function</span>
-  Funktion für Anzeige und Verfügbarkeit
-
+ |
+| _Action | <span class="type">function</span> |   Funktion für die Aktion beim Klicken |
+| _Tooltip | <span class="type">function</span> |  Funktion für die angezeigte Beschreibung |
+| _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
 #### Rückgabe:
@@ -398,39 +334,23 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 #### Parameters:
 
-_Type
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Type | <span class="type">number</span> |
 <pre><code>Typ des Gebäudes
 </code></pre>
-
-
-_X
-<span class="type">number</span>
-
+ |
+| _X | <span class="type">number</span> |
 <pre><code>   X-Position des Button
 </code></pre>
-
-
-_Y
-<span class="type">number</span>
-
+ |
+| _Y | <span class="type">number</span> |
 <pre><code>   Y-Position des Button
 </code></pre>
-
-
-_Action
-<span class="type">function</span>
-  Funktion für die Aktion beim Klicken
-
-_Tooltip
-<span class="type">function</span>
- Funktion für die angezeigte Beschreibung
-
-_Update
-<span class="type">function</span>
-  Funktion für Anzeige und Verfügbarkeit
-
+ |
+| _Action | <span class="type">function</span> |   Funktion für die Aktion beim Klicken |
+| _Tooltip | <span class="type">function</span> |  Funktion für die angezeigte Beschreibung |
+| _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
 #### Rückgabe:
@@ -460,10 +380,9 @@ Entfernt einen allgemeinen Gebäudeschalter.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
- ID des Bindung
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |  ID des Bindung |
 
 
 
@@ -485,17 +404,13 @@ Entfernt einen Gebäudeschalter vom benannten Gebäude.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_ID
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _ID | <span class="type">number</span> |
 <pre><code>     ID des Bindung
 </code></pre>
-
-
+ |
 
 
 
@@ -517,14 +432,10 @@ Entfernt einen Gebäudeschalter vom Gebäudetypen.
 
 #### Parameters:
 
-_Type
-<span class="type">number</span>
- Typ des Gebäudes
-
-_ID
-<span class="type">number</span>
-   ID des Bindung
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Type | <span class="type">number</span> |  Typ des Gebäudes |
+| _ID | <span class="type">number</span> |    ID des Bindung |
 
 
 

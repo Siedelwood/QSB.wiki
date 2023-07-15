@@ -40,10 +40,9 @@ Löscht eine Baueinschränkung mit der angegebenen ID.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
-  ID der Einschränkung
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |   ID der Einschränkung |
 
 
 
@@ -68,24 +67,15 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Category
-<span class="type">number</span>
-  Entity-Kategorie
-
-_Position
-  Position oder Skriptname
-
-_Area
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Category | <span class="type">number</span> |   Entity-Kategorie |
+| _Position |  |   Position oder Skriptname |
+| _Area | <span class="type">number</span> |
 <pre><code>  Größe des Gebiets
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -118,17 +108,11 @@ Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Category
-<span class="type">number</span>
-  Entity-Kategorie
-
-_Territory
- ID oder Name des Territorium
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Category | <span class="type">number</span> |   Entity-Kategorie |
+| _Territory |  |  ID oder Name des Territorium |
 
 
 #### Rückgabe:
@@ -170,17 +154,11 @@ Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Function
-<span class="type">function</span>
- Funktion im lokalen Skript
-
-_Message
-  (Optional) Nachricht für Bau gesperrt (String, Table)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Function | <span class="type">function</span> |  Funktion im lokalen Skript |
+| _Message |  |   (Optional) Nachricht für Bau gesperrt (String, Table) |
 
 
 #### Rückgabe:
@@ -218,27 +196,18 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Type
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Type | <span class="type">number</span> |
 <pre><code>  Entity-Typ
 </code></pre>
-
-
-_Position
-  Position oder Skriptname
-
-_Area
-<span class="type">number</span>
-
+ |
+| _Position |  |   Position oder Skriptname |
+| _Area | <span class="type">number</span> |
 <pre><code>  Größe des Gebiets
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -271,20 +240,14 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Type
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Type | <span class="type">number</span> |
 <pre><code>  Entity-Typ
 </code></pre>
-
-
-_Territory
- ID oder Name des Territorium
-
+ |
+| _Territory |  |  ID oder Name des Territorium |
 
 
 #### Rückgabe:
@@ -326,17 +289,11 @@ Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Function
-<span class="type">function</span>
- Funktion im lokalen Skript
-
-_Message
-  (Optional) Nachricht für Bau gesperrt (String, Table)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Function | <span class="type">function</span> |  Funktion im lokalen Skript |
+| _Message |  |   (Optional) Nachricht für Bau gesperrt (String, Table) |
 
 
 #### Rückgabe:
@@ -374,20 +331,14 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Position
-  Position oder Skriptname
-
-_Area
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Position |  |   Position oder Skriptname |
+| _Area | <span class="type">number</span> |
 <pre><code>  Größe des Gebiets
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -420,13 +371,10 @@ Verhindert den Bau von Straßen in dem Territorium.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Territory
- ID oder Name des Territorium
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Territory |  |  ID oder Name des Territorium |
 
 
 #### Rückgabe:
@@ -459,20 +407,14 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Position
-  Position oder Skriptname
-
-_Area
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Position |  |   Position oder Skriptname |
+| _Area | <span class="type">number</span> |
 <pre><code>  Größe des Gebiets
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -505,13 +447,10 @@ Verhindert den Bau von Pfaden in dem Territorium.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Territory
- ID oder Name des Territorium
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Territory |  |  ID oder Name des Territorium |
 
 
 #### Rückgabe:
@@ -544,10 +483,9 @@ Löscht einen Abrissschutz mit der angegebenen ID.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
- ID der Protektion
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |  ID der Protektion |
 
 
 
@@ -572,24 +510,15 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Category
-<span class="type">number</span>
-  Entity-Kategorie
-
-_Position
-  Position oder Skriptname
-
-_Area
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Category | <span class="type">number</span> |   Entity-Kategorie |
+| _Position |  |   Position oder Skriptname |
+| _Area | <span class="type">number</span> |
 <pre><code>  Größe des Gebiets
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -622,17 +551,11 @@ Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Category
-<span class="type">number</span>
-  Entity-Kategorie
-
-_Territory
- ID oder Name des Territorium
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Category | <span class="type">number</span> |   Entity-Kategorie |
+| _Territory |  |  ID oder Name des Territorium |
 
 
 #### Rückgabe:
@@ -674,17 +597,11 @@ Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Function
-<span class="type">function</span>
- Funktion im lokalen Skript
-
-_Message
-  (Optional) Nachricht für Abriss gesperrt (String, Table)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Function | <span class="type">function</span> |  Funktion im lokalen Skript |
+| _Message |  |   (Optional) Nachricht für Abriss gesperrt (String, Table) |
 
 
 #### Rückgabe:
@@ -722,27 +639,18 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Type
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Type | <span class="type">number</span> |
 <pre><code>  Entity-Typ
 </code></pre>
-
-
-_Position
-  Position oder Skriptname
-
-_Area
-<span class="type">number</span>
-
+ |
+| _Position |  |   Position oder Skriptname |
+| _Area | <span class="type">number</span> |
 <pre><code>  Größe des Gebiets
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -775,20 +683,14 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-  ID des Spielers
-
-_Type
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |   ID des Spielers |
+| _Type | <span class="type">number</span> |
 <pre><code>  Entity-Typ
 </code></pre>
-
-
-_Territory
- ID oder Name des Territorium
-
+ |
+| _Territory |  |  ID oder Name des Territorium |
 
 
 #### Rückgabe:
@@ -821,14 +723,10 @@ Verhindert den Abriss eines benannten Gebäudes.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-   SpielerID
-
-_ScriptName
-<span class="type">String</span>
- Skriptname des Entity
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |    SpielerID |
+| _ScriptName | <span class="type">String</span> |  Skriptname des Entity |
 
 
 #### Rückgabe:

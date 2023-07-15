@@ -26,45 +26,29 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Name der zu ersetzenden Script Entity
 </code></pre>
-
-
-_Good
-<span class="type">number</span>
-
+ |
+| _Good | <span class="type">number</span> |
 <pre><code>  Warentyp
 </code></pre>
-
-
-_Min
-<span class="type">number</span>
-
+ |
+| _Min | <span class="type">number</span> |
 <pre><code>   Mindestmenge
 </code></pre>
-
-
-_Max
-<span class="type">number</span>
-
+ |
+| _Max | <span class="type">number</span> |
 <pre><code>   (Optional) Maximalmenge
 </code></pre>
-
-
-_Condition
-<span class="type">number</span>
- (Optional) Bedingung zur Aktivierung
-
-_Action
-<span class="type">number</span>
-
+ |
+| _Condition | <span class="type">number</span> |  (Optional) Bedingung zur Aktivierung |
+| _Action | <span class="type">number</span> |
 <pre><code>(Optional) Aktion nach Aktivierung
 </code></pre>
-
-
+ |
 
 
 
@@ -97,10 +81,9 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge Gold.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name der zu ersetzenden Script Entity
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name der zu ersetzenden Script Entity |
 
 
 
@@ -126,10 +109,9 @@ Erstellt eine Schatztruhe mit zufälligen Luxusgütern.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name der zu ersetzenden Script Entity
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name der zu ersetzenden Script Entity |
 
 
 
@@ -155,10 +137,9 @@ Erstellt eine Schatztruhe mit zufälligen Gütern.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name der zu ersetzenden Script Entity
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name der zu ersetzenden Script Entity |
 
 
 
@@ -185,45 +166,29 @@ Erstellt ein beliebiges IO mit einer zufälligen Menge an Waren
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Name des Script Entity
 </code></pre>
-
-
-_Good
-<span class="type">number</span>
-
+ |
+| _Good | <span class="type">number</span> |
 <pre><code>  Warentyp
 </code></pre>
-
-
-_Min
-<span class="type">number</span>
-
+ |
+| _Min | <span class="type">number</span> |
 <pre><code>   Mindestmenge
 </code></pre>
-
-
-_Max
-<span class="type">number</span>
-
+ |
+| _Max | <span class="type">number</span> |
 <pre><code>   (Optional) Maximalmenge
 </code></pre>
-
-
-_Condition
-<span class="type">number</span>
- (Optional) Bedingung zur Aktivierung
-
-_Action
-<span class="type">number</span>
-
+ |
+| _Condition | <span class="type">number</span> |  (Optional) Bedingung zur Aktivierung |
+| _Action | <span class="type">number</span> |
 <pre><code>(Optional) Aktion nach Aktivierung
 </code></pre>
-
-
+ |
 
 
 

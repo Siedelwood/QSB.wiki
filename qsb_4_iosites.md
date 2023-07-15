@@ -14,9 +14,9 @@ Ermöglicht mit interaktiven Objekten Baustellen zu setzen.
 
 Events, auf die reagiert werden kann.
 
-InteractiveSiteBuilt
- (Parameter: ScriptName, PlayerID, BuildingID)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| InteractiveSiteBuilt |  |  (Parameter: ScriptName, PlayerID, BuildingID) |
 
 
 
@@ -57,10 +57,9 @@ Erzeugt eine Baustelle eines beliebigen Gebäudetyps an der Position.
 
 #### Parameters:
 
-_Data
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Konfiguration des Objektes
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Konfiguration des Objektes |
 
 
 

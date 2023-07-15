@@ -19,27 +19,21 @@ Dialoge können verwendet werden, um Gespräche darzustellen.
 
 Events, auf die reagiert werden kann.
 
-DialogStarted
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| DialogStarted |  |
 <pre><code>    Ein Dialog beginnt (Parameter: PlayerID, DialogTable)
 </code></pre>
-
-
-DialogEnded
-
+ |
+| DialogEnded |  |
 <pre><code>      Ein Dialog endet (Parameter: PlayerID, DialogTable)
 </code></pre>
-
-
-DialogPageShown
-
+ |
+| DialogPageShown |  |
 <pre><code>  Ein Dialog endet (Parameter: PlayerID, PageIndex)
 </code></pre>
-
-
-DialogOptionSelected
- Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID)
-
+ |
+| DialogOptionSelected |  |  Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID) |
 
 
 
@@ -54,10 +48,9 @@ Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
 
 #### Parameters:
 
-_Dialog
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Dialog Definition
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Dialog Definition |
 
 
 #### Rückgabe:
@@ -93,10 +86,9 @@ Prüft ob für den Spieler gerade ein Dialog aktiv ist.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -171,21 +163,14 @@ Startet einen Dialog.
 
 #### Parameters:
 
-_Dialog
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-   Definition des Dialog
-
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    Definition des Dialog |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Name des Dialog
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- Empfänger des Dialog
-
+ |
+| _PlayerID | <span class="type">number</span> |  Empfänger des Dialog |
 
 
 
@@ -351,10 +336,9 @@ Erstellt eine Seite für einen Dialog.
 
 #### Parameters:
 
-_Page
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Spezifikation der Seite
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Page | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Spezifikation der Seite |
 
 
 #### Rückgabe:
@@ -446,52 +430,33 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>     (Optional) Name der Seite
 </code></pre>
-
-
-_Sender
-<span class="type">number</span>
-
+ |
+| _Sender | <span class="type">number</span> |
 <pre><code>   Spieler-ID des Akteur
 </code></pre>
-
-
-_Target
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Target | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>   Entity auf die die Kamera schaut
 </code></pre>
-
-
-_Title
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>    Name des Sprechers
 </code></pre>
-
-
-_Text
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>     Text der Seite
 </code></pre>
-
-
-_DialogCamera
-<span class="type">boolean</span>
- Nahsicht an/aus
-
-_Action
-<span class="type">function</span>
-
+ |
+| _DialogCamera | <span class="type">boolean</span> |  Nahsicht an/aus |
+| _Action | <span class="type">function</span> |
 <pre><code>   (Optional) Callback-Funktion
 </code></pre>
-
-
+ |
 
 
 #### Rückgabe:
@@ -527,14 +492,10 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Bezeichner des Dialog
-
-_Dialog
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Funktionsname als String
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Bezeichner des Dialog |
+| _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Funktionsname als String |
 
 
 
@@ -549,14 +510,10 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Bezeichner des Dialog
-
-_Dialog
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Funktionsname als String
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Bezeichner des Dialog |
+| _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Funktionsname als String |
 
 
 
@@ -568,21 +525,14 @@ Prüft, ob ein Dialog beendet ist und startet dann den Quest.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Bezeichner des Dialog
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Waittime
-<span class="type">number</span>
- (optional) Wartezeit in Sekunden
-
+ |
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Waittime | <span class="type">number</span> |  (optional) Wartezeit in Sekunden |
 
 
 

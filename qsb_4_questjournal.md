@@ -21,12 +21,10 @@ Stellt Behavior bereit um die Tagebuchfunktion über den Assistenten nutzbar
 
 Events, auf die reagiert werden kann.
 
-QuestJournalDisplayed
-   (Parameter: PlayerID, QuestName, Text, NotizenErlaubt)
-
-QuestJournalPlayerNote
-  (Parameter: PlayerID, QuestName, NotizenErlaubt)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| QuestJournalDisplayed |  |    (Parameter: PlayerID, QuestName, Text, NotizenErlaubt) |
+| QuestJournalPlayerNote |  |   (Parameter: PlayerID, QuestName, NotizenErlaubt) |
 
 
 
@@ -38,17 +36,13 @@ Fügt einen Tagebucheintrag zu einem Quest hinzu.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |
 <pre><code>ID des Eintrag
 </code></pre>
-
-
-_Quest
-<span class="type">boolean</span>
- Name des Quest
-
+ |
+| _Quest | <span class="type">boolean</span> |  Name des Quest |
 
 
 
@@ -73,14 +67,10 @@ Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 
 #### Parameters:
 
-_Quest
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_Flag
-<span class="type">boolean</span>
-  Notizen aktivieren
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Quest | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _Flag | <span class="type">boolean</span> |   Notizen aktivieren |
 
 
 
@@ -112,13 +102,10 @@ _Flag
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
-   ID des Eintrag
-
-_Text
- Neuer Text
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |    ID des Eintrag |
+| _Text |  |  Neuer Text |
 
 
 
@@ -150,10 +137,9 @@ Fugt eine Zusatzinformation für diesen Quests hinzu.
 
 #### Parameters:
 
-_Text
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-  Text der Zusatzinfo
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Text der Zusatzinfo |
 
 
 #### Rückgabe:
@@ -187,10 +173,9 @@ Entfernt einen Eintrag aus den Zusatzinformationen.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
- ID des Eintrag
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |  ID des Eintrag |
 
 
 
@@ -218,17 +203,13 @@ Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |
 <pre><code>    ID des Eintrag
 </code></pre>
-
-
-_Important
-<span class="type">boolean</span>
- Wichtig Markierung
-
+ |
+| _Important | <span class="type">boolean</span> |  Wichtig Markierung |
 
 
 
@@ -250,17 +231,13 @@ Entfernt einen Tagebucheintrag von einem Quest.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |
 <pre><code>ID des Eintrag
 </code></pre>
-
-
-_Quest
-<span class="type">boolean</span>
- Name des Quest
-
+ |
+| _Quest | <span class="type">boolean</span> |  Name des Quest |
 
 
 
@@ -282,10 +259,9 @@ Stellt einen gelöschten Eintrag in den Zusatzinformationen wieder her.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
- ID des Eintrag
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |  ID des Eintrag |
 
 
 
@@ -315,14 +291,10 @@ Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
 
 #### Parameters:
 
-_Quest
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_Flag
-<span class="type">boolean</span>
-  Zusatzinfos aktivieren
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Quest | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _Flag | <span class="type">boolean</span> |   Zusatzinfos aktivieren |
 
 
 
@@ -347,18 +319,11 @@ Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_EntryName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Name des Eintrag
-
-_Highlighted
-<span class="type">boolean</span>
- Eintrag ist hervorgehoben
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _EntryName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Name des Eintrag |
+| _Highlighted | <span class="type">boolean</span> |  Eintrag ist hervorgehoben |
 
 
 
@@ -370,17 +335,13 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_Active
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _Active | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>Tagebuch ist aktiv
 </code></pre>
-
-
+ |
 
 
 
@@ -392,14 +353,10 @@ Entfernt einen Tagebucheintrag von einem Quest.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_EntryName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Entry
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _EntryName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Entry |
 
 
 
@@ -411,18 +368,11 @@ Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_EntryName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Eintrag
-
-_EntryText
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Text des Eintrag
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _EntryName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Eintrag |
+| _EntryText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Text des Eintrag |
 
 
 
@@ -434,18 +384,11 @@ Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_EntryName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Name des Eintrag
-
-_Highlighted
-<span class="type">boolean</span>
- Eintrag ist hervorgehoben
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _EntryName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Name des Eintrag |
+| _Highlighted | <span class="type">boolean</span> |  Eintrag ist hervorgehoben |
 
 
 
@@ -457,17 +400,13 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_Active
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _Active | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>Tagebuch ist aktiv
 </code></pre>
-
-
+ |
 
 
 
@@ -479,14 +418,10 @@ Entfernt einen Tagebucheintrag von einem Quest.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_EntryName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Entry
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _EntryName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Entry |
 
 
 
@@ -498,18 +433,11 @@ Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
-_EntryName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Eintrag
-
-_EntryText
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Text des Eintrag
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _EntryName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Eintrag |
+| _EntryText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Text des Eintrag |
 
 
 

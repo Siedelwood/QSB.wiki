@@ -27,15 +27,13 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 #### Parameters:
 
-_Sound
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Sound |  |
 <pre><code>Pfad des Sound
 </code></pre>
-
-
-_PlayerID
- (Optional) ID des menschlichen Spielers
-
+ |
+| _PlayerID |  |  (Optional) ID des menschlichen Spielers |
 
 
 
@@ -72,33 +70,25 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 #### Parameters:
 
-_Sound
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Sound |  |
 <pre><code>Pfad des Sound
 </code></pre>
-
-
-_X
-
+ |
+| _X |  |
 <pre><code>    X-Position des Sound
 </code></pre>
-
-
-_Y
-
+ |
+| _Y |  |
 <pre><code>    Y-Position des Sound
 </code></pre>
-
-
-_Z
-
+ |
+| _Z |  |
 <pre><code>    Z-Position des Sound
 </code></pre>
-
-
-_PlayerID
- (Optional) ID des menschlichen Spielers
-
+ |
+| _PlayerID |  |  (Optional) ID des menschlichen Spielers |
 
 
 
@@ -122,10 +112,9 @@ Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
 
 #### Parameters:
 
-_File
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Abzuspielende Datei
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _File | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Abzuspielende Datei |
 
 
 
@@ -187,9 +176,9 @@ Setzt die Lautstärke der Umgebung.
 
 #### Parameters:
 
-_Volume
- Lautstärke
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Volume |  |  Lautstärke |
 
 
 
@@ -215,9 +204,9 @@ Setzt die Lautstärke der Musik.
 
 #### Parameters:
 
-_Volume
- Lautstärke
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Volume |  |  Lautstärke |
 
 
 
@@ -243,9 +232,9 @@ Setzt die Lautstärke des Interface.
 
 #### Parameters:
 
-_Volume
- Lautstärke
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Volume |  |  Lautstärke |
 
 
 
@@ -271,9 +260,9 @@ Setzt die Lautstärke der Stimmen.
 
 #### Parameters:
 
-_Volume
- Lautstärke
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Volume |  |  Lautstärke |
 
 
 
@@ -300,9 +289,9 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 #### Parameters:
 
-_Volume
- Lautstärke
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Volume |  |  Lautstärke |
 
 
 
@@ -363,12 +352,10 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 #### Parameters:
 
-_Playlist
- Pfad zur Playlist
-
-_PlayerID
- (Optional) ID des menschlichen Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Playlist |  |  Pfad zur Playlist |
+| _PlayerID |  |  (Optional) ID des menschlichen Spielers |
 
 
 
@@ -390,12 +377,10 @@ Beendet eine Event Playlist.
 
 #### Parameters:
 
-_Playlist
- Pfad zur Playlist
-
-_PlayerID
- (Optional) ID des menschlichen Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Playlist |  |  Pfad zur Playlist |
+| _PlayerID |  |  (Optional) ID des menschlichen Spielers |
 
 
 

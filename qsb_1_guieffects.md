@@ -24,42 +24,24 @@ Ermöglicht die Nutzung von verschiedenen Anzeigeeffekte.
 
 Events, auf die reagiert werden kann.
 
-CinematicActivated
-  Ein Kinoevent wurde aktiviert (Parameter: KinoEventID, PlayerID)
-
-CinematicConcluded
-  Ein Kinoevent wurde deaktiviert (Parameter: KinoEventID, PlayerID)
-
-BorderScrollLocked
-  Scrollen am Bildschirmrand wurde gesperrt (Parameter: PlayerID)
-
-BorderScrollReset
-   Scrollen am Bildschirmrand wurde freigegeben (Parameter: PlayerID)
-
-GameInterfaceShown
-  Die Spieloberfläche wird angezeigt (Parameter: PlayerID)
-
-GameInterfaceHidden
- Die Spieloberfläche wird ausgeblendet (Parameter: PlayerID)
-
-ImageScreenShown
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| CinematicActivated |  |   Ein Kinoevent wurde aktiviert (Parameter: KinoEventID, PlayerID) |
+| CinematicConcluded |  |   Ein Kinoevent wurde deaktiviert (Parameter: KinoEventID, PlayerID) |
+| BorderScrollLocked |  |   Scrollen am Bildschirmrand wurde gesperrt (Parameter: PlayerID) |
+| BorderScrollReset |  |    Scrollen am Bildschirmrand wurde freigegeben (Parameter: PlayerID) |
+| GameInterfaceShown |  |   Die Spieloberfläche wird angezeigt (Parameter: PlayerID) |
+| GameInterfaceHidden |  |  Die Spieloberfläche wird ausgeblendet (Parameter: PlayerID) |
+| ImageScreenShown |  |
 <pre><code>Der schwarze Hintergrund wird angezeigt (Parameter: PlayerID)
 </code></pre>
-
-
-ImageScreenHidden
-   Der schwarze Hintergrund wird ausgeblendet (Parameter: PlayerID)
-
-TypewriterStarted
-   Ein Schreibmaschineneffekt beginnt (Parameter: PlayerID, DataTable)
-
-TypewriterEnded
-
+ |
+| ImageScreenHidden |  |    Der schwarze Hintergrund wird ausgeblendet (Parameter: PlayerID) |
+| TypewriterStarted |  |    Ein Schreibmaschineneffekt beginnt (Parameter: PlayerID, DataTable) |
+| TypewriterEnded |  |
 <pre><code> Ein Schreibmaschineneffekt endet (Parameter: PlayerID, DataTable)
 </code></pre>
-
-
+ |
 
 
 
@@ -71,10 +53,9 @@ Akliviert border Scroll wieder und löst die Fixierung auf ein Entity auf.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 
@@ -89,30 +70,14 @@ Blendet eine Graphic über der Spielwelt aber hinter dem Interface ein.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Image
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Pfad zur Grafik
-
-_Red
-<span class="type">number</span>
-   (Optional) Rotwert (Standard: 255)
-
-_Green
-<span class="type">number</span>
- (Optional) Grünwert (Standard: 255)
-
-_Blue
-<span class="type">number</span>
-  (Optional) Blauwert (Standard: 255)
-
-_Alpha
-<span class="type">number</span>
- (Optional) Alphawert (Standard: 255)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Image | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Pfad zur Grafik |
+| _Red | <span class="type">number</span> |    (Optional) Rotwert (Standard: 255) |
+| _Green | <span class="type">number</span> |  (Optional) Grünwert (Standard: 255) |
+| _Blue | <span class="type">number</span> |   (Optional) Blauwert (Standard: 255) |
+| _Alpha | <span class="type">number</span> |  (Optional) Alphawert (Standard: 255) |
 
 
 
@@ -124,10 +89,9 @@ Zeigt das normale Interface an.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 
@@ -139,14 +103,10 @@ Deaktiviert Randscrollen und setzt die Kamera optional auf das Ziel
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Position
-<span class="type">number</span>
- (Optional) Entity auf das die Kamera schaut
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Position | <span class="type">number</span> |  (Optional) Entity auf das die Kamera schaut |
 
 
 
@@ -158,10 +118,9 @@ Deaktiviert ein angezeigtes Bild, wenn dieses angezeigt wird.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 
@@ -173,10 +132,9 @@ Blendet das normale Interface aus.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 
@@ -188,17 +146,13 @@ Propagiert das Ende des Kinoevent.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Bezeichner
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+ |
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 
@@ -210,16 +164,13 @@ Gibt den Zustand des Kinoevent zurück.
 
 #### Parameters:
 
-_Identifier
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Identifier |  |
 <pre><code>        Bezeichner oder ID
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+ |
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -239,10 +190,9 @@ Prüft ob gerade ein Kinoevent für den Spieler aktiv ist.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -265,17 +215,13 @@ Propagiert den Beginn des Kinoevent und bindet es an den Spieler.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Bezeichner
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+ |
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 
@@ -352,10 +298,9 @@ Blendet einen Text Zeichen für Zeichen ein.
 
 #### Parameters:
 
-_Data
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Konfiguration
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Konfiguration |
 
 
 #### Rückgabe:

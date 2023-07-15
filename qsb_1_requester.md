@@ -12,21 +12,14 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 
 #### Parameters:
 
-_Shortcut
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Kürzel der Sprache (vgl. de, en, ...)
-
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Shortcut | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Kürzel der Sprache (vgl. de, en, ...) |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Anzeigename der Sprache
 </code></pre>
-
-
-_Fallback
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Kürzel der Ausweichsprache
-
+ |
+| _Fallback | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Kürzel der Ausweichsprache |
 
 
 
@@ -54,27 +47,18 @@ _Fallback
 
 #### Parameters:
 
-_PlayerID
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- (Optional) Empfangender Spieler
-
-_Title
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  (Optional) Empfangender Spieler |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>Titel des Dialog
 </code></pre>
-
-
-_Text
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Text des Dialog
 </code></pre>
-
-
-_Action
-   Funktionsreferenz
-
+ |
+| _Action |  |    Funktionsreferenz |
 
 
 
@@ -98,10 +82,9 @@ _Action
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- (optional) Nur für diesen Spieler anzeigen
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  (optional) Nur für diesen Spieler anzeigen |
 
 
 
@@ -134,31 +117,19 @@ _PlayerID
 
 #### Parameters:
 
-_PlayerID
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- (Optional) Empfangender Spieler
-
-_Title
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  (Optional) Empfangender Spieler |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>Titel des Dialog
 </code></pre>
-
-
-_Text
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Text des Dialog
 </code></pre>
-
-
-_Action
-   Funktionsreferenz
-
-_OkCancel
-<span class="type">boolean</span>
- Okay/Abbrechen statt Ja/Nein
-
+ |
+| _Action |  |    Funktionsreferenz |
+| _OkCancel | <span class="type">boolean</span> |  Okay/Abbrechen statt Ja/Nein |
 
 
 
@@ -191,25 +162,13 @@ API.DialogRequestBox(<span class="string">"Frage"</span>, <span class="string">"
 
 #### Parameters:
 
-_PlayerID
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- (Optional) Empfangender Spieler
-
-_Title
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-  Titel des Dialog
-
-_Text
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Text des Dialog
-
-_Action
- Funktionsreferenz
-
-_List
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-   Liste der Optionen
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  (Optional) Empfangender Spieler |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Titel des Dialog |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Text des Dialog |
+| _Action |  |  Funktionsreferenz |
+| _List | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    Liste der Optionen |
 
 
 
@@ -243,18 +202,11 @@ API.DialogSelectBox(<span class="string">"Auswahl"</span>, <span class="string">
 
 #### Parameters:
 
-_Caption
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-  Titel des Fenster
-
-_Content
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-  Inhalt des Fenster
-
-_PlayerID
-<span class="type">number</span>
- Spieler, der das Fenster sieht
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Caption | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Titel des Fenster |
+| _Content | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Inhalt des Fenster |
+| _PlayerID | <span class="type">number</span> |  Spieler, der das Fenster sieht |
 
 
 

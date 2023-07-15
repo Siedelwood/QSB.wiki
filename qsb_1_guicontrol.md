@@ -31,12 +31,12 @@ Ermöglicht, die Anzeige von Menüoptionen zu steuern.
 
 Events, auf die reagiert werden kann.
 
-BuildingPlaced
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| BuildingPlaced |  |
 <pre><code>  Ein Gebäude wurde in Auftrag gegeben. (Parameter: EntityID, PlayerID)
 </code></pre>
-
-
+ |
 
 
 
@@ -54,17 +54,13 @@ Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
 #### Parameters:
 
-_Key
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Key | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>     Tastenkombination
 </code></pre>
-
-
-_Description
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Beschreibung des Hotkey
-
+ |
+| _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Beschreibung des Hotkey |
 
 
 #### Rückgabe:
@@ -84,10 +80,9 @@ Gibt den Namen des Spielers zurück.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -107,10 +102,9 @@ Gibt den Namen des Territoriums zurück.
 
 #### Parameters:
 
-_TerritoryID
-<span class="type">number</span>
- ID des Territoriums
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _TerritoryID | <span class="type">number</span> |  ID des Territoriums |
 
 
 #### Rückgabe:
@@ -134,10 +128,9 @@ Versteckt das Baumenü oder blendet es ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -153,10 +146,9 @@ Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -172,10 +164,9 @@ Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -191,10 +182,9 @@ Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -210,10 +200,9 @@ Versteckt den Button zur Heldenselektion oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -229,10 +218,9 @@ Graut die Minimap aus oder macht sie wieder verwendbar.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -248,10 +236,9 @@ Versteckt den Button des Produktionsmenü oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -267,10 +254,9 @@ Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -286,10 +272,9 @@ Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -305,10 +290,9 @@ Versteckt den Button des Wettermenüs oder blendet ihn ein.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Widget versteckt
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
 
 
 
@@ -320,10 +304,9 @@ Entfernt eine Beschreibung eines benutzerdefinierten Hotkeys.
 
 #### Parameters:
 
-_ID
-<span class="type">number</span>
- Index in Table
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |  Index in Table |
 
 
 
@@ -356,22 +339,12 @@ Setzt einen Icon aus einer Icon Matrix.
 
 #### Parameters:
 
-_WidgetID
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Widgetpfad oder ID
-
-_Coordinates
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Koordinaten [Format: {x, y, addon}]
-
-_Size
-<span class="type">number</span>
- (Optional) Größe des Icon
-
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- (Optional) Base Name der Icon Matrix
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _WidgetID | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Widgetpfad oder ID |
+| _Coordinates | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Koordinaten [Format: {x, y, addon}] |
+| _Size | <span class="type">number</span> |  (Optional) Größe des Icon |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  (Optional) Base Name der Icon Matrix |
 
 
 
@@ -402,22 +375,12 @@ Setzt eine andere Spielerfarbe.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Color
-<span class="type">number</span>
- Spielerfarbe
-
-_Logo
-<span class="type">number</span>
- Logo (optional)
-
-_Pattern
-<span class="type">number</span>
- Pattern (optional)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Color | <span class="type">number</span> |  Spielerfarbe |
+| _Logo | <span class="type">number</span> |  Logo (optional) |
+| _Pattern | <span class="type">number</span> |  Pattern (optional) |
 
 
 
@@ -433,14 +396,10 @@ Gibt dem Spieler einen neuen Namen.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Spielers |
 
 
 
@@ -468,14 +427,10 @@ Setzt das Portrait eines Spielers.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Portrait
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Models
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Portrait | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Models |
 
 
 
@@ -506,35 +461,22 @@ _Portrait
 
 #### Parameters:
 
-_Title
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>    Titel des Tooltip
 </code></pre>
-
-
-_Text
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>     Text des Tooltip
 </code></pre>
-
-
-_DisabledText
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Textzusatz wenn inaktiv
-
-_Costs
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
+ |
+| _DisabledText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Textzusatz wenn inaktiv |
+| _Costs | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |
 <pre><code>    Kostentabelle
 </code></pre>
-
-
-_InSettlement
-<span class="type">boolean</span>
- Kosten in Siedlung suchen
-
+ |
+| _InSettlement | <span class="type">boolean</span> |  Kosten in Siedlung suchen |
 
 
 
@@ -565,24 +507,17 @@ _InSettlement
 
 #### Parameters:
 
-_Title
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>    Titel des Tooltip
 </code></pre>
-
-
-_Text
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>     Text des Tooltip
 </code></pre>
-
-
-_DisabledText
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Textzusatz wenn inaktiv
-
+ |
+| _DisabledText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Textzusatz wenn inaktiv |
 
 
 
@@ -599,10 +534,9 @@ Setzt die Spielgeschwindigkeit auf Stufe 1 fest oder gibt sie wieder frei.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Speedbremse ist aktiv
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Speedbremse ist aktiv |
 
 
 

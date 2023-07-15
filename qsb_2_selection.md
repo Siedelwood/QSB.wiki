@@ -22,9 +22,9 @@ Die Optionen für selektierte Einheiten können individualisiert werden.
 
 Events, auf die reagiert werden kann.
 
-SelectionChanged
- Die Selektion hat sich geändert (Parameter: PlayerID, OldIdList, NewIdList)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| SelectionChanged |  |  Die Selektion hat sich geändert (Parameter: PlayerID, OldIdList, NewIdList) |
 
 
 
@@ -36,10 +36,9 @@ Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Deaktiviert (false) / Aktiviert (true)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Deaktiviert (false) / Aktiviert (true) |
 
 
 
@@ -61,10 +60,9 @@ Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Deaktiviert (false) / Aktiviert (true)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Deaktiviert (false) / Aktiviert (true) |
 
 
 
@@ -86,10 +84,9 @@ Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Deaktiviert (false) / Aktiviert (true)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Deaktiviert (false) / Aktiviert (true) |
 
 
 
@@ -111,10 +108,9 @@ Gibt alle selektierten Entities zurück.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -148,10 +144,9 @@ Gibt die ID des selektierten Entity zurück.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -181,16 +176,13 @@ Prüft ob das Entity selektiert ist.
 
 #### Parameters:
 
-_Entity
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |
 <pre><code>            Entity das selektiert sein soll (Skriptname oder ID)
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- ID des selektierenden Spielers
-
+ |
+| _PlayerID | <span class="type">number</span> |  ID des selektierenden Spielers |
 
 
 #### Rückgabe:

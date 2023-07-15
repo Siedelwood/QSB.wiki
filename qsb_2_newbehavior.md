@@ -21,24 +21,17 @@ Es muss eine Menge an Munition in der Kriegsmaschine erreicht werden.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-  Name des Kriegsgerät
-
-_Relation
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Name des Kriegsgerät |
+| _Relation | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>Mengenrelation
 </code></pre>
-
-
-_Amount
-<span class="type">number</span>
-
+ |
+| _Amount | <span class="type">number</span> |
 <pre><code>  Menge an Munition
 </code></pre>
-
-
+ |
 
 
 
@@ -52,10 +45,9 @@ Der Spieler muss mindestens den angegebenen Ruf erreichen.  Der Ruf muss
 
 #### Parameters:
 
-_Reputation
-<span class="type">number</span>
- Benötigter Ruf
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Reputation | <span class="type">number</span> |  Benötigter Ruf |
 
 
 
@@ -72,15 +64,11 @@ Ein beliebiger Spieler muss Soldaten eines anderen Spielers zerstören.
 
 #### Parameters:
 
-_PlayerA
- Angreifende Partei
-
-_PlayerB
- Zielpartei
-
-_Amount
- Menga an Soldaten
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerA |  |  Angreifende Partei |
+| _PlayerB |  |  Zielpartei |
+| _Amount |  |  Menga an Soldaten |
 
 
 
@@ -103,21 +91,14 @@ Eine Menge an Entities des angegebenen Spawnpoint muss zerstört werden.
 
 #### Parameters:
 
-_SpawnPoint
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Spawnpoint
-
-_Amount
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _SpawnPoint | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Spawnpoint |
+| _Amount | <span class="type">number</span> |
 <pre><code> Menge zu zerstörender Entities
 </code></pre>
-
-
-_Prefixed
-<span class="type">number</span>
-   Skriptname ist Präfix
-
+ |
+| _Prefixed | <span class="type">number</span> |    Skriptname ist Präfix |
 
 
 
@@ -130,21 +111,14 @@ Der Spieler muss eine Anzahl an Gegenständen finden, die bei den angegebenen
 
 #### Parameters:
 
-_Positions
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Präfix aller durchnummerierten Enttities
-
-_Model
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Positions | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Präfix aller durchnummerierten Enttities |
+| _Model | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Model für alle Gegenstände
 </code></pre>
-
-
-_Distance
-<span class="type">number</span>
-  Aktivierungsdistanz (0 = Default = 300)
-
+ |
+| _Distance | <span class="type">number</span> |   Aktivierungsdistanz (0 = Default = 300) |
 
 
 
@@ -159,25 +133,15 @@ Ein Entity muss sich zu einem Ziel bewegen und eine Distanz unterschreiten.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Target
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Target | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Skriptname des Ziels
 </code></pre>
-
-
-_Distance
-<span class="type">number</span>
-   Entfernung
-
-_UseMarker
-<span class="type">boolean</span>
-  Ziel markieren
-
+ |
+| _Distance | <span class="type">number</span> |    Entfernung |
+| _UseMarker | <span class="type">boolean</span> |   Ziel markieren |
 
 
 
@@ -200,18 +164,11 @@ Der Spieler muss ein Gebäude mit einem Dieb ausspoinieren.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-  Skriptname des Gebäudes
-
-_CheatEarnings
-<span class="type">boolean</span>
-  Einnahmen generieren
-
-_DeleteThief
-<span class="type">boolean</span>
- Dieb nach Abschluss löschen
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Skriptname des Gebäudes |
+| _CheatEarnings | <span class="type">boolean</span> |   Einnahmen generieren |
+| _DeleteThief | <span class="type">boolean</span> |  Dieb nach Abschluss löschen |
 
 
 
@@ -230,14 +187,10 @@ Der Spieler muss ein bestimmtes Stadtgebäude bestehlen.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Gebäudes
-
-_CheatEarnings
-<span class="type">boolean</span>
-  Einnahmen generieren
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Gebäudes |
+| _CheatEarnings | <span class="type">boolean</span> |   Einnahmen generieren |
 
 
 
@@ -256,25 +209,15 @@ Der Spieler muss eine bestimmte Menge Gold mit Dieben stehlen.
 
 #### Parameters:
 
-_Amount
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Amount | <span class="type">number</span> |
 <pre><code>     Menge an Gold
 </code></pre>
-
-
-_TargetPlayerID
-<span class="type">number</span>
- Zielspieler (-1 für alle)
-
-_CheatEarnings
-<span class="type">boolean</span>
-  Einnahmen generieren
-
-_ShowProgress
-<span class="type">boolean</span>
-   Fortschritt ausgeben
-
+ |
+| _TargetPlayerID | <span class="type">number</span> |  Zielspieler (-1 für alle) |
+| _CheatEarnings | <span class="type">boolean</span> |   Einnahmen generieren |
+| _ShowProgress | <span class="type">boolean</span> |    Fortschritt ausgeben |
 
 
 
@@ -286,10 +229,9 @@ Der Spieler muss einen bestimmten Quest abschließen.
 
 #### Parameters:
 
-_QuestName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des Quest
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
 
 
 
@@ -301,14 +243,10 @@ _QuestName
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_NewOwner
-<span class="type">number</span>
-   PlayerID des Eigentümers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _NewOwner | <span class="type">number</span> |    PlayerID des Eigentümers |
 
 
 
@@ -325,17 +263,13 @@ _NewOwner
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Model
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Model | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Neues Model
 </code></pre>
-
-
+ |
 
 
 
@@ -351,28 +285,18 @@ _Model
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Target
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Target | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Skriptname des Ziels
 </code></pre>
-
-
-_LookAt
-<span class="type">boolean</span>
-
+ |
+| _LookAt | <span class="type">boolean</span> |
 <pre><code> Gegenüberstellen
 </code></pre>
-
-
-_Distance
-<span class="type">number</span>
-   Relative Entfernung (nur mit _LookAt)
-
+ |
+| _Distance | <span class="type">number</span> |    Relative Entfernung (nur mit _LookAt) |
 
 
 
@@ -384,17 +308,13 @@ _Distance
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Visible
-<span class="type">boolean</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Visible | <span class="type">boolean</span> |
 <pre><code>Sichtbarkeit an/aus
 </code></pre>
-
-
+ |
 
 
 
@@ -411,14 +331,10 @@ Macht das Entity verwundbar oder unverwundbar.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Vulnerable
-<span class="type">boolean</span>
- Verwundbarkeit an/aus
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Vulnerable | <span class="type">boolean</span> |  Verwundbarkeit an/aus |
 
 
 
@@ -430,17 +346,13 @@ _Vulnerable
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Visible
-<span class="type">boolean</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Visible | <span class="type">boolean</span> |
 <pre><code>Sichtbarkeit an/aus
 </code></pre>
-
-
+ |
 
 
 
@@ -452,14 +364,10 @@ Gibt oder entzieht einem KI-Spieler die Kontrolle über ein Entity.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Controlled
-<span class="type">boolean</span>
- Durch KI kontrollieren an/aus
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Controlled | <span class="type">boolean</span> |  Durch KI kontrollieren an/aus |
 
 
 
@@ -471,14 +379,10 @@ _Controlled
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_NewOwner
-<span class="type">number</span>
-   PlayerID des Eigentümers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _NewOwner | <span class="type">number</span> |    PlayerID des Eigentümers |
 
 
 
@@ -497,28 +401,18 @@ Bewegt einen Siedler relativ zu einem Zielpunkt.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-  Skriptname des Entity
-
-_Destination
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Ziels
-
-_Distance
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Skriptname des Entity |
+| _Destination | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Ziels |
+| _Distance | <span class="type">number</span> |
 <pre><code>Entfernung
 </code></pre>
-
-
-_Angle
-<span class="type">number</span>
-
+ |
+| _Angle | <span class="type">number</span> |
 <pre><code>   Winkel
 </code></pre>
-
-
+ |
 
 
 
@@ -535,17 +429,13 @@ _Angle
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Model
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Model | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Neues Model
 </code></pre>
-
-
+ |
 
 
 
@@ -562,28 +452,18 @@ _Model
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Target
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Target | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Skriptname des Ziels
 </code></pre>
-
-
-_LookAt
-<span class="type">number</span>
-
+ |
+| _LookAt | <span class="type">number</span> |
 <pre><code> Gegenüberstellen
 </code></pre>
-
-
-_Distance
-<span class="type">number</span>
-   Relative Entfernung (nur mit _LookAt)
-
+ |
+| _Distance | <span class="type">number</span> |    Relative Entfernung (nur mit _LookAt) |
 
 
 
@@ -600,14 +480,10 @@ Macht das Entity verwundbar oder unverwundbar.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
-_Vulnerable
-<span class="type">boolean</span>
- Verwundbarkeit an/aus
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
+| _Vulnerable | <span class="type">boolean</span> |  Verwundbarkeit an/aus |
 
 
 
@@ -635,11 +511,11 @@ Aktiviert/Deaktiviert optionale Communityfeatures wie Rückbau, Viehzucht, etc.
 
 #### Parameters:
 
-...
+| Name | Typ | Beschreibung |
+|---|---|---|
+| ... |  |
 
-
-
-
+ |
 
 
 
@@ -651,10 +527,9 @@ Startet den Quest, sobald die Munition in der Kriegsmaschine erschöpft ist.
 
 #### Parameters:
 
-_ScriptName
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Skriptname des Entity
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Entity |
 
 
 
@@ -666,49 +541,30 @@ Startet den Quest, sobald mindestens X von Y Quests fehlgeschlagen sind.
 
 #### Parameters:
 
-_MinAmount
-<span class="type">number</span>
- Mindestens zu verlieren (max. 5)
-
-_QuestAmount
-<span class="type">number</span>
- Anzahl geprüfter Quests (max. 5 und >= _MinAmount)
-
-_Quest1
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _MinAmount | <span class="type">number</span> |  Mindestens zu verlieren (max. 5) |
+| _QuestAmount | <span class="type">number</span> |  Anzahl geprüfter Quests (max. 5 und >= _MinAmount) |
+| _Quest1 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Name des 1. Quest
 </code></pre>
-
-
-_Quest2
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Quest2 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Name des 2. Quest
 </code></pre>
-
-
-_Quest3
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Quest3 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Name des 3. Quest
 </code></pre>
-
-
-_Quest4
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Quest4 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Name des 4. Quest
 </code></pre>
-
-
-_Quest5
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+ |
+| _Quest5 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code>  Name des 5. Quest
 </code></pre>
-
-
+ |
 
 
 
@@ -720,14 +576,10 @@ Startet den Quest, wenn exakt einer von beiden Quests fehlgeschlagen ist.
 
 #### Parameters:
 
-_QuestName1
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des ersten Quest
-
-_QuestName2
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des zweiten Quest
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName1 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des ersten Quest |
+| _QuestName2 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des zweiten Quest |
 
 
 
@@ -739,14 +591,10 @@ Startet den Quest, wenn exakt einer von beiden Quests erfolgreich ist.
 
 #### Parameters:
 
-_QuestName1
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des ersten Quest
-
-_QuestName2
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Name des zweiten Quest
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName1 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des ersten Quest |
+| _QuestName2 | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des zweiten Quest |
 
 
 

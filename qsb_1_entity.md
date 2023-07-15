@@ -17,42 +17,20 @@ Ermöglicht, Entities suchen und auf bestimmte Ereignisse reagieren.
 
 Events, auf die reagiert werden kann.
 
-EntitySpawned
- Ein Entity wurde aus einem Spawner erzeugt. (Parameter: EntityID, PlayerID, SpawnerID)
-
-SettlerAttracted
- Ein Siedler kommt in die Siedlung. (Parameter: EntityID, PlayerID)
-
-EntityDestroyed
- Ein Entity wurde zerstört. Wird auch durch Spieler ändern ausgelöst! (Parameter: EntityID, PlayerID)
-
-EntityHurt
- Ein Entity wurde angegriffen. (Parameter: AttackedEntityID, AttackedPlayerID, AttackingEntityID, AttackingPlayerID)
-
-EntityKilled
- Ein Entity wurde getötet. (Parameter: KilledEntityID, KilledPlayerID, KillerEntityID, KillerPlayerID)
-
-EntityOwnerChanged
- Ein Entity wechselt den Besitzer. (Parameter: OldIDList, OldPlayer, NewIDList, OldPlayer)
-
-EntityResourceChanged
- Resourcen im Entity verändern sich. (Parameter: EntityID, GoodType, OldAmount, NewAmount)
-
-BuildingConstructed
- Ein Gebäude wurde fertiggestellt. (Parameter: BuildingID, PlayerID)
-
-BuildingUpgraded
- Ein Gebäude wurde aufgewertet. (Parameter: BuildingID, PlayerID, NewUpgradeLevel)
-
-BuildingUpgradeCollapsed
- Eine Ausbaustufe eines Gebäudes wurde zerstört. (Parameter: BuildingID, PlayerID, NewUpgradeLevel)
-
-ThiefInfiltratedBuilding
- Ein Dieb hat ein Gebäude infiltriert. (Parameter: ThiefID, PlayerID, BuildingID, BuildingPlayerID)
-
-ThiefDeliverEarnings
- Ein Dieb liefert seine Beute ab. (Parameter: ThiefID, PlayerID, BuildingID, BuildingPlayerID, GoldAmount)
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| EntitySpawned |  |  Ein Entity wurde aus einem Spawner erzeugt. (Parameter: EntityID, PlayerID, SpawnerID) |
+| SettlerAttracted |  |  Ein Siedler kommt in die Siedlung. (Parameter: EntityID, PlayerID) |
+| EntityDestroyed |  |  Ein Entity wurde zerstört. Wird auch durch Spieler ändern ausgelöst! (Parameter: EntityID, PlayerID) |
+| EntityHurt |  |  Ein Entity wurde angegriffen. (Parameter: AttackedEntityID, AttackedPlayerID, AttackingEntityID, AttackingPlayerID) |
+| EntityKilled |  |  Ein Entity wurde getötet. (Parameter: KilledEntityID, KilledPlayerID, KillerEntityID, KillerPlayerID) |
+| EntityOwnerChanged |  |  Ein Entity wechselt den Besitzer. (Parameter: OldIDList, OldPlayer, NewIDList, OldPlayer) |
+| EntityResourceChanged |  |  Resourcen im Entity verändern sich. (Parameter: EntityID, GoodType, OldAmount, NewAmount) |
+| BuildingConstructed |  |  Ein Gebäude wurde fertiggestellt. (Parameter: BuildingID, PlayerID) |
+| BuildingUpgraded |  |  Ein Gebäude wurde aufgewertet. (Parameter: BuildingID, PlayerID, NewUpgradeLevel) |
+| BuildingUpgradeCollapsed |  |  Eine Ausbaustufe eines Gebäudes wurde zerstört. (Parameter: BuildingID, PlayerID, NewUpgradeLevel) |
+| ThiefInfiltratedBuilding |  |  Ein Dieb hat ein Gebäude infiltriert. (Parameter: ThiefID, PlayerID, BuildingID, BuildingPlayerID) |
+| ThiefDeliverEarnings |  |  Ein Dieb liefert seine Beute ab. (Parameter: ThiefID, PlayerID, BuildingID, BuildingPlayerID, GoldAmount) |
 
 
 
@@ -70,10 +48,9 @@ Führt eine benutzerdefinierte Suche nach Entities aus.
 
 #### Parameters:
 
-_Filter
-<span class="type">function</span>
- Funktion zur Filterung
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Filter | <span class="type">function</span> |  Funktion zur Filterung |
 
 
 #### Rückgabe:
@@ -119,17 +96,13 @@ Findet <u>alle</u> Entities.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |
 <pre><code>           (Optional) ID des Besitzers
 </code></pre>
-
-
-_WithoutDefeatResistant
-<span class="type">boolean</span>
- (Optional) Niederlageresistente Entities filtern
-
+ |
+| _WithoutDefeatResistant | <span class="type">boolean</span> |  (Optional) Niederlageresistente Entities filtern |
 
 
 #### Rückgabe:
@@ -172,10 +145,9 @@ Findet alle Entities deren Skriptname das Suchwort enthält.
 
 #### Parameters:
 
-_Pattern
-<span class="type">number</span>
- Suchwort
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Pattern | <span class="type">number</span> |  Suchwort |
 
 
 #### Rückgabe:
@@ -216,24 +188,15 @@ Findet alle Entities der Kategorie in einem Gebiet.
 
 #### Parameters:
 
-_Area
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Area | <span class="type">number</span> |
 <pre><code> Größe des Suchgebiet
 </code></pre>
-
-
-_Position
- Mittelpunkt (EntityID, Skriptname oder Table)
-
-_Category
-<span class="type">number</span>
- Category des Entity
-
-_PlayerID
-<span class="type">number</span>
- (Optional) ID des Besitzers
-
+ |
+| _Position |  |  Mittelpunkt (EntityID, Skriptname oder Table) |
+| _Category | <span class="type">number</span> |  Category des Entity |
+| _PlayerID | <span class="type">number</span> |  (Optional) ID des Besitzers |
 
 
 #### Rückgabe:
@@ -273,18 +236,11 @@ Findet alle Entities der Kategorie in einem Territorium.
 
 #### Parameters:
 
-_Territory
-<span class="type">number</span>
- Territorium für die Suche
-
-_Category
-<span class="type">number</span>
-  Category des Entity
-
-_PlayerID
-<span class="type">number</span>
-  (Optional) ID des Besitzers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Territory | <span class="type">number</span> |  Territorium für die Suche |
+| _Category | <span class="type">number</span> |   Category des Entity |
+| _PlayerID | <span class="type">number</span> |   (Optional) ID des Besitzers |
 
 
 #### Rückgabe:
@@ -324,27 +280,18 @@ Findet alle Entities des Typs in einem Gebiet.
 
 #### Parameters:
 
-_Area
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Area | <span class="type">number</span> |
 <pre><code> Größe des Suchgebiet
 </code></pre>
-
-
-_Position
- Mittelpunkt (EntityID, Skriptname oder Table)
-
-_Type
-<span class="type">number</span>
-
+ |
+| _Position |  |  Mittelpunkt (EntityID, Skriptname oder Table) |
+| _Type | <span class="type">number</span> |
 <pre><code> Typ des Entity
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- (Optional) ID des Besitzers
-
+ |
+| _PlayerID | <span class="type">number</span> |  (Optional) ID des Besitzers |
 
 
 #### Rückgabe:
@@ -384,21 +331,14 @@ Findet alle Entities des Typs in einem Territorium.
 
 #### Parameters:
 
-_Territory
-<span class="type">number</span>
- Territorium für die Suche
-
-_Type
-<span class="type">number</span>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Territory | <span class="type">number</span> |  Territorium für die Suche |
+| _Type | <span class="type">number</span> |
 <pre><code>  Typ des Entity
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
-  (Optional) ID des Besitzers
-
+ |
+| _PlayerID | <span class="type">number</span> |   (Optional) ID des Besitzers |
 
 
 #### Rückgabe:
@@ -442,10 +382,9 @@ Deaktiviert die Standardaktion wenn ein Dieb in eine Kirche eindringt.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Standardeffekt deaktiviert
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Standardeffekt deaktiviert |
 
 
 
@@ -473,10 +412,9 @@ Deaktiviert die Standardaktion wenn ein Dieb einen Brunnen sabotiert.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Standardeffekt deaktiviert
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Standardeffekt deaktiviert |
 
 
 
@@ -505,10 +443,9 @@ Deaktiviert die Standardaktion wenn ein Dieb in ein Lagerhaus eindringt.
 
 #### Parameters:
 
-_Flag
-<span class="type">boolean</span>
- Standardeffekt deaktiviert
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Standardeffekt deaktiviert |
 
 
 

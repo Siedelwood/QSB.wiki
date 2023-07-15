@@ -66,15 +66,11 @@ Aufträge können über das Skript erstellt werden.
 
 Die Abschlussarten eines Quest Segment.
 
-Success
- Phase muss erfolgreich abgeschlossen werden.
-
-Failure
- Phase muss fehlschlagen.
-
-Ignore
-  Erfolg und Misserfolg werden geleichermaßen akzeptiert.
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| Success |  |  Phase muss erfolgreich abgeschlossen werden. |
+| Failure |  |  Phase muss fehlschlagen. |
+| Ignore |  |   Erfolg und Misserfolg werden geleichermaßen akzeptiert. |
 
 
 
@@ -116,10 +112,9 @@ Erstellt einen verschachtelten Auftrag.
 
 #### Parameters:
 
-_Data
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Daten des Quest
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Daten des Quest |
 
 
 #### Rückgabe:
@@ -222,10 +217,9 @@ Erstellt einen Quest.
 
 #### Parameters:
 
-_Data
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Questdefinition
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Questdefinition |
 
 
 #### Rückgabe:

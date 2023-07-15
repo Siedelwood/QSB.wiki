@@ -17,39 +17,29 @@ Ermöglicht Briefings für verschiedene Verwendungszwecke.
 
 Events, auf die reagiert werden kann.
 
-BriefingStarted
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| BriefingStarted |  |
 <pre><code>       Ein Briefing beginnt (Parameter: PlayerID, BriefingTable)
 </code></pre>
-
-
-BriefingEnded
-
+ |
+| BriefingEnded |  |
 <pre><code>         Ein Briefing endet (Parameter: PlayerID, BriefingTable)
 </code></pre>
-
-
-BriefingPageShown
-
+ |
+| BriefingPageShown |  |
 <pre><code>     Ein Briefing endet (Parameter: PlayerID, PageIndex)
 </code></pre>
-
-
-BriefingSkipButtonPressed
- Der Spieler überspringt eine Seite (Parameter: PlayerID)
-
-BriefingOptionSelected
-
+ |
+| BriefingSkipButtonPressed |  |  Der Spieler überspringt eine Seite (Parameter: PlayerID) |
+| BriefingOptionSelected |  |
 <pre><code>Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID)
 </code></pre>
-
-
-BriefingLeftClick
-
+ |
+| BriefingLeftClick |  |
 <pre><code>     Left Mouse wurde während des Briefings gedrückt (Parameter: PlayerID)
 </code></pre>
-
-
+ |
 
 
 
@@ -65,10 +55,9 @@ Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
 
 #### Parameters:
 
-_Briefing
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Briefing Definition
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Briefing | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Briefing Definition |
 
 
 #### Rückgabe:
@@ -114,10 +103,9 @@ Prüft ob für den Spieler gerade ein Briefing aktiv ist.
 
 #### Parameters:
 
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
 #### Rückgabe:
@@ -252,21 +240,14 @@ Startet ein Briefing.
 
 #### Parameters:
 
-_Briefing
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Definition des Briefing
-
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Briefing | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des Briefing |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Name des Briefing
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- Empfänger des Briefing
-
+ |
+| _PlayerID | <span class="type">number</span> |  Empfänger des Briefing |
 
 
 
@@ -557,10 +538,9 @@ Erzeugt eine neue Seite für das Briefing.
 
 #### Parameters:
 
-_Data
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
- Daten der Seite
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Daten der Seite |
 
 
 #### Rückgabe:
@@ -702,9 +682,9 @@ Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
 #### Parameters:
 
-...
- Daten der Seite
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| ... |  |  Daten der Seite |
 
 
 #### Rückgabe:
@@ -750,14 +730,10 @@ Ruft die Funktion auf und startet das enthaltene Briefing.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Bezeichner des Briefing
-
-_Briefing
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Funktionsname als String
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Bezeichner des Briefing |
+| _Briefing | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Funktionsname als String |
 
 
 
@@ -772,14 +748,10 @@ Ruft die Funktion auf und startet das enthaltene Briefing.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-   Bezeichner des Briefing
-
-_Briefing
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
- Funktionsname als String
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Bezeichner des Briefing |
+| _Briefing | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Funktionsname als String |
 
 
 
@@ -791,21 +763,14 @@ Prüft, ob ein Briefing beendet ist und startet dann den Quest.
 
 #### Parameters:
 
-_Name
-<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
 <pre><code> Bezeichner des Briefing
 </code></pre>
-
-
-_PlayerID
-<span class="type">number</span>
- ID des Spielers
-
-_Waittime
-<span class="type">number</span>
- (optional) Wartezeit in Sekunden
-
+ |
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Waittime | <span class="type">number</span> |  (optional) Wartezeit in Sekunden |
 
 
 
