@@ -7,7 +7,7 @@ Offnet das Chatfenster für eine Eingabe.
 ### API.DisableAutoSave (_Flag)
 
 Deaktiviert das automatische Speichern der History Edition.
-
+  
 
 ### Parameters:
 
