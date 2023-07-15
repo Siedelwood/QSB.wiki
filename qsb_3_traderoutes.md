@@ -329,6 +329,14 @@ _RouteName
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Job ID
+</ol>
+
 
 ### Verwandte Themen:
 <ul>

@@ -64,6 +64,14 @@ _Cutscene
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">function</span></span>
+<a href="#AP">AP</a>
+</ol>
+
 
 
 **Beispiel:**
@@ -88,6 +96,14 @@ _PlayerID
  ID des Spielers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Cutscene ist aktiv
+</ol>
 
 
 

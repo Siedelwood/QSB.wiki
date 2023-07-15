@@ -88,6 +88,14 @@ _Area
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
+
 
 
 **Beispiel:**
@@ -122,6 +130,14 @@ _Territory
  ID oder Name des Territorium
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
 
 
 
@@ -166,6 +182,14 @@ _Message
   (Optional) Nachricht für Bau gesperrt (String, Table)
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
 
 
 
@@ -217,6 +241,14 @@ _Area
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
+
 
 
 **Beispiel:**
@@ -254,6 +286,14 @@ _Territory
  ID oder Name des Territorium
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
 
 
 
@@ -299,6 +339,14 @@ _Message
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
+
 
 
 **Beispiel:**
@@ -342,6 +390,14 @@ _Area
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
+
 
 
 **Beispiel:**
@@ -372,6 +428,14 @@ _Territory
  ID oder Name des Territorium
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
 
 
 
@@ -411,6 +475,14 @@ _Area
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
+
 
 
 **Beispiel:**
@@ -441,6 +513,14 @@ _Territory
  ID oder Name des Territorium
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Einschränkung
+</ol>
 
 
 
@@ -512,6 +592,14 @@ _Area
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Protektion
+</ol>
+
 
 
 **Beispiel:**
@@ -546,6 +634,14 @@ _Territory
  ID oder Name des Territorium
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Protektion
+</ol>
 
 
 
@@ -590,6 +686,14 @@ _Message
   (Optional) Nachricht für Abriss gesperrt (String, Table)
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Protektion
+</ol>
 
 
 
@@ -641,6 +745,14 @@ _Area
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Protektion
+</ol>
+
 
 
 **Beispiel:**
@@ -679,6 +791,14 @@ _Territory
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Protektion
+</ol>
+
 
 
 **Beispiel:**
@@ -710,6 +830,14 @@ _ScriptName
  Skriptname des Entity
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Protektion
+</ol>
 
 
 

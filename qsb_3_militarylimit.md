@@ -41,6 +41,14 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Aktuelles Soldatenlimit
+</ol>
+
 
 
 **Beispiel:**

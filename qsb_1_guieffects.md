@@ -222,6 +222,14 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Zustand des Kinoevent
+</ol>
+
 
 
 ### API.IsCinematicEventActive (_PlayerID)
@@ -236,6 +244,14 @@ _PlayerID
  ID des Spielers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Kinoevent ist aktiv
+</ol>
 
 
 
@@ -341,6 +357,14 @@ _Data
  Konfiguration
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
+Name des zugeordneten Event
+</ol>
 
 
 

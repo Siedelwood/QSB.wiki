@@ -60,6 +60,17 @@ _Dialog
 
 
 
+#### Rückgabe:
+
+    <ol>
+<li>
+<span><span class="type">function</span></span>
+<a href="#AP">AP</a></li>
+<li>
+<span><span class="type">function</span></span>
+<a href="#ASP">ASP</a></li>
+</ol>
+
 
 
 **Beispiel:**
@@ -87,6 +98,14 @@ _PlayerID
  ID des Spielers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Dialog ist aktiv
+</ol>
 
 
 
@@ -338,6 +357,14 @@ _Page
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Refernez auf die angelegte Seite
+</ol>
+
 
 
 **Beispiel:**
@@ -466,6 +493,14 @@ _Action
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Referenz auf die Seite
+</ol>
 
 
 

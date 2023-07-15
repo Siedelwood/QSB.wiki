@@ -67,6 +67,14 @@ _Description
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Index oder Fehlercode
+</ol>
+
 
 
 ### API.GetPlayerName (_PlayerID)
@@ -82,6 +90,14 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
+Name des Spielers
+</ol>
+
 
 
 ### API.GetTerritoryName (_TerritoryID)
@@ -96,6 +112,14 @@ _TerritoryID
  ID des Territoriums
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
+Name des Territorium
+</ol>
 
 
 

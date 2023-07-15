@@ -69,6 +69,13 @@ _Text
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+Übersetzten Text oder Table mit Texten
+</ol>
+
 
 
 **Beispiel:**
@@ -262,6 +269,13 @@ _Message
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+Ersetzter Text
+</ol>
+
 
 
 **Beispiel:**
@@ -379,6 +393,14 @@ _Name
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des neuen Script Event
+</ol>
 
 
 
@@ -506,6 +528,14 @@ _Value
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Wahrheitswert
+</ol>
+
 
 
 **Beispiel:**
@@ -605,6 +635,13 @@ _Default
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+Wert
+</ol>
+
 
 
 **Beispiel:**
@@ -640,6 +677,14 @@ _Function
  Listener Funktion
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Listener
+</ol>
 
 
 ### Verwandte Themen:
@@ -821,6 +866,14 @@ _SV
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Ermittelter Wert
+</ol>
+
 
 
 **Beispiel:**
@@ -852,6 +905,14 @@ _SV
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Ermittelter Wert
+</ol>
 
 
 
@@ -951,6 +1012,14 @@ _Value
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Konvertierte Ganzzahl
+</ol>
+
 
 
 **Beispiel:**
@@ -975,6 +1044,14 @@ _Value
  Gleitkommazahl
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Konvertierte Ganzzahl
+</ol>
 
 
 
@@ -4127,6 +4204,14 @@ Gibt die Version des Spiels zurück.
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Spiel ist History Edition
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -4149,6 +4234,14 @@ Gibt die Variante des Spiels zurück.
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Spiel ist History Edition
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -4170,6 +4263,14 @@ Gibt die Skriptumgebung zurück.
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Spiel ist History Edition
+</ol>
 
 
 ### Verwandte Themen:
@@ -4194,6 +4295,14 @@ Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Spiel ist History Edition
+</ol>
 
 
 
@@ -4253,6 +4362,14 @@ _Overtake
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Entity-ID des erzeugten Wagens
+</ol>
+
 
 
 **Beispiel:**
@@ -4281,6 +4398,14 @@ _EntityID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
+Skriptname
+</ol>
+
 
 
 ### API.RealTimeGetSecondsPassedSinceGameStart ()
@@ -4288,6 +4413,14 @@ _EntityID
 Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Vergangene reale Zeit
+</ol>
 
 
 
@@ -4336,6 +4469,14 @@ _Function
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Jobs
+</ol>
+
 
 
 **Beispiel:**
@@ -4372,6 +4513,14 @@ _Function
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Job ID
+</ol>
 
 
 
@@ -4416,6 +4565,14 @@ _Function
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Job ID
+</ol>
 
 
 ### Verwandte Themen:
@@ -4466,6 +4623,14 @@ _JobID
  ID des Jobs
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Job ist aktiv
+</ol>
 
 
 
@@ -4557,6 +4722,14 @@ _Function
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Verzögerung
+</ol>
+
 
 
 **Beispiel:**
@@ -4599,6 +4772,14 @@ _Function
  Liste der Argumente
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Verzögerung
+</ol>
 
 
 
@@ -4643,6 +4824,14 @@ _Function
  Liste der Argumente
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID der Verzögerung
+</ol>
 
 
 
@@ -5116,6 +5305,17 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+<li>
+<span><span class="type">number</span></span>
+ID des Player</li>
+<li>
+<span><span class="type">number</span></span>
+Slot ID des Player</li>
+</ol>
+
 
 
 ### API.GetSlotPlayerID (_SlotID)
@@ -5137,6 +5337,17 @@ _SlotID
 
 
 
+#### Rückgabe:
+
+    <ol>
+<li>
+<span><span class="type">number</span></span>
+Slot ID des Player</li>
+<li>
+<span><span class="type">number</span></span>
+ID des Player</li>
+</ol>
+
 
 
 ### API.GetActivePlayers ()
@@ -5148,6 +5359,14 @@ Gibt eine Liste aller Spieler im Spiel zurück.
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste der aktiven Spieler
+</ol>
 
 
 
@@ -5161,6 +5380,14 @@ Gibt alle Spieler zurück, auf die gerade gewartet wird.
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste der aktiven Spieler
+</ol>
+
 
 
 ### API.IsMultiplayerLoaded ()
@@ -5172,6 +5399,14 @@ Gibt zurück, ob die Sitzung geladen wurde.
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Sitzung ist geladen
+</ol>
 
 
 
@@ -5208,6 +5443,14 @@ _NewOwner
  (optional) Neuer Besitzer
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Entity-ID des Entity
+</ol>
 
 
 
@@ -5254,6 +5497,14 @@ _Entity
  Entity (Scriptname oder ID)
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Aktuelle Gesundheit
+</ol>
 
 
 
@@ -5326,6 +5577,14 @@ Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Zufälliger Typ
+</ol>
+
 
 
 ### API.GetRandomMaleSettlerType ()
@@ -5336,6 +5595,14 @@ Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Zufälliger Typ
+</ol>
+
 
 
 ### API.GetRandomFemaleSettlerType ()
@@ -5345,6 +5612,14 @@ Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Zufälliger Typ
+</ol>
 
 
 
@@ -5359,6 +5634,14 @@ _Entity
  Entity (Skriptname oder ID)
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Menge an Soldaten
+</ol>
 
 
 
@@ -5458,6 +5741,13 @@ _List
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+Nähste Entity oder Position
+</ol>
+
 
 
 **Beispiel:**
@@ -5484,6 +5774,14 @@ _Entity
  Entity (Skriptname oder ID)
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Positionstabelle {X= x, Y= y, Z= z}
+</ol>
 
 
 
@@ -5542,6 +5840,14 @@ _Pos
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Position ist valide
+</ol>
+
 
 
 ### API.GetDistance (_Pos1, _Pos2)
@@ -5562,6 +5868,14 @@ _Pos2
  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table)
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Entfernung zwischen den Punkten
+</ol>
 
 
 
@@ -5629,6 +5943,14 @@ _Pos2
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Winkel zwischen den Punkten
+</ol>
+
 
 
 **Beispiel:**
@@ -5652,6 +5974,14 @@ Bestimmt die Durchschnittsposition mehrerer Entities.
  Positionen mit Komma getrennt
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Durchschnittsposition aller Positionen
+</ol>
 
 
 
@@ -5691,6 +6021,14 @@ _Percentage
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Position auf Linie
+</ol>
+
 
 
 **Beispiel:**
@@ -5727,6 +6065,14 @@ _Periode
  Anzahl an Positionen
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Positionen auf Linie
+</ol>
 
 
 
@@ -5768,6 +6114,14 @@ _Angle
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Position auf Kreisbahn
+</ol>
 
 
 
@@ -5817,6 +6171,14 @@ _Offset
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Positionend auf Kreisbahn
+</ol>
+
 
 
 **Beispiel:**
@@ -5844,6 +6206,14 @@ _Name
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Quest
+</ol>
+
 
 
 ### API.IsValidQuest (_QuestID)
@@ -5861,6 +6231,14 @@ _QuestID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Quest existiert
+</ol>
+
 
 
 ### API.IsValidQuestName (_Name)
@@ -5875,6 +6253,14 @@ _Name
  Name des Quest
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Name ist gültig
+</ol>
 
 
 

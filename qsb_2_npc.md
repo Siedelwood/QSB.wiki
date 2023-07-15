@@ -77,6 +77,14 @@ _Data
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+NPC Table
+</ol>
+
 
 
 **Beispiel:**
@@ -166,6 +174,14 @@ _Data
  NPC Table
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+NPC ist aktiv
+</ol>
 
 
 

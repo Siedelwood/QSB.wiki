@@ -76,6 +76,14 @@ _Filter
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit Ergebnissen
+</ol>
+
 
 
 **Beispiel:**
@@ -124,6 +132,14 @@ _WithoutDefeatResistant
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit Ergebnissen
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -161,6 +177,14 @@ _Pattern
  Suchwort
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit Ergebnissen
+</ol>
 
 
 ### Verwandte Themen:
@@ -212,6 +236,14 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit Ergebnissen
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -254,6 +286,14 @@ _PlayerID
   (Optional) ID des Besitzers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit Ergebnissen
+</ol>
 
 
 ### Verwandte Themen:
@@ -307,6 +347,14 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit Ergebnissen
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -352,6 +400,14 @@ _PlayerID
   (Optional) ID des Besitzers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit Ergebnissen
+</ol>
 
 
 ### Verwandte Themen:

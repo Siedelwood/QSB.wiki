@@ -181,6 +181,14 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Anzahl angebote
+</ol>
+
 
 
 **Beispiel:**
@@ -209,6 +217,14 @@ _PlayerID
  Player ID
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Angebotsinformationen
+</ol>
 
 
 
@@ -251,6 +267,14 @@ _GoodOrEntityType
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Menge an Angeboten
+</ol>
+
 
 
 **Beispiel:**
@@ -281,6 +305,14 @@ _GoodOrEntityType
  Warentyp oder Entitytyp
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Ware wird angeboten
+</ol>
 
 
 

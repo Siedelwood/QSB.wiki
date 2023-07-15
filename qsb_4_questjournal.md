@@ -156,6 +156,14 @@ _Text
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des neuen Eintrags
+</ol>
+
 
 
 **Beispiel:**

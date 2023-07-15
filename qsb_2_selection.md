@@ -117,6 +117,14 @@ _PlayerID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+ID des selektierten Entities
+</ol>
+
 
 
 **Beispiel:**
@@ -145,6 +153,14 @@ _PlayerID
  ID des Spielers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des selektierten Entities
+</ol>
 
 
 
@@ -176,6 +192,14 @@ _PlayerID
  ID des selektierenden Spielers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Entity ist selektiert
+</ol>
 
 
 

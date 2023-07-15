@@ -78,6 +78,14 @@ _Dest
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Kopie der Tabelle
+</ol>
+
 
 
 **Beispiel:**
@@ -111,6 +119,14 @@ _Table
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Wert gefunden
+</ol>
+
 
 
 **Beispiel:**
@@ -142,6 +158,14 @@ _EntityID
  Entity ID
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
+Skriptname
+</ol>
 
 
 
@@ -203,6 +227,14 @@ _Entity
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Positionstabelle {X= x, Y= y, Z= z}
+</ol>
+
 
 
 **Beispiel:**
@@ -242,6 +274,14 @@ _Action
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Vergangene reale Zeit
+</ol>
+
 
 
 ### API.Round (_Value, _DecimalDigits)
@@ -270,6 +310,14 @@ _DecimalDigits
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+Abgerundete Zahl
+</ol>
+
 
 
 ### API.ValidatePosition (_Pos)
@@ -292,6 +340,14 @@ _Pos
  Positionstable {X= x, Y= y}
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Position ist valide
+</ol>
 
 
 
@@ -328,6 +384,14 @@ _Function
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Jobs
+</ol>
 
 
 

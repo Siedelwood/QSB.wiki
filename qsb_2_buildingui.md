@@ -67,6 +67,14 @@ _Update
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Bindung
+</ol>
+
 
 
 **Beispiel:**
@@ -143,6 +151,14 @@ _Update
   Funktion für Anzeige und Verfügbarkeit
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Bindung
+</ol>
 
 
 
@@ -221,6 +237,14 @@ _Update
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Bindung
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -287,6 +311,14 @@ _Update
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Bindung
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -332,6 +364,14 @@ _Update
   Funktion für Anzeige und Verfügbarkeit
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Bindung
+</ol>
 
 
 ### Verwandte Themen:
@@ -392,6 +432,14 @@ _Update
   Funktion für Anzeige und Verfügbarkeit
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Bindung
+</ol>
 
 
 ### Verwandte Themen:

@@ -122,6 +122,14 @@ _Data
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
+Name des Nested Quest oder nil bei Fehler
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -219,6 +227,17 @@ _Data
  Questdefinition
 
 
+
+#### Rückgabe:
+
+    <ol>
+<li>
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
+Name des Quests</li>
+<li>
+<span><span class="type">number</span></span>
+Gesamtzahl Quests</li>
+</ol>
 
 
 ### Verwandte Themen:

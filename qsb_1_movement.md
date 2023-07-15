@@ -369,6 +369,14 @@ _ID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Der Pfad wird gesucht
+</ol>
+
 
 
 **Beispiel:**
@@ -396,6 +404,14 @@ _ID
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Der Pfad existiert
+</ol>
+
 
 
 **Beispiel:**
@@ -422,6 +438,14 @@ _ID
  ID des Pfad
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Liste mit IDs
+</ol>
 
 
 
@@ -471,6 +495,14 @@ _NodeFilter
 
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">number</span></span>
+ID des Pfad
+</ol>
 
 
 

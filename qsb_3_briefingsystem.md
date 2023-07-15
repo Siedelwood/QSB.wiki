@@ -71,6 +71,17 @@ _Briefing
 
 
 
+#### Rückgabe:
+
+    <ol>
+<li>
+<span><span class="type">function</span></span>
+<a href="#AP">AP</a></li>
+<li>
+<span><span class="type">function</span></span>
+<a href="#ASP">ASP</a></li>
+</ol>
+
 
 ### Verwandte Themen:
 <ul>
@@ -108,6 +119,14 @@ _PlayerID
  ID des Spielers
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><span class="type">boolean</span></span>
+Briefing ist aktiv
+</ol>
 
 
 
@@ -544,6 +563,14 @@ _Data
 
 
 
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Erzeugte Seite
+</ol>
+
 
 
 **Beispiel:**
@@ -679,6 +706,14 @@ Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
  Daten der Seite
 
 
+
+#### Rückgabe:
+
+    <ol>
+
+<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
+Erzeugte Seite
+</ol>
 
 
 
