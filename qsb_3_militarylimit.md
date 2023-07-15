@@ -14,10 +14,7 @@ Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| ProducedThief |  |
-<pre><code> Ein Dieb wird rekrutiert (Parameter: EntityID, CastleID, CostsTable)
-</code></pre>
- |
+| ProducedThief |  |      Ein Dieb wird rekrutiert (Parameter: EntityID, CastleID, CostsTable) |
 | ProducedBattalion |  |  Ein Battalion wird rekrutiert (Parameter: EntityID, BarrackID, CostsTable) |
 | RefilledBattalion |  |  Ein Battalion wird aufgefüllt (Parameter: EntityID, BarrackID, SoldiersBefore, SoldiersAfter, CostsTable) |
 

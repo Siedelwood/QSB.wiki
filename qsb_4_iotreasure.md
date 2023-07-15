@@ -28,27 +28,12 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>  Name der zu ersetzenden Script Entity
-</code></pre>
- |
-| _Good | <span class="type">number</span> |
-<pre><code>  Warentyp
-</code></pre>
- |
-| _Min | <span class="type">number</span> |
-<pre><code>   Mindestmenge
-</code></pre>
- |
-| _Max | <span class="type">number</span> |
-<pre><code>   (Optional) Maximalmenge
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |       Name der zu ersetzenden Script Entity |
+| _Good | <span class="type">number</span> |       Warentyp |
+| _Min | <span class="type">number</span> |        Mindestmenge |
+| _Max | <span class="type">number</span> |        (Optional) Maximalmenge |
 | _Condition | <span class="type">number</span> |  (Optional) Bedingung zur Aktivierung |
-| _Action | <span class="type">number</span> |
-<pre><code>(Optional) Aktion nach Aktivierung
-</code></pre>
- |
+| _Action | <span class="type">number</span> |     (Optional) Aktion nach Aktivierung |
 
 
 
@@ -168,27 +153,12 @@ Erstellt ein beliebiges IO mit einer zufälligen Menge an Waren
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>  Name des Script Entity
-</code></pre>
- |
-| _Good | <span class="type">number</span> |
-<pre><code>  Warentyp
-</code></pre>
- |
-| _Min | <span class="type">number</span> |
-<pre><code>   Mindestmenge
-</code></pre>
- |
-| _Max | <span class="type">number</span> |
-<pre><code>   (Optional) Maximalmenge
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |       Name des Script Entity |
+| _Good | <span class="type">number</span> |       Warentyp |
+| _Min | <span class="type">number</span> |        Mindestmenge |
+| _Max | <span class="type">number</span> |        (Optional) Maximalmenge |
 | _Condition | <span class="type">number</span> |  (Optional) Bedingung zur Aktivierung |
-| _Action | <span class="type">number</span> |
-<pre><code>(Optional) Aktion nach Aktivierung
-</code></pre>
- |
+| _Action | <span class="type">number</span> |     (Optional) Aktion nach Aktivierung |
 
 
 

@@ -21,18 +21,9 @@ Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| DialogStarted |  |
-<pre><code>    Ein Dialog beginnt (Parameter: PlayerID, DialogTable)
-</code></pre>
- |
-| DialogEnded |  |
-<pre><code>      Ein Dialog endet (Parameter: PlayerID, DialogTable)
-</code></pre>
- |
-| DialogPageShown |  |
-<pre><code>  Ein Dialog endet (Parameter: PlayerID, PageIndex)
-</code></pre>
- |
+| DialogStarted |  |         Ein Dialog beginnt (Parameter: PlayerID, DialogTable) |
+| DialogEnded |  |           Ein Dialog endet (Parameter: PlayerID, DialogTable) |
+| DialogPageShown |  |       Ein Dialog endet (Parameter: PlayerID, PageIndex) |
 | DialogOptionSelected |  |  Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID) |
 
 
@@ -160,10 +151,7 @@ Startet einen Dialog.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    Definition des Dialog |
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Name des Dialog
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Name des Dialog |
 | _PlayerID | <span class="type">number</span> |  Empfänger des Dialog |
 
 
@@ -424,31 +412,13 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>     (Optional) Name der Seite
-</code></pre>
- |
-| _Sender | <span class="type">number</span> |
-<pre><code>   Spieler-ID des Akteur
-</code></pre>
- |
-| _Target | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>   Entity auf die die Kamera schaut
-</code></pre>
- |
-| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>    Name des Sprechers
-</code></pre>
- |
-| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>     Text der Seite
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          (Optional) Name der Seite |
+| _Sender | <span class="type">number</span> |        Spieler-ID des Akteur |
+| _Target | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |        Entity auf die die Kamera schaut |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |         Name des Sprechers |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Text der Seite |
 | _DialogCamera | <span class="type">boolean</span> |  Nahsicht an/aus |
-| _Action | <span class="type">function</span> |
-<pre><code>   (Optional) Callback-Funktion
-</code></pre>
- |
+| _Action | <span class="type">function</span> |        (Optional) Callback-Funktion |
 
 
 **Rückgabe:**
@@ -517,10 +487,7 @@ Prüft, ob ein Dialog beendet ist und startet dann den Quest.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Bezeichner des Dialog
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Bezeichner des Dialog |
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 | _Waittime | <span class="type">number</span> |  (optional) Wartezeit in Sekunden |
 

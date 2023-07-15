@@ -96,10 +96,7 @@ Findet <u>alle</u> Entities.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _PlayerID | <span class="type">number</span> |
-<pre><code>           (Optional) ID des Besitzers
-</code></pre>
- |
+| _PlayerID | <span class="type">number</span> |                (Optional) ID des Besitzers |
 | _WithoutDefeatResistant | <span class="type">boolean</span> |  (Optional) Niederlageresistente Entities filtern |
 
 
@@ -184,10 +181,7 @@ Findet alle Entities der Kategorie in einem Gebiet.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Area | <span class="type">number</span> |
-<pre><code> Größe des Suchgebiet
-</code></pre>
- |
+| _Area | <span class="type">number</span> |      Größe des Suchgebiet |
 | _Position |  |  Mittelpunkt (EntityID, Skriptname oder Table) |
 | _Category | <span class="type">number</span> |  Category des Entity |
 | _PlayerID | <span class="type">number</span> |  (Optional) ID des Besitzers |
@@ -272,15 +266,9 @@ Findet alle Entities des Typs in einem Gebiet.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Area | <span class="type">number</span> |
-<pre><code> Größe des Suchgebiet
-</code></pre>
- |
+| _Area | <span class="type">number</span> |      Größe des Suchgebiet |
 | _Position |  |  Mittelpunkt (EntityID, Skriptname oder Table) |
-| _Type | <span class="type">number</span> |
-<pre><code> Typ des Entity
-</code></pre>
- |
+| _Type | <span class="type">number</span> |      Typ des Entity |
 | _PlayerID | <span class="type">number</span> |  (Optional) ID des Besitzers |
 
 
@@ -322,10 +310,7 @@ Findet alle Entities des Typs in einem Territorium.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Territory | <span class="type">number</span> |  Territorium für die Suche |
-| _Type | <span class="type">number</span> |
-<pre><code>  Typ des Entity
-</code></pre>
- |
+| _Type | <span class="type">number</span> |       Typ des Entity |
 | _PlayerID | <span class="type">number</span> |   (Optional) ID des Besitzers |
 
 

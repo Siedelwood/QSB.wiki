@@ -19,23 +19,11 @@ Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| CutsceneStarted |  |
-<pre><code>       Eine Cutscene beginnt (Parameter: PlayerID, CutsceneTable)
-</code></pre>
- |
-| CutsceneEnded |  |
-<pre><code>         Eine Cutscene endet (Parameter: PlayerID, CutsceneTable)
-</code></pre>
- |
+| CutsceneStarted |  |            Eine Cutscene beginnt (Parameter: PlayerID, CutsceneTable) |
+| CutsceneEnded |  |              Eine Cutscene endet (Parameter: PlayerID, CutsceneTable) |
 | CutsceneSkipButtonPressed |  |  Der Spieler beschleunigt die Wiedergabegeschwindigkeit (Parameter: PlayerID) |
-| CutsceneFlightStarted |  |
-<pre><code> Ein Flight wird gestartet (Parameter: PlayerID, PageIndex, Duration)
-</code></pre>
- |
-| CutsceneFlightEnded |  |
-<pre><code>   Ein Flight ist beendet (Parameter: PlayerID, PageIndex)
-</code></pre>
- |
+| CutsceneFlightStarted |  |      Ein Flight wird gestartet (Parameter: PlayerID, PageIndex, Duration) |
+| CutsceneFlightEnded |  |        Ein Flight ist beendet (Parameter: PlayerID, PageIndex) |
 
 
 
@@ -156,10 +144,7 @@ Startet eine Cutscene.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition der Cutscene |
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Name der Cutscene
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Name der Cutscene |
 | _PlayerID | <span class="type">number</span> |  Empfänger der Cutscene |
 
 
@@ -274,9 +259,7 @@ Erzeugt einen neuen Flight für die Cutscene.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Data |  |
-
- |
+| _Data |  |  |
 
 
 
@@ -345,10 +328,7 @@ Prüft, ob ein Cutscene beendet ist und startet dann den Quest.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Bezeichner des Cutscene
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Bezeichner des Cutscene |
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 | _Waittime | <span class="type">number</span> |  (optional) Wartezeit in Sekunden |
 

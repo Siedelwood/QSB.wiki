@@ -29,10 +29,7 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Sound |  |
-<pre><code>Pfad des Sound
-</code></pre>
- |
+| _Sound |  |     Pfad des Sound |
 | _PlayerID |  |  (Optional) ID des menschlichen Spielers |
 
 
@@ -72,22 +69,10 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Sound |  |
-<pre><code>Pfad des Sound
-</code></pre>
- |
-| _X |  |
-<pre><code>    X-Position des Sound
-</code></pre>
- |
-| _Y |  |
-<pre><code>    Y-Position des Sound
-</code></pre>
- |
-| _Z |  |
-<pre><code>    Z-Position des Sound
-</code></pre>
- |
+| _Sound |  |     Pfad des Sound |
+| _X |  |         X-Position des Sound |
+| _Y |  |         Y-Position des Sound |
+| _Z |  |         Z-Position des Sound |
 | _PlayerID |  |  (Optional) ID des menschlichen Spielers |
 
 

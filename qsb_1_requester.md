@@ -15,10 +15,7 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Shortcut | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Kürzel der Sprache (vgl. de, en, ...) |
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Anzeigename der Sprache
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Anzeigename der Sprache |
 | _Fallback | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Kürzel der Ausweichsprache |
 
 
@@ -50,14 +47,8 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  (Optional) Empfangender Spieler |
-| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>Titel des Dialog
-</code></pre>
- |
-| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Text des Dialog
-</code></pre>
- |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |     Titel des Dialog |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Text des Dialog |
 | _Action |  |    Funktionsreferenz |
 
 
@@ -120,14 +111,8 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  (Optional) Empfangender Spieler |
-| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>Titel des Dialog
-</code></pre>
- |
-| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Text des Dialog
-</code></pre>
- |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |     Titel des Dialog |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Text des Dialog |
 | _Action |  |    Funktionsreferenz |
 | _OkCancel | <span class="type">boolean</span> |  Okay/Abbrechen statt Ja/Nein |
 

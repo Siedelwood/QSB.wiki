@@ -174,10 +174,7 @@ Prüft ob das Entity selektiert ist.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Entity |  |
-<pre><code>            Entity das selektiert sein soll (Skriptname oder ID)
-</code></pre>
- |
+| _Entity |  |                 Entity das selektiert sein soll (Skriptname oder ID) |
 | _PlayerID | <span class="type">number</span> |  ID des selektierenden Spielers |
 
 

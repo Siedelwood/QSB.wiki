@@ -36,10 +36,7 @@ Events, auf die reagiert werden kann.
 |---|---|---|
 | TradeShipSpawned |  |    Ein Schiff wurde erzeugt (Parameter: _PlayerID, _RouteName, _ShipID) |
 | TradeShipArrived |  |    Ein Schiff hat den Hafen erreicht (Parameter: _PlayerID, _RouteName, _ShipID) |
-| TradeShipLeft |  |
-<pre><code>  Ein Schiff hat den Hafen verlassen (Parameter: _PlayerID, _RouteName, _ShipID)
-</code></pre>
- |
+| TradeShipLeft |  |       Ein Schiff hat den Hafen verlassen (Parameter: _PlayerID, _RouteName, _ShipID) |
 | TradeShipDespawned |  |  Ein Schiff wurde gelöscht (Parameter: _PlayerID, _RouteName, _ShipID) |
 
 
@@ -103,10 +100,7 @@ Fügt eine Handelsroute zu einem Hafen hinzu.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
-| _Route | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |
-<pre><code>Daten der Handelsroute
-</code></pre>
- |
+| _Route | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |     Daten der Handelsroute |
 
 
 
@@ -171,10 +165,7 @@ Andert das Warenangebot einer Handelsroute.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _PlayerID | <span class="type">number</span> |
-<pre><code>ID des Spielers
-</code></pre>
- |
+| _PlayerID | <span class="type">number</span> |     ID des Spielers |
 | _RouteName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Daten der Handelsroute |
 | _RouteOffers | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Daten der Handelsroute |
 
@@ -258,10 +249,7 @@ Fügt einen Schiffshändler im Lagerhaus des Spielers hinzu.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
-| ... | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |
-<pre><code>    Liste an Handelsrouten
-</code></pre>
- |
+| ... | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |         Liste an Handelsrouten |
 
 
 

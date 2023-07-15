@@ -33,10 +33,7 @@ Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| BuildingPlaced |  |
-<pre><code>  Ein Gebäude wurde in Auftrag gegeben. (Parameter: EntityID, PlayerID)
-</code></pre>
- |
+| BuildingPlaced |  |       Ein Gebäude wurde in Auftrag gegeben. (Parameter: EntityID, PlayerID) |
 
 
 
@@ -56,10 +53,7 @@ Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Key | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>     Tastenkombination
-</code></pre>
- |
+| _Key | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Tastenkombination |
 | _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Beschreibung des Hotkey |
 
 
@@ -457,19 +451,10 @@ Setzt das Portrait eines Spielers.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>    Titel des Tooltip
-</code></pre>
- |
-| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>     Text des Tooltip
-</code></pre>
- |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |         Titel des Tooltip |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Text des Tooltip |
 | _DisabledText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Textzusatz wenn inaktiv |
-| _Costs | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |
-<pre><code>    Kostentabelle
-</code></pre>
- |
+| _Costs | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |         Kostentabelle |
 | _InSettlement | <span class="type">boolean</span> |  Kosten in Siedlung suchen |
 
 
@@ -503,14 +488,8 @@ Setzt das Portrait eines Spielers.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>    Titel des Tooltip
-</code></pre>
- |
-| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>     Text des Tooltip
-</code></pre>
- |
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |         Titel des Tooltip |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Text des Tooltip |
 | _DisabledText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Textzusatz wenn inaktiv |
 
 

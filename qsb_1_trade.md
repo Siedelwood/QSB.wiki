@@ -12,10 +12,7 @@ Events, auf die reagiert werden kann.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | GoodsPurchased |  |  Güter werden bei einem Händler gekauft (Parameter: OfferID, TraderType, GoodType, OfferGoodAmount, Price, PlayerID, TraderPlayerID) |
-| GoodsSold |  |
-<pre><code>  Güter werden im eigenen Lagerhaus verkauft (Parameter: TraderType, GoodType, GoodAmount, Price, PlayerID, TargetPlayerID)
-</code></pre>
- |
+| GoodsSold |  |       Güter werden im eigenen Lagerhaus verkauft (Parameter: TraderType, GoodType, GoodAmount, Price, PlayerID, TargetPlayerID) |
 
 
 
@@ -26,16 +23,10 @@ Typen der Händler
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| GoodTrader |  |
-<pre><code>    Es werden Güter verkauft
-</code></pre>
- |
+| GoodTrader |  |         Es werden Güter verkauft |
 | MercenaryTrader |  |    Es werden Söldner verkauft |
 | EntertainerTrader |  |  Es werden Entertainer verkauft |
-| Unknown |  |
-<pre><code>       Unbekannter Typ (Fehler)
-</code></pre>
- |
+| Unknown |  |            Unbekannter Typ (Fehler) |
 
 
 
@@ -49,10 +40,7 @@ Lässt einen NPC-Spieler einen Entertainer anbieten.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _VendorID | <span class="type">number</span> |
-<pre><code>Spieler-ID des Verkäufers
-</code></pre>
- |
+| _VendorID | <span class="type">number</span> |     Spieler-ID des Verkäufers |
 | _OfferType | <span class="type">number</span> |    Typ des Entertainer |
 
 
@@ -78,10 +66,7 @@ Lässt einen NPC-Spieler Waren anbieten.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _VendorID | <span class="type">number</span> |
-<pre><code>Spieler-ID des Verkäufers
-</code></pre>
- |
+| _VendorID | <span class="type">number</span> |     Spieler-ID des Verkäufers |
 | _OfferType | <span class="type">number</span> |    Typ der Angebote |
 | _OfferAmount | <span class="type">number</span> |  Menge an Angeboten |
 | _RefreshRate | <span class="type">number</span> |  (Optional) Regenerationsrate des Angebot |
@@ -112,10 +97,7 @@ Lässt einen NPC-Spieler Söldner anbieten.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _VendorID | <span class="type">number</span> |
-<pre><code>Spieler-ID des Verkäufers
-</code></pre>
- |
+| _VendorID | <span class="type">number</span> |     Spieler-ID des Verkäufers |
 | _OfferType | <span class="type">number</span> |    Typ der Söldner |
 | _OfferAmount | <span class="type">number</span> |  Menge an Söldnern |
 | _RefreshRate | <span class="type">number</span> |  (Optional) Regenerationsrate des Angebot |

@@ -38,10 +38,7 @@ Fügt einen Tagebucheintrag zu einem Quest hinzu.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _ID | <span class="type">number</span> |
-<pre><code>ID des Eintrag
-</code></pre>
- |
+| _ID | <span class="type">number</span> |     ID des Eintrag |
 | _Quest | <span class="type">boolean</span> |  Name des Quest |
 
 
@@ -203,10 +200,7 @@ Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _ID | <span class="type">number</span> |
-<pre><code>    ID des Eintrag
-</code></pre>
- |
+| _ID | <span class="type">number</span> |         ID des Eintrag |
 | _Important | <span class="type">boolean</span> |  Wichtig Markierung |
 
 
@@ -231,10 +225,7 @@ Entfernt einen Tagebucheintrag von einem Quest.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _ID | <span class="type">number</span> |
-<pre><code>ID des Eintrag
-</code></pre>
- |
+| _ID | <span class="type">number</span> |     ID des Eintrag |
 | _Quest | <span class="type">boolean</span> |  Name des Quest |
 
 
@@ -336,10 +327,7 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
-| _Active | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>Tagebuch ist aktiv
-</code></pre>
- |
+| _Active | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |     Tagebuch ist aktiv |
 
 
 
@@ -401,10 +389,7 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
-| _Active | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>Tagebuch ist aktiv
-</code></pre>
- |
+| _Active | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |     Tagebuch ist aktiv |
 
 
 

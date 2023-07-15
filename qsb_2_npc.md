@@ -197,14 +197,8 @@ Prüft, ob ein NPC schon gesprochen hat und optional auch mit wem.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |
-<pre><code> NPC Table
-</code></pre>
- |
-| _Hero | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> (Optional) Skriptname des Helden
-</code></pre>
- |
+| _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |      NPC Table |
+| _Hero | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      (Optional) Skriptname des Helden |
 | _PlayerID | <span class="type">number</span> |  (Optional) Spieler ID |
 
 

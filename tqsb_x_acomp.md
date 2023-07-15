@@ -21,6 +21,37 @@ Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
 
 
+### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
+
+Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
+ sie als Liste zurück.
+
+ <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
+ <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
+| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
+| _Territory | <span class="type">number</span> |  Zielterritorium |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
+
+
+</ul>
+
+
 ### API.AddSaveGameAction (_Function)
 
 Registriert eine Funktion, die nach dem laden ausgeführt wird.
@@ -172,10 +203,7 @@ Lässt zwei Entities sich gegenseitig anschauen.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _entity |  |
-<pre><code>     Entity (Skriptname oder ID)
-</code></pre>
- |
+| _entity |  |          Entity (Skriptname oder ID) |
 | _entityToLookAt |  |  Ziel (Skriptname oder ID) |
 
 
@@ -271,10 +299,7 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Value | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code>     Zu rundender Wert
-</code></pre>
- |
+| _Value | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Zu rundender Wert |
 | _DecimalDigits | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Maximale Dezimalstellen |
 
 
@@ -337,10 +362,7 @@ Erzeugt einen neuen Event-Job.
 |---|---|---|
 | _EventType | <span class="type">number</span> |  Event-Typ |
 | _Function |  |   Funktion (Funktionsreferenz oder String) |
-| ... |  |
-<pre><code>        Optionale Argumente des Job
-</code></pre>
- |
+| ... |  |             Optionale Argumente des Job |
 
 
 **Rückgabe:**
@@ -368,10 +390,7 @@ Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Skriptname des IO |
-| _State | <span class="type">number</span> |
-<pre><code>   Aktivierungszustand
-</code></pre>
- |
+| _State | <span class="type">number</span> |        Aktivierungszustand |
 
 
 
@@ -410,40 +429,6 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 
 
 <pre class="example">API.DeactivateIO(<span class="string">"Hut1"</span>)</pre>
-
-
-</ul>
-
-
-### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
-
-Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
- sie als Liste zurück.
-
- <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
- <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _PlayerID | <span class="type">number</span> |
-<pre><code>PlayerID [0-8] oder -1 für alle
-</code></pre>
- |
-| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
-| _Territory | <span class="type">number</span> |  Zielterritorium |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
 
 
 </ul>

@@ -78,19 +78,10 @@ Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| ObjectClicked |  |
-<pre><code> Der Spieler klickt auf den Button des IO (Parameter: ScriptName, KnightID, PlayerID)
-</code></pre>
- |
+| ObjectClicked |  |      Der Spieler klickt auf den Button des IO (Parameter: ScriptName, KnightID, PlayerID) |
 | ObjectInteraction |  |  Es wird mit einem interaktiven Objekt interagiert (Parameter: ScriptName, KnightID, PlayerID) |
-| ObjectDelete |  |
-<pre><code>  Eine Interaktion wird von einem Objekt entfernt (Parameter: ScriptName)
-</code></pre>
- |
-| ObjectReset |  |
-<pre><code>   Der Zustand eines interaktiven Objekt wird zurückgesetzt (Parameter: ScriptName)
-</code></pre>
- |
+| ObjectDelete |  |       Eine Interaktion wird von einem Objekt entfernt (Parameter: ScriptName) |
+| ObjectReset |  |        Der Zustand eines interaktiven Objekt wird zurückgesetzt (Parameter: ScriptName) |
 
 
 
@@ -113,14 +104,8 @@ Aktiviert ein Interaktives Objekt, sodass es von den Spielern
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Objektes |
-| _State | <span class="type">number</span> |
-<pre><code>  State des Objektes
-</code></pre>
- |
-| ... | <span class="type">number</span> |
-<pre><code>     (Optional) Liste mit PlayerIDs
-</code></pre>
- |
+| _State | <span class="type">number</span> |       State des Objektes |
+| ... | <span class="type">number</span> |          (Optional) Liste mit PlayerIDs |
 
 
 
@@ -139,10 +124,7 @@ Deaktiviert ein interaktives Objekt, sodass es nicht mehr von den Spielern
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Scriptname des Objektes |
-| ... | <span class="type">number</span> |
-<pre><code>     (Optional) Liste mit PlayerIDs
-</code></pre>
- |
+| ... | <span class="type">number</span> |          (Optional) Liste mit PlayerIDs |
 
 
 

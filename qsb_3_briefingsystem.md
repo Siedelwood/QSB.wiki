@@ -19,27 +19,12 @@ Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| BriefingStarted |  |
-<pre><code>       Ein Briefing beginnt (Parameter: PlayerID, BriefingTable)
-</code></pre>
- |
-| BriefingEnded |  |
-<pre><code>         Ein Briefing endet (Parameter: PlayerID, BriefingTable)
-</code></pre>
- |
-| BriefingPageShown |  |
-<pre><code>     Ein Briefing endet (Parameter: PlayerID, PageIndex)
-</code></pre>
- |
+| BriefingStarted |  |            Ein Briefing beginnt (Parameter: PlayerID, BriefingTable) |
+| BriefingEnded |  |              Ein Briefing endet (Parameter: PlayerID, BriefingTable) |
+| BriefingPageShown |  |          Ein Briefing endet (Parameter: PlayerID, PageIndex) |
 | BriefingSkipButtonPressed |  |  Der Spieler überspringt eine Seite (Parameter: PlayerID) |
-| BriefingOptionSelected |  |
-<pre><code>Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID)
-</code></pre>
- |
-| BriefingLeftClick |  |
-<pre><code>     Left Mouse wurde während des Briefings gedrückt (Parameter: PlayerID)
-</code></pre>
- |
+| BriefingOptionSelected |  |     Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID) |
+| BriefingLeftClick |  |          Left Mouse wurde während des Briefings gedrückt (Parameter: PlayerID) |
 
 
 
@@ -237,10 +222,7 @@ Startet ein Briefing.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Briefing | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des Briefing |
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Name des Briefing
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Name des Briefing |
 | _PlayerID | <span class="type">number</span> |  Empfänger des Briefing |
 
 
@@ -755,10 +737,7 @@ Prüft, ob ein Briefing beendet ist und startet dann den Quest.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Bezeichner des Briefing
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Bezeichner des Briefing |
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 | _Waittime | <span class="type">number</span> |  (optional) Wartezeit in Sekunden |
 

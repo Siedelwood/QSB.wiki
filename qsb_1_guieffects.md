@@ -32,16 +32,10 @@ Events, auf die reagiert werden kann.
 | BorderScrollReset |  |    Scrollen am Bildschirmrand wurde freigegeben (Parameter: PlayerID) |
 | GameInterfaceShown |  |   Die Spieloberfläche wird angezeigt (Parameter: PlayerID) |
 | GameInterfaceHidden |  |  Die Spieloberfläche wird ausgeblendet (Parameter: PlayerID) |
-| ImageScreenShown |  |
-<pre><code>Der schwarze Hintergrund wird angezeigt (Parameter: PlayerID)
-</code></pre>
- |
+| ImageScreenShown |  |     Der schwarze Hintergrund wird angezeigt (Parameter: PlayerID) |
 | ImageScreenHidden |  |    Der schwarze Hintergrund wird ausgeblendet (Parameter: PlayerID) |
 | TypewriterStarted |  |    Ein Schreibmaschineneffekt beginnt (Parameter: PlayerID, DataTable) |
-| TypewriterEnded |  |
-<pre><code> Ein Schreibmaschineneffekt endet (Parameter: PlayerID, DataTable)
-</code></pre>
- |
+| TypewriterEnded |  |      Ein Schreibmaschineneffekt endet (Parameter: PlayerID, DataTable) |
 
 
 
@@ -148,10 +142,7 @@ Propagiert das Ende des Kinoevent.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Bezeichner
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Bezeichner |
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
@@ -166,10 +157,7 @@ Gibt den Zustand des Kinoevent zurück.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Identifier |  |
-<pre><code>        Bezeichner oder ID
-</code></pre>
- |
+| _Identifier |  |             Bezeichner oder ID |
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
@@ -213,10 +201,7 @@ Propagiert den Beginn des Kinoevent und bindet es an den Spieler.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |
-<pre><code> Bezeichner
-</code></pre>
- |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Bezeichner |
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 

@@ -72,10 +72,7 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
 | _Category | <span class="type">number</span> |   Entity-Kategorie |
 | _Position |  |   Position oder Skriptname |
-| _Area | <span class="type">number</span> |
-<pre><code>  Größe des Gebiets
-</code></pre>
- |
+| _Area | <span class="type">number</span> |       Größe des Gebiets |
 
 
 **Rückgabe:**
@@ -193,15 +190,9 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
-| _Type | <span class="type">number</span> |
-<pre><code>  Entity-Typ
-</code></pre>
- |
+| _Type | <span class="type">number</span> |       Entity-Typ |
 | _Position |  |   Position oder Skriptname |
-| _Area | <span class="type">number</span> |
-<pre><code>  Größe des Gebiets
-</code></pre>
- |
+| _Area | <span class="type">number</span> |       Größe des Gebiets |
 
 
 **Rückgabe:**
@@ -235,10 +226,7 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
-| _Type | <span class="type">number</span> |
-<pre><code>  Entity-Typ
-</code></pre>
- |
+| _Type | <span class="type">number</span> |       Entity-Typ |
 | _Territory |  |  ID oder Name des Territorium |
 
 
@@ -323,10 +311,7 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
 | _Position |  |   Position oder Skriptname |
-| _Area | <span class="type">number</span> |
-<pre><code>  Größe des Gebiets
-</code></pre>
- |
+| _Area | <span class="type">number</span> |       Größe des Gebiets |
 
 
 **Rückgabe:**
@@ -395,10 +380,7 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
 | _Position |  |   Position oder Skriptname |
-| _Area | <span class="type">number</span> |
-<pre><code>  Größe des Gebiets
-</code></pre>
- |
+| _Area | <span class="type">number</span> |       Größe des Gebiets |
 
 
 **Rückgabe:**
@@ -495,10 +477,7 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
 | _Category | <span class="type">number</span> |   Entity-Kategorie |
 | _Position |  |   Position oder Skriptname |
-| _Area | <span class="type">number</span> |
-<pre><code>  Größe des Gebiets
-</code></pre>
- |
+| _Area | <span class="type">number</span> |       Größe des Gebiets |
 
 
 **Rückgabe:**
@@ -616,15 +595,9 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
-| _Type | <span class="type">number</span> |
-<pre><code>  Entity-Typ
-</code></pre>
- |
+| _Type | <span class="type">number</span> |       Entity-Typ |
 | _Position |  |   Position oder Skriptname |
-| _Area | <span class="type">number</span> |
-<pre><code>  Größe des Gebiets
-</code></pre>
- |
+| _Area | <span class="type">number</span> |       Größe des Gebiets |
 
 
 **Rückgabe:**
@@ -658,10 +631,7 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |   ID des Spielers |
-| _Type | <span class="type">number</span> |
-<pre><code>  Entity-Typ
-</code></pre>
- |
+| _Type | <span class="type">number</span> |       Entity-Typ |
 | _Territory |  |  ID oder Name des Territorium |
 
 
