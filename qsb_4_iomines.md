@@ -15,13 +15,8 @@ Stellt Minen bereit, die wie Ruinen aktiviert werden können.
 
 Events, auf die reagiert werden kann.
 
-
 InteractiveMineDepleted
-
-
   Eine ehemals interaktive Mine wurde ausgebeutet (Parameter: ScriptName)
-
-
 
 
 
@@ -96,18 +91,11 @@ Erstelle eine verschüttete Eisenmine.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Datentabelle der Mine
-
-
 
 
 ### Verwandte Themen:
@@ -223,18 +211,11 @@ Erstelle eine verschüttete Steinmine.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Datentabelle der Mine
-
-
 
 
 ### Verwandte Themen:

@@ -22,13 +22,8 @@ Die Optionen für selektierte Einheiten können individualisiert werden.
 
 Events, auf die reagiert werden kann.
 
-
 SelectionChanged
-
-
  Die Selektion hat sich geändert (Parameter: PlayerID, OldIdList, NewIdList)
-
-
 
 
 
@@ -37,18 +32,11 @@ SelectionChanged
 Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Deaktiviert (false) / Aktiviert (true)
-
-
 
 
 
@@ -67,18 +55,11 @@ _Flag
 Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Deaktiviert (false) / Aktiviert (true)
-
-
 
 
 
@@ -97,18 +78,11 @@ _Flag
 Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Deaktiviert (false) / Aktiviert (true)
-
-
 
 
 
@@ -127,18 +101,11 @@ _Flag
 Gibt alle selektierten Entities zurück.
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  ID des Spielers
-
-
 
 
 
@@ -161,18 +128,11 @@ Gibt die ID des selektierten Entity zurück.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  ID des Spielers
-
-
 
 
 
@@ -191,27 +151,16 @@ _PlayerID
 Prüft ob das Entity selektiert ist.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Entity
-
-
 
 <pre><code>            Entity das selektiert sein soll (Skriptname oder ID)
 </code></pre>
 
-
-
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  ID des selektierenden Spielers
-
-
 
 
 

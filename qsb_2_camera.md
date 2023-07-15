@@ -17,18 +17,11 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Erweiterter Zoom gestattet
-
-
 
 
 
@@ -50,33 +43,16 @@ _Flag
 Fokusiert die Kamera auf dem Entity.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Entity
-
-
  Entity (Skriptname oder ID)
-
-
 _Rotation
-
-
 <span class="type">number</span>
-
-
  Kamerawinkel
-
-
 _ZoomFactor
-
-
 <span class="type">number</span>
-
-
  Zoomfaktor
-
-
 
 
 
@@ -96,36 +72,17 @@ _ZoomFactor
 Fokusiert die Kamera auf dem Primärritter des Spielers.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Player
-
-
 <span class="type">number</span>
-
-
  Partei
-
-
 _Rotation
-
-
 <span class="type">number</span>
-
-
  Kamerawinkel
-
-
 _ZoomFactor
-
-
 <span class="type">number</span>
-
-
  Zoomfaktor
-
-
 
 
 

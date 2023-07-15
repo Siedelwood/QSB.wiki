@@ -12,21 +12,12 @@ Diese Funktion muss entweder in der QSB modifiziert oder sowohl im globalen
 
 Events, auf die reagiert werden kann.
 
-
 KnightTitleChanged
-
-
  Der Spieler hat einen neuen Titel erlangt (Parameter: PlayerID, TitleID)
-
-
 GoodsConsumed
-
-
 
 <pre><code>  Güter werden von Siedlern konsumiert (Parameter: ConsumerID, GoodType, BuildingID)
 </code></pre>
-
-
 
 
 
@@ -36,27 +27,14 @@ GoodsConsumed
 Prüft, ob der Spieler befördert werden kann.
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  ID des Spielers
-
-
 _KnightTitle
-
-
 <span class="type">number</span>
-
-
  Nächster Titel
-
-
 
 
 

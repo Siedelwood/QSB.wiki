@@ -25,24 +25,15 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Sound
-
-
 
 <pre><code>Pfad des Sound
 </code></pre>
 
-
-
 _PlayerID
-
-
  (Optional) ID des menschlichen Spielers
-
-
 
 
 
@@ -76,51 +67,30 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Sound
-
-
 
 <pre><code>Pfad des Sound
 </code></pre>
 
-
-
 _X
-
-
 
 <pre><code>    X-Position des Sound
 </code></pre>
 
-
-
 _Y
-
-
 
 <pre><code>    Y-Position des Sound
 </code></pre>
 
-
-
 _Z
-
-
 
 <pre><code>    Z-Position des Sound
 </code></pre>
 
-
-
 _PlayerID
-
-
  (Optional) ID des menschlichen Spielers
-
-
 
 
 
@@ -141,18 +111,11 @@ Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _File
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
  Abzuspielende Datei
-
-
 
 
 
@@ -173,7 +136,6 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
 
 
-
 **Beispiel:**
 <ul>
 
@@ -187,7 +149,6 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 ### API.SoundSave ()
 
 Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
-
 
 
 
@@ -211,15 +172,10 @@ Setzt die Lautstärke der Umgebung.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Volume
-
-
  Lautstärke
-
-
 
 
 
@@ -242,15 +198,10 @@ Setzt die Lautstärke der Musik.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Volume
-
-
  Lautstärke
-
-
 
 
 
@@ -273,15 +224,10 @@ Setzt die Lautstärke des Interface.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Volume
-
-
  Lautstärke
-
-
 
 
 
@@ -304,15 +250,10 @@ Setzt die Lautstärke der Stimmen.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Volume
-
-
  Lautstärke
-
-
 
 
 
@@ -336,15 +277,10 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Volume
-
-
  Lautstärke
-
-
 
 
 
@@ -402,21 +338,12 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Playlist
-
-
  Pfad zur Playlist
-
-
 _PlayerID
-
-
  (Optional) ID des menschlichen Spielers
-
-
 
 
 
@@ -435,21 +362,12 @@ _PlayerID
 Beendet eine Event Playlist.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Playlist
-
-
  Pfad zur Playlist
-
-
 _PlayerID
-
-
  (Optional) ID des menschlichen Spielers
-
-
 
 
 
@@ -466,7 +384,6 @@ _PlayerID
 ### API.StopVoice ()
 
 Stoppt alle als Stimme abgespielten aktiven Sounds.
-
 
 
 

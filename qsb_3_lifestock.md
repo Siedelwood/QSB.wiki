@@ -21,13 +21,8 @@ Schafe und Kühe können vom Spieler gezüchtet werden.
 
 Events, auf die reagiert werden kann.
 
-
 AnimalBreed
-
-
  Ein Nutztier wurde erzeugt. (Parameter: PlayerID, EntityID)
-
-
 
 
 
@@ -39,18 +34,11 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Kuhzucht aktiv/inaktiv
-
-
 
 
 
@@ -73,18 +61,11 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Schafzucht aktiv/inaktiv
-
-
 
 
 
@@ -166,18 +147,11 @@ Konfiguriert die Zucht von Kühen.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Konfiguration der Zucht
-
-
 
 
 
@@ -263,18 +237,11 @@ Konfiguriert die Zucht von Schafen.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Konfiguration der Zucht
-
-
 
 
 

@@ -9,21 +9,12 @@ Es kann in den Ablauf von Kauf und Verkauf eingegriffen werden.
 
 Events, auf die reagiert werden kann.
 
-
 GoodsPurchased
-
-
  Güter werden bei einem Händler gekauft (Parameter: OfferID, TraderType, GoodType, OfferGoodAmount, Price, PlayerID, TraderPlayerID)
-
-
 GoodsSold
-
-
 
 <pre><code>  Güter werden im eigenen Lagerhaus verkauft (Parameter: TraderType, GoodType, GoodAmount, Price, PlayerID, TargetPlayerID)
 </code></pre>
-
-
 
 
 
@@ -32,36 +23,19 @@ GoodsSold
 
 Typen der Händler
 
-
 GoodTrader
-
-
 
 <pre><code>    Es werden Güter verkauft
 </code></pre>
 
-
-
 MercenaryTrader
-
-
    Es werden Söldner verkauft
-
-
 EntertainerTrader
-
-
  Es werden Entertainer verkauft
-
-
 Unknown
-
-
 
 <pre><code>       Unbekannter Typ (Fehler)
 </code></pre>
-
-
 
 
 
@@ -71,30 +45,17 @@ Unknown
 Lässt einen NPC-Spieler einen Entertainer anbieten.
 
 
-### Parameters:
-
+#### Parameters:
 
 _VendorID
-
-
 <span class="type">number</span>
-
-
 
 <pre><code>Spieler-ID des Verkäufers
 </code></pre>
 
-
-
 _OfferType
-
-
 <span class="type">number</span>
-
-
    Typ des Entertainer
-
-
 
 
 
@@ -114,48 +75,23 @@ _OfferType
 Lässt einen NPC-Spieler Waren anbieten.
 
 
-### Parameters:
-
+#### Parameters:
 
 _VendorID
-
-
 <span class="type">number</span>
-
-
 
 <pre><code>Spieler-ID des Verkäufers
 </code></pre>
 
-
-
 _OfferType
-
-
 <span class="type">number</span>
-
-
    Typ der Angebote
-
-
 _OfferAmount
-
-
 <span class="type">number</span>
-
-
  Menge an Angeboten
-
-
 _RefreshRate
-
-
 <span class="type">number</span>
-
-
  (Optional) Regenerationsrate des Angebot
-
-
 
 
 
@@ -178,48 +114,23 @@ Lässt einen NPC-Spieler Söldner anbieten.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _VendorID
-
-
 <span class="type">number</span>
-
-
 
 <pre><code>Spieler-ID des Verkäufers
 </code></pre>
 
-
-
 _OfferType
-
-
 <span class="type">number</span>
-
-
    Typ der Söldner
-
-
 _OfferAmount
-
-
 <span class="type">number</span>
-
-
  Menge an Söldnern
-
-
 _RefreshRate
-
-
 <span class="type">number</span>
-
-
  (Optional) Regenerationsrate des Angebot
-
-
 
 
 
@@ -241,18 +152,11 @@ Gibt die Menge an Angeboten im Lagerhaus des Spielers zurück.  Wenn
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID
-
-
 
 
 
@@ -275,18 +179,11 @@ Gibt die Angebotsinformationen des Spielers aus.  In dem Table stehen
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID
-
-
 
 
 
@@ -317,27 +214,14 @@ _PlayerID
 Gibt die aktuelle Anzahl an Angeboten des Typs zurück.
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID
-
-
 _GoodOrEntityType
-
-
 <span class="type">number</span>
-
-
  Warentyp oder Entitytyp
-
-
 
 
 
@@ -358,27 +242,14 @@ Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
  Verkauf angeboten wird.
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID
-
-
 _GoodOrEntityType
-
-
 <span class="type">number</span>
-
-
  Warentyp oder Entitytyp
-
-
 
 
 
@@ -408,36 +279,17 @@ _GoodOrEntityType
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID
-
-
 _GoodOrEntityType
-
-
 <span class="type">number</span>
-
-
  ID des Händlers im Gebäude
-
-
 _NewAmount
-
-
 <span class="type">number</span>
-
-
  Neue Menge an Angeboten
-
-
 
 
 
@@ -478,27 +330,14 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -535,27 +374,14 @@ Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Evaluationsfunktion
-
-
 
 
 
@@ -587,18 +413,11 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -631,18 +450,11 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Evaluationsfunktion
-
-
 
 
 
@@ -676,18 +488,11 @@ Setzt die Funktion zur Berechnung der Preisinflation.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -720,18 +525,11 @@ Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -769,27 +567,14 @@ Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -826,27 +611,14 @@ Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -867,27 +639,14 @@ Entfernt das Angebot vom Lagerhaus des Spielers, wenn es vorhanden
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID
-
-
 _GoodOrEntityType
-
-
 <span class="type">number</span>
-
-
  Warentyp oder Entitytyp
-
-
 
 
 
@@ -924,27 +683,14 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -981,27 +727,14 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Evaluationsfunktion
-
-
 
 
 
@@ -1033,18 +766,11 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -1077,18 +803,11 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Evaluationsfunktion
-
-
 
 
 
@@ -1122,18 +841,11 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -1166,18 +878,11 @@ Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -1215,27 +920,14 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 
@@ -1272,27 +964,14 @@ Setzt die Funktion zur Kalkulation des Verkreisfaktors des Helden.  Die
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  Player ID des Händlers
-
-
 _Function
-
-
 <span class="type">number</span>
-
-
  Kalkulationsfunktion
-
-
 
 
 

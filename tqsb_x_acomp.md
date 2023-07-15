@@ -12,18 +12,11 @@ Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _ID
-
-
 <span class="type">number</span>
-
-
  Index in Table
-
-
 
 
 
@@ -35,18 +28,11 @@ Registriert eine Funktion, die nach dem laden ausgeführt wird.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Function
-
-
 <span class="type">function</span>
-
-
  Funktion, die ausgeführt werden soll
-
-
 
 
 
@@ -76,27 +62,14 @@ Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Source
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Quelltabelle
-
-
 _Dest
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
    (optional) Zieltabelle
-
-
 
 
 
@@ -120,24 +93,13 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
  Gesuchter Eintrag (multible Datentypen)
-
-
 _Table
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Tabelle, die durchquert wird
-
-
 
 
 
@@ -163,18 +125,11 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _EntityID
-
-
 <span class="type">number</span>
-
-
  Entity ID
-
-
 
 
 
@@ -193,24 +148,15 @@ _EntityID
 Lässt zwei Entities sich gegenseitig anschauen.
 
 
-### Parameters:
-
+#### Parameters:
 
 _entity
-
-
 
 <pre><code>     Entity (Skriptname oder ID)
 </code></pre>
 
-
-
 _entityToLookAt
-
-
  Ziel (Skriptname oder ID)
-
-
 
 
 
@@ -235,15 +181,10 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Entity
-
-
  Entity (Skriptname oder ID)
-
-
 
 
 
@@ -269,33 +210,16 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend das
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Waittime
-
-
 <span class="type">number</span>
-
-
  Wartezeit in realen Sekunden
-
-
 _Action
-
-
 <span class="type">function</span>
-
-
  Callback-Funktion
-
-
 ...
-
-
  Liste der Argumente
-
-
 
 
 
@@ -310,30 +234,17 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Value
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
 
 <pre><code>     Zu rundender Wert
 </code></pre>
 
-
-
 _DecimalDigits
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
  Maximale Dezimalstellen
-
-
 
 
 
@@ -350,18 +261,11 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Pos
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Positionstable {X= x, Y= y}
-
-
 
 
 
@@ -382,32 +286,17 @@ Erzeugt einen neuen Event-Job.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _EventType
-
-
 <span class="type">number</span>
-
-
  Event-Typ
-
-
 _Function
-
-
   Funktion (Funktionsreferenz oder String)
-
-
 ...
-
-
 
 <pre><code>        Optionale Argumente des Job
 </code></pre>
-
-
 
 
 
@@ -424,29 +313,16 @@ Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _ScriptName
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
   Skriptname des IO
-
-
 _State
-
-
 <span class="type">number</span>
-
-
 
 <pre><code>   Aktivierungszustand
 </code></pre>
-
-
 
 
 
@@ -471,18 +347,11 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _ScriptName
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
  Skriptname des IO
-
-
 
 
 
@@ -506,39 +375,20 @@ Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
 
 <pre><code>PlayerID [0-8] oder -1 für alle
 </code></pre>
 
-
-
 _Category
-
-
 <span class="type">number</span>
-
-
   Kategorie, der die Entities angehören
-
-
 _Territory
-
-
 <span class="type">number</span>
-
-
  Zielterritorium
-
-
 
 
 
@@ -579,45 +429,20 @@ Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Index
-
-
 <span class="type">number</span>
-
-
  Index des Buttons
-
-
 _Action
-
-
 <span class="type">function</span>
-
-
  Aktion des Buttons
-
-
 _Tooltip
-
-
 <span class="type">function</span>
-
-
  Tooltip Control
-
-
 _Update
-
-
 <span class="type">function</span>
-
-
  Button Update
-
-
 
 
 
@@ -654,18 +479,11 @@ Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Index
-
-
 <span class="type">number</span>
-
-
  Index des Buttons
-
-
 
 
 

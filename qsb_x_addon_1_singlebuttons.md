@@ -11,18 +11,11 @@ Dieses Addon erlaubt es Gebäuden einen Button für Single Reserve und Single Kn
 Setze die Kosten für den Rückbau von Gebäuden
 
 
-### Parameters:
-
+#### Parameters:
 
 _Amount
-
-
 <span class="type">number</span>
-
-
  Setze Kosten für den Rückbau von Gebäuden
-
-
 
 
 ### Verwandte Themen:
@@ -55,18 +48,11 @@ Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Downgrade nutzen
-
-
 
 
 ### Verwandte Themen:
@@ -97,18 +83,11 @@ Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglic
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Single Reserve nutzen
-
-
 
 
 ### Verwandte Themen:
@@ -140,18 +119,11 @@ Aktiviert oder deaktiviert die Single Stop Buttons.  Single Stop ermöglicht
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Flag
-
-
 <span class="type">boolean</span>
-
-
  Single Stop nutzen
-
-
 
 
 ### Verwandte Themen:

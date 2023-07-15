@@ -12,28 +12,15 @@ Dieses Modul ermöglicht es das Soldatenlimit eines Spielers frei festzulegen.
 
 Events, auf die reagiert werden kann.
 
-
 ProducedThief
-
-
 
 <pre><code> Ein Dieb wird rekrutiert (Parameter: EntityID, CastleID, CostsTable)
 </code></pre>
 
-
-
 ProducedBattalion
-
-
  Ein Battalion wird rekrutiert (Parameter: EntityID, BarrackID, CostsTable)
-
-
 RefilledBattalion
-
-
  Ein Battalion wird aufgefüllt (Parameter: EntityID, BarrackID, SoldiersBefore, SoldiersAfter, CostsTable)
-
-
 
 
 
@@ -42,18 +29,11 @@ RefilledBattalion
 Gibt das aktuelle Soldatenlimit des Spielers zurück.
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  ID des Spielers
-
-
 
 
 
@@ -76,27 +56,14 @@ Setzt die Funktion zur Berechnung des Soldatenlimit.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  ID des Spielers
-
-
 _Function
-
-
 <span class="type">function</span>
-
-
  (Optional) Funktion zur Ermittlung
-
-
 
 
 

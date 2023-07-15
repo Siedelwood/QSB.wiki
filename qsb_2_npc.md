@@ -15,13 +15,8 @@ Ermöglicht die Interaktion mit NPC-Charakteren.
 
 Events, auf die reagiert werden kann.
 
-
 NpcInteraction
-
-
   (Parameter: NpcEntityID, HeroEntityID)
-
-
 
 
 
@@ -72,18 +67,11 @@ Erstellt einen neuen NPC für den angegebenen Siedler.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  Definition des NPC
-
-
 
 
 
@@ -142,18 +130,11 @@ Entfernt den NPC komplett vom Entity.  Das Entity bleibt dabei erhalten.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  NPC Table
-
-
 
 
 
@@ -172,18 +153,11 @@ _Data
 Prüft, ob der NPC gerade aktiv ist.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  NPC Table
-
-
 
 
 
@@ -202,42 +176,23 @@ _Data
 Prüft, ob ein NPC schon gesprochen hat und optional auch mit wem.
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
 
 <pre><code> NPC Table
 </code></pre>
 
-
-
 _Hero
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
 
 <pre><code> (Optional) Skriptname des Helden
 </code></pre>
 
-
-
 _PlayerID
-
-
 <span class="type">number</span>
-
-
  (Optional) Spieler ID
-
-
 
 
 
@@ -311,18 +266,11 @@ Aktualisiert die Daten des NPC.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _Data
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
-
-
  NPC Table
-
-
 
 
 
@@ -357,27 +305,14 @@ Der Held muss einen Nichtspielercharakter ansprechen.
 
 
 
-### Parameters:
-
+#### Parameters:
 
 _NpcName
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
   Skriptname des NPC
-
-
 _HeroName
-
-
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
-
-
  (optional) Skriptname des Helden
-
-
 
 
 
