@@ -21,37 +21,6 @@ Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
 
 
-### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
-
-Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
- sie als Liste zurück.
-
- <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
- <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
-| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
-| _Territory | <span class="type">number</span> |  Zielterritorium |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
-
-
-</ul>
-
-
 ### API.AddSaveGameAction (_Function)
 
 Registriert eine Funktion, die nach dem laden ausgeführt wird.
@@ -429,6 +398,37 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 
 
 <pre class="example">API.DeactivateIO(<span class="string">"Hut1"</span>)</pre>
+
+
+</ul>
+
+
+### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
+
+Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
+ sie als Liste zurück.
+
+ <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
+ <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
+| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
+| _Territory | <span class="type">number</span> |  Zielterritorium |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
 
 
 </ul>

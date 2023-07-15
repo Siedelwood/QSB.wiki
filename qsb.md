@@ -1,1178 +1,47 @@
 # Module <code>qsb</code>
-Speichert den Wert der Custom Variable im globalen und lokalen Skript.
- Des weiteren wird in beiden Umgebungen ein Event ausgelöst, wenn der Wert
- gesetzt wird. Das Event bekommt den Namen der Variable, den alten Wert und
- den neuen Wert übergeben.
-
-### API.ObtainCustomVariable (_Name, _Default)
-
-Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Name | <span class="type">boolean</span> |     Name der Custom Variable |
-| _Default |  |  (Optional) Defaultwert falls leer |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| - | Wert |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Value = API.ObtainCustomVariable(<span class="string">"MyVariable"</span>, <span class="number">0</span>);</pre>
-
-
-</ul>
-
-
-### API.RegisterScriptEvent (_Name)
-
-Legt ein neues Script Event an.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Identifier des Event |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | ID des neuen Script Event |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> EventID = API.RegisterScriptEvent(<span class="string">"MyNewEvent"</span>);</pre>
-
-
-</ul>
-
-
-### API.SendScriptEvent (_EventID, ...)
-
-Sendet das Script Event mit der übergebenen ID und überträgt optional
- Parameter.
-
- <h5>Multiplayer</h5>
- Im Multiplayer kann diese Funktion nicht benutzt werden, um Script Events
- synchron oder asynchron aus dem lokalen im globalen Skript auszuführen.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _EventID | <span class="type">number</span> |  ID des Event |
-| ... |  |  Optionale Parameter (nil, string, number, boolean, (array) table) |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.SendScriptEvent(SomeEventID, Param1, Param2, ...);</pre>
-
-
-</ul>
-
-
-### API.BroadcastScriptEventToGlobal (_EventName, ...)
-
-Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
-
- Das Event wird synchron für alle Spieler gesendet.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _EventName | <span class="type">number</span> |  Name des Event |
-| ... |  |  Optionale Parameter (nil, string, number, boolean, (array) table) |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.SendScriptEventToGlobal(<span class="string">"SomeEventName"</span>, Param1, Param2, ...);</pre>
-
-
-</ul>
-
-
-### API.SendScriptEventToGlobal (_EventName, ...)
-
-Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
-
- Das Event wird asynchron für den kontrollierenden Spieler gesendet.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _EventName | <span class="type">number</span> |  Name des Event |
-| ... |  |  Optionale Parameter (nil, string, number, boolean, (array) table) |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.SendScriptEventToGlobal(<span class="string">"SomeEventName"</span>, Param1, Param2, ...);</pre>
-
-
-</ul>
-
-
-### API.ToBoolean (_Value)
-
-Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
-
- Jeder String, der mit j, t, y oder + beginnt, wird als true interpretiert.
- Alles andere als false.
-
- Ist die Eingabe bereits ein Boolean wird es direkt zurückgegeben.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Value |  |  Wahrheitswert |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Wahrheitswert |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Bool = API.ToBoolean(<span class="string">"+"</span>)  <span class="comment">--&gt; Bool = true
-</span><span class="keyword">local</span> Bool = API.ToBoolean(<span class="string">"1"</span>)  <span class="comment">--&gt; Bool = true
-</span><span class="keyword">local</span> Bool = API.ToBoolean(<span class="number">1</span>)  <span class="comment">--&gt; Bool = true
-</span><span class="keyword">local</span> Bool = API.ToBoolean(<span class="string">"no"</span>) <span class="comment">--&gt; Bool = false</span></pre>
-
-
-</ul>
-
-
-### API.DumpTable (_Table, _Name)
-
-Schreibt ein genaues Abbild der Table ins Log.  Funktionen, Threads und
- Metatables werden als Adresse geschrieben.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Table | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Tabelle, die gedumpt wird |
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Optionaler Name im Log |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
-API.DumpTable(Table)</pre>
-
-
-</ul>
-
-
-### API.ReplaceEntity (_Entity, _Type, _NewOwner)
-
-Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
- Rotation, Position und Besitzer werden übernommen.
-
- Für Siedler wird automatisch die Tasklist TL_NPC_IDLE gesetzt, damit
- sie nicht versteinert in der Landschaft rumstehen.
-
- <b>Hinweis</b>: Die Entity-ID ändert sich und beim Ersetzen von
- Spezialgebäuden kann eine Niederlage erfolgen.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |       Entity (Skriptname oder ID) |
-| _Type | <span class="type">number</span> |      Neuer Typ |
-| _NewOwner | <span class="type">number</span> |  (optional) Neuer Besitzer |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Entity-ID des Entity |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.ReplaceEntity(<span class="string">"Stein"</span>, Entities.XD_ScriptEntity)</pre>
-
-
-</ul>
-
-
-### API.SetEntityVulnerableFlag (_Entity, _Flag)
-
-Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |  Entity (Scriptname oder ID) |
-| _Flag | <span class="type">boolean</span> |  Verwundbar |
-
-
-
-
-### API.GetEntityHealth (_Entity)
-
-Gibt die relative Gesundheit des Entity zurück.
-
- <b>Hinweis</b>: Der Wert wird als Prozentwert zurückgegeben. Das bedeutet,
- der Wert liegt zwischen 0 und 100.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |  Entity (Scriptname oder ID) |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Aktuelle Gesundheit |
-
-
-
-### API.ChangeEntityHealth (_Entity, _Health, _Relative)
-
-Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
- maximalen Gesundheit geändert werden.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |    Entity (Scriptname oder ID) |
-| _Health | <span class="type">number</span> |    Neue aktuelle Gesundheit |
-| _Relative | <span class="type">boolean</span> |  (Optional) Relativ zur maximalen Gesundheit |
-
-
-
-
-### API.SetResourceAmount (_Entity, _StartAmount, _RefillAmount)
-
-Setzt die Menge an Rohstoffen und die durchschnittliche Auffüllmenge
- in einer Mine.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |        Rohstoffvorkommen (Skriptname oder ID) |
-| _StartAmount | <span class="type">number</span> |   Menge an Rohstoffen |
-| _RefillAmount | <span class="type">number</span> |  Minimale Nachfüllmenge (> 0) |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.SetResourceAmount(<span class="string">"mine1"</span>, <span class="number">250</span>, <span class="number">150</span>);</pre>
-
-
-</ul>
-
-
-### API.GetRandomSettlerType ()
-
-Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
- Es werden nur Stadtsiedler zurückgegeben. Sie können männlich oder
- weiblich sein.
-
-
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Zufälliger Typ |
-
-
-
-### API.GetRandomMaleSettlerType ()
-
-Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
- werden nur Stadtsiedler zurückgegeben.
-
-
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Zufälliger Typ |
-
-
-
-### API.GetRandomFemaleSettlerType ()
-
-Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
- werden nur Stadtsiedler zurückgegeben.
-
-
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Zufälliger Typ |
-
-
-
-### API.GetGroupLeader (_Entity)
-
-Gibt den Leader des Soldaten zurück.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |  Entity (Skriptname oder ID) |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Menge an Soldaten |
-
-
-
-### API.GroupHeal (_Entity, _Amount)
-
-Heilt das Entity um die angegebene Menge an Gesundheit.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |    Entity (Scriptname oder ID) |
-| _Amount | <span class="type">number</span> |    Geheilte Gesundheit |
-
-
-
-
-### API.GroupHurt (_Entity, _Damage, _Attacker)
-
-Verwundet ein Entity oder ein Battallion um die angegebene
- Menge an Schaden.  Bei einem Battalion wird der Schaden solange
- auf Soldaten aufgeteilt, bis er komplett verrechnet wurde.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |    Entity (Scriptname oder ID) |
-| _Damage | <span class="type">number</span> |    Schaden |
-| _Attacker | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Angreifer |
-
-
-
-
-### API.InteractiveObjectActivate (_ScriptName, _State)
-
-Aktiviert ein Interaktives Objekt.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Objektes |
-| _State | <span class="type">number</span> |       State des Objektes |
-
-
-
-
-### API.InteractiveObjectDeactivate (_ScriptName)
-
-Deaktiviert ein interaktives Objekt.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Scriptname des Objektes |
-
-
-
-
-### API.SendCart (_Position, _PlayerID, _GoodType, _Amount, _CartOverlay, _IgnoreReservation, _Overtake)
-
-Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
- Gebäude, wird immer die Position des Eingangs genommen.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Position |  |                         Position (Skriptname oder Entity-ID) |
-| _PlayerID | <span class="type">number</span> |            Zielspieler |
-| _GoodType | <span class="type">number</span> |            Warentyp |
-| _Amount | <span class="type">number</span> |              Warenmenge |
-| _CartOverlay | <span class="type">number</span> |         (optional) Overlay für Goldkarren |
-| _IgnoreReservation | <span class="type">boolean</span> |  (optional) Marktplatzreservation ignorieren |
-| _Overtake | <span class="type">boolean</span> |           (optional) Mit Position austauschen |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Entity-ID des erzeugten Wagens |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="comment">-- API-Call
-</span>API.SendCart(Logic.GetStoreHouse(<span class="number">1</span>), <span class="number">2</span>, Goods.G_Grain, <span class="number">45</span>)</pre>
-
-
-</ul>
-
-
-### API.CreateEntityName (_EntityID)
-
-Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
- Hat das Entity einen Namen, bleibt dieser unverändert und wird
- zurückgegeben.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _EntityID | <span class="type">number</span> |  Entity ID |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Skriptname |
-
-
-
-### API.ShowTextInput (_PlayerID, _AllowDebug)
-
 Offnet das Chatfenster für eine Eingabe.
-
  <b>Hinweis</b>: Im Multiplayer kann der Chat nicht über Skript gesteuert
  werden.
 
 
+### API.DisableAutoSave (_Flag)
 
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _PlayerID | <span class="type">number</span> |    Spieler für den der Chat geöffnet wird |
-| _AllowDebug | <span class="type">boolean</span> |  Debug Eingaben werden bearbeitet |
-
-
-
-
-### API.GetGameVersion ()
-
-Gibt die Version des Spiels zurück.
-
- <b>Hinweis</b>: Unter der Version wird verstanden, ob das Originalspiel
- oder die History Edition gespielt wird. Zwischen den einzelnen Patches
- des Originalspiels oder der History Edition wird nicht unterschieden. Es
- wird die aktuellste Version vorausgesetzt.
-
-
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Spiel ist History Edition |
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#QSB.GameVersion">QSB.GameVersion</a>
-
-
-</ul>
-
-
-
-### API.GetGameVariant ()
-
-Gibt die Variante des Spiels zurück.
-
- <b>Hinweis</b>: Unter der Variante wird verstanden, ob das unveränderte
- Spiel oder der Community Patch gespielt wird.
-
-
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Spiel ist History Edition |
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#QSB.GameVariant">QSB.GameVariant</a>
-
-
-</ul>
-
-
-
-### API.GetScriptEnvironment ()
-
-Gibt die Skriptumgebung zurück.
-
- <b>Hinweis</b>: Unter dem Environment wird verstanden, ob es sich um das
- globale oder das lokale Skript handelt.
-
-
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Spiel ist History Edition |
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#QSB.Environment">QSB.Environment</a>
-
-
-</ul>
-
-
-
-### API.IsHistoryEditionNetworkGame ()
-
-Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
- ist.
-
- <b>Hinweis</b>: Es ist unmöglich, dass Original und History Edition in einer
- Partie aufeinander treffen, da die alten Server längst abgeschaltet und die
- Option zum LAN-Spiel in der HE nicht verfügbar ist.
-
-
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Spiel ist History Edition |
-
-
-
-### API.ActivateDebugMode (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
-
-Aktiviert oder deaktiviert Optionen des Debug Mode.
-
- <b>Hinweis:</b> Du kannst alle Optionen unbegrenzt oft beliebig ein-
- und ausschalten.
-
- <ul>
- <li><u>Prüfung zum Spielbeginn</u>: <br>
- Quests werden auf konsistenz geprüft, bevor sie starten. </li>
- <li><u>Questverfolgung</u>: <br>
- Jede Statusänderung an einem Quest löst eine Nachricht auf dem Bildschirm
- aus, die die Änderung wiedergibt. </li>
- <li><u>Eintwickler Cheaks</u>: <br>
- Aktivier die Entwickler Cheats. </li>
- <li><u>Debug Chat-Eingabe</u>: <br>
- Die Chat-Eingabe kann zur Eingabe von Befehlen genutzt werden. </li>
- </ul>
-
+Deaktiviert das automatische Speichern der History Edition.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _CheckAtRun | <span class="type">boolean</span> |        Custom Behavior prüfen an/aus |
-| _TraceQuests | <span class="type">boolean</span> |       Quest Trace an/aus |
-| _DevelopingCheats | <span class="type">boolean</span> |  Cheats an/aus |
-| _DevelopingShell | <span class="type">boolean</span> |   Eingabeaufforderung an/aus |
+| _Flag | <span class="type">boolean</span> |  Auto-Speichern ist deaktiviert |
 
 
 
 
-### API.GetClosestToTarget (_Target, _List)
+### API.DisableSaving (_Flag)
 
-Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
+Deaktiviert das Speichern des Spiels.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Target |  |  Entity oder Position |
-| _List | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    Liste von Entities oder Positionen |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| - | Nähste Entity oder Position |
+| _Flag | <span class="type">boolean</span> |  Speichern ist deaktiviert |
 
 
 
-**Beispiel:**
-<ul>
 
+### API.DisableLoading (_Flag)
 
-<pre class="example"><span class="keyword">local</span> Clostest = API.GetClosestToTarget(<span class="string">"HQ1"</span>, {<span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>, <span class="string">"Hakim"</span>});</pre>
-
-
-</ul>
-
-
-### API.GetPosition (_Entity)
-
-Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
- IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
- Tabelle mit XYZ = 0 zurückgegeben.
-
+Deaktiviert das Laden von Spielständen.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Entity |  |  Entity (Skriptname oder ID) |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionstabelle {X= x, Y= y, Z= z} |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Position = API.GetPosition(<span class="string">"Hans"</span>);</pre>
-
-
-</ul>
-
-
-### API.SetPosition (_Entity, _Target)
-
-Setzt ein Entity auf eine neue Position
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |  Entity (Skriptname oder ID) |
-| _Target |  |  Ziel (Skriptname, ID oder Position) |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.SetPosition(<span class="string">"Hans"</span>, <span class="string">"Horst"</span>);</pre>
-
-
-</ul>
-
-
-### API.IsValidPosition (_Pos)
-
-Prüft, ob eine Positionstabelle eine gültige Position enthält.
-
- Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
- Das ist der Fall bei negativen Werten oder Werten, welche die Größe
- der Welt übersteigen.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Pos | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Positionstable {X= x, Y= y} |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Position ist valide |
-
-
-
-### API.GetDistance (_Pos1, _Pos2)
-
-Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
- Skriptnamen oder Positionstables angegeben werden.
-
- Wenn die Distanz nicht bestimmt werden kann, wird -1 zurückgegeben.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Pos1 |  |  Erste Vergleichsposition (Skriptname, ID oder Positions-Table) |
-| _Pos2 |  |  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table) |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Entfernung zwischen den Punkten |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Distance = API.GetDistance(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
-
-
-</ul>
-
-
-### API.LookAt (_Entity, _Target, _Offset)
-
-Rotiert ein Entity, sodass es zum Ziel schaut.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |       Entity (Skriptname oder ID) |
-| _Target |  |       Ziel (Skriptname, ID oder Position) |
-| _Offset | <span class="type">number</span> |  Winkel Offset |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.LookAt(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
-
-
-</ul>
-
-
-### API.GetAngleBetween (_Pos1, _Pos2)
-
-Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
- Skriptnamen oder Positionstables angegeben werden.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Pos1 |  |  Erste Vergleichsposition (Skriptname, ID oder Positions-Table) |
-| _Pos2 |  |  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table) |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | Winkel zwischen den Punkten |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Angle = API.GetAngleBetween(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
-
-
-</ul>
-
-
-### API.GetGeometricFocus (...)
-
-Bestimmt die Durchschnittsposition mehrerer Entities.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| ... |  |  Positionen mit Komma getrennt |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Durchschnittsposition aller Positionen |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Center = API.GetGeometricFocus(<span class="string">"Hakim"</span>, <span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>);</pre>
-
-
-</ul>
-
-
-### API.GetLinePosition (_Pos1, _Pos2, _Percentage)
-
-Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
- zurück.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Pos1 |  |        Erste Position |
-| _Pos2 |  |        Zweite Position |
-| _Percentage | <span class="type">number</span> |  Entfernung zu Erster Position |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Position auf Linie |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Position = API.GetLinePosition(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">0.75</span>);</pre>
-
-
-</ul>
-
-
-### API.GetLinePositions (_Pos1, _Pos2, _Periode)
-
-Gib Positionen im gleichen Abstand auf der Linie zurück.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Pos1 |  |     Erste Position |
-| _Pos2 |  |     Zweite Position |
-| _Periode | <span class="type">number</span> |  Anzahl an Positionen |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionen auf Linie |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> PositionList = API.GetLinePositions(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">6</span>);</pre>
-
-
-</ul>
-
-
-### API.GetCirclePosition (_Target, _Distance, _Angle)
-
-Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Target |  |           Entity oder Position |
-| _Distance | <span class="type">number</span> |         Entfernung um das Zentrum |
-| _Angle | <span class="type">number</span> |            Winkel auf dem Kreis |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Position auf Kreisbahn |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Position = API.GetCirclePosition(<span class="string">"HQ1"</span>, <span class="number">3000</span>, -<span class="number">45</span>);</pre>
-
-
-</ul>
-
-
-### API.GetCirclePositions (_Target, _Distance, _Periode, _Offset)
-
-Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Target |  |           Entity oder Position |
-| _Distance | <span class="type">number</span> |         Entfernung um das Zentrum |
-| _Periode | <span class="type">number</span> |          Anzahl an Positionen |
-| _Offset | <span class="type">number</span> |           Start Offset |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionend auf Kreisbahn |
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> PositionList = API.GetCirclePositions(<span class="string">"Position"</span>, <span class="number">3000</span>, <span class="number">6</span>, <span class="number">45</span>);</pre>
-
-
-</ul>
-
-
-### API.AddScriptEventListener (_EventID, _Function)
-
-Erstellt einen neuen Listener für das Event.
-
- An den Listener werden die gleichen Parameter übergeben, die für das Event
- auch bei GameCallback_QSB_OnEventReceived übergeben werden.
-
- <b>Hinweis</b>: Event Listener für ein spezifisches Event werden nach
- GameCallback_QSB_OnEventReceived aufgerufen.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _EventID | <span class="type">number</span> |   ID des Event |
-| _Function | <span class="type">function</span> |  Listener Funktion |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | ID des Listener |
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#API.RemoveScriptEventListener">API.RemoveScriptEventListener</a>
-
-
-</ul>
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> ListenerID = API.AddScriptEventListener(QSB.ScriptEvents.SaveGameLoaded, <span class="keyword">function</span>()
-    Logic.DEBUG_AddNote(<span class="string">"A save has been loaded!"</span>);
-<span class="keyword">end</span>);</pre>
-
-
-</ul>
-
-
-### API.RemoveScriptEventListener (_EventID, _ID)
-
-Entfernt einen Listener von dem Event.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _EventID | <span class="type">number</span> |  ID des Event |
-| _ID | <span class="type">number</span> |       ID des Listener |
-
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#API.AddScriptEventListener">API.AddScriptEventListener</a>
-
-
-</ul>
-
-
-
-### QSB.ScriptEvents
-
-Events, um auf Ereignisse zu reagieren.
-
- <h5>Was sind Script Events</h5>
-
- Um dem Mapper das (z.T. fehlerbehaftete) Überschreiben von Game Callbacks
- oder anlegen von (echten) Triggern zu ersparen, wurden die Script Events
- eingeführt. Sie vereinheitlichen alle diese Operationen. Ein Event kann
- von einem Modul oder in den Skripten des Anwenders über einen Event Listener
- oder ein spezielles Game Callback gefangen werden.
-
- Ein Event zu fangen bedeutet auf ein eingetretenes Ereignis - z.B. Wenn ein
- Spielstand geladen wurde - zu reagieren. Events werden immer sowohl im
- globalen als auch lokalen Skript ausgelöst, wenn ein entsprechendes Ereignis
- aufgetreten ist, anstatt vieler Callbacks, die auf eine spezifische Umgebung
- beschränkt sind.
-
- Module bringen manchmal Events mit. Jedes Modul, welches ein neues Event
- einführt, wird es in seiner API-Beschreibung aufgführen.
-
- <u>Script Events, die von der QSB direkt bereitgestellt werden:</u>
-
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| ChatOpened |  |        Das Chatfenster wird angezeigt (Parameter: PlayerID) |
-| ChatClosed |  |        Die Chateingabe wird bestätigt (Parameter: Text, PlayerID) |
-| LanguageSet |  |       Die Sprache wurde geändert (Parameter: OldLanguage, NewLanguage) |
-| QuestFailure |  |      Ein Quest schlug fehl (Parameter: QuestID) |
-| QuestInterrupt |  |    Ein Quest wurde unterbrochen (Parameter: QuestID) |
-| QuestReset |  |        Ein Quest wurde zurückgesetzt (Parameter: QuestID) |
-| QuestSuccess |  |      Ein Quest wurde erfolgreich abgeschlossen (Parameter: QuestID) |
-| QuestTrigger |  |      Ein Quest wurde aktiviert (Parameter: QuestID) |
-| LoadscreenClosed |  |  Der Ladebildschirm wurde beendet. |
-| SaveGameLoaded |  |    Der Spielstand wurde geladen. |
+| _Flag | <span class="type">boolean</span> |  Laden ist deaktiviert |
 
 
 
@@ -1482,32 +351,44 @@ API.AddNamePlaceholder(<span class="string">"B_Castle_SE"</span>, {de = <span cl
 </ul>
 
 
-### API.GetQuestID (_Name)
+### API.RegisterScriptEvent (_Name)
 
-Gibt die ID des Quests mit dem angegebenen Namen zurück.  Existiert der
- Quest nicht, wird nil zurückgegeben.
-
+Legt ein neues Script Event an.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Identifier des Event |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | ID des Quest |
+| <span class="type">number</span> | ID des neuen Script Event |
 
 
 
-### API.IsValidQuest (_QuestID)
+**Beispiel:**
+<ul>
 
-Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
- angegeben wird dessen Quest-ID ermittelt und geprüft.
+
+<pre class="example"><span class="keyword">local</span> EventID = API.RegisterScriptEvent(<span class="string">"MyNewEvent"</span>);</pre>
+
+
+</ul>
+
+
+### API.SendScriptEvent (_EventID, ...)
+
+Sendet das Script Event mit der übergebenen ID und überträgt optional
+ Parameter.
+
+ <h5>Multiplayer</h5>
+ Im Multiplayer kann diese Funktion nicht benutzt werden, um Script Events
+ synchron oder asynchron aus dem lokalen im globalen Skript auszuführen.
 
 
 
@@ -1515,62 +396,215 @@ Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _QuestID | <span class="type">number</span> |  ID oder Name des Quest |
+| _EventID | <span class="type">number</span> |  ID des Event |
+| ... |  |  Optionale Parameter (nil, string, number, boolean, (array) table) |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SendScriptEvent(SomeEventID, Param1, Param2, ...);</pre>
+
+
+</ul>
+
+
+### API.BroadcastScriptEventToGlobal (_EventName, ...)
+
+Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
+
+ Das Event wird synchron für alle Spieler gesendet.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _EventName | <span class="type">number</span> |  Name des Event |
+| ... |  |  Optionale Parameter (nil, string, number, boolean, (array) table) |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SendScriptEventToGlobal(<span class="string">"SomeEventName"</span>, Param1, Param2, ...);</pre>
+
+
+</ul>
+
+
+### API.SendScriptEventToGlobal (_EventName, ...)
+
+Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
+
+ Das Event wird asynchron für den kontrollierenden Spieler gesendet.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _EventName | <span class="type">number</span> |  Name des Event |
+| ... |  |  Optionale Parameter (nil, string, number, boolean, (array) table) |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SendScriptEventToGlobal(<span class="string">"SomeEventName"</span>, Param1, Param2, ...);</pre>
+
+
+</ul>
+
+
+### API.ToBoolean (_Value)
+
+Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
+
+ Jeder String, der mit j, t, y oder + beginnt, wird als true interpretiert.
+ Alles andere als false.
+
+ Ist die Eingabe bereits ein Boolean wird es direkt zurückgegeben.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Value |  |  Wahrheitswert |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">boolean</span> | Quest existiert |
+| <span class="type">boolean</span> | Wahrheitswert |
 
 
 
-### API.IsValidQuestName (_Name)
+**Beispiel:**
+<ul>
 
-Prüft den angegebenen Questnamen auf verbotene Zeichen.
+
+<pre class="example"><span class="keyword">local</span> Bool = API.ToBoolean(<span class="string">"+"</span>)  <span class="comment">--&gt; Bool = true
+</span><span class="keyword">local</span> Bool = API.ToBoolean(<span class="string">"1"</span>)  <span class="comment">--&gt; Bool = true
+</span><span class="keyword">local</span> Bool = API.ToBoolean(<span class="number">1</span>)  <span class="comment">--&gt; Bool = true
+</span><span class="keyword">local</span> Bool = API.ToBoolean(<span class="string">"no"</span>) <span class="comment">--&gt; Bool = false</span></pre>
+
+
+</ul>
+
+
+### API.DumpTable (_Table, _Name)
+
+Schreibt ein genaues Abbild der Table ins Log.  Funktionen, Threads und
+ Metatables werden als Adresse geschrieben.
+
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Name | <span class="type">number</span> |  Name des Quest |
+| _Table | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Tabelle, die gedumpt wird |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Optionaler Name im Log |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
+API.DumpTable(Table)</pre>
+
+
+</ul>
+
+
+### API.SaveCustomVariable (_Name, _Value)
+
+Speichert den Wert der Custom Variable im globalen und lokalen Skript.
+
+ Des weiteren wird in beiden Umgebungen ein Event ausgelöst, wenn der Wert
+ gesetzt wird. Das Event bekommt den Namen der Variable, den alten Wert und
+ den neuen Wert übergeben.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <span class="type">boolean</span> |   Name der Custom Variable |
+| _Value |  |  Neuer Wert |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SaveCustomVariable(<span class="string">"MyVariable"</span>, <span class="number">0</span>);</pre>
+
+
+</ul>
+
+
+### API.ObtainCustomVariable (_Name, _Default)
+
+Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <span class="type">boolean</span> |     Name der Custom Variable |
+| _Default |  |  (Optional) Defaultwert falls leer |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">boolean</span> | Name ist gültig |
+| - | Wert |
 
 
 
-### API.FailQuest (_QuestName, _NoMessage)
-
-Lässt den Quest fehlschlagen.
-
- Der Status wird auf Over und das Resultat auf Failure gesetzt.
+**Beispiel:**
+<ul>
 
 
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
-| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+<pre class="example"><span class="keyword">local</span> Value = API.ObtainCustomVariable(<span class="string">"MyVariable"</span>, <span class="number">0</span>);</pre>
 
 
+</ul>
 
 
-### API.RestartQuest (_QuestName, _NoMessage)
+### API.AddScriptEventListener (_EventID, _Function)
 
-Startet den Quest neu.
+Erstellt einen neuen Listener für das Event.
 
- Der Quest muss beendet sein um ihn wieder neu zu starten. Wird ein Quest
- neu gestartet, müssen auch alle Trigger wieder neu ausgelöst werden, außer
- der Quest wird manuell getriggert.
+ An den Listener werden die gleichen Parameter übergeben, die für das Event
+ auch bei GameCallback_QSB_OnEventReceived übergeben werden.
+
+ <b>Hinweis</b>: Event Listener für ein spezifisches Event werden nach
+ GameCallback_QSB_OnEventReceived aufgerufen.
 
 
 
@@ -1578,63 +612,101 @@ Startet den Quest neu.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
-| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+| _EventID | <span class="type">number</span> |   ID des Event |
+| _Function | <span class="type">function</span> |  Listener Funktion |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Listener |
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#API.RemoveScriptEventListener">API.RemoveScriptEventListener</a>
+
+
+</ul>
 
 
 
-
-### API.StartQuest (_QuestName, _NoMessage)
-
-Startet den Quest sofort, sofern er existiert.
-
- Dabei ist es unerheblich, ob die Bedingungen zum Start erfüllt sind.
+**Beispiel:**
+<ul>
 
 
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
-| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+<pre class="example"><span class="keyword">local</span> ListenerID = API.AddScriptEventListener(QSB.ScriptEvents.SaveGameLoaded, <span class="keyword">function</span>()
+    Logic.DEBUG_AddNote(<span class="string">"A save has been loaded!"</span>);
+<span class="keyword">end</span>);</pre>
 
 
+</ul>
 
 
-### API.StopQuest (_QuestName, _NoMessage)
+### API.RemoveScriptEventListener (_EventID, _ID)
 
-Unterbricht den Quest.
-
- Der Status wird auf Over und das Resultat auf Interrupt gesetzt. Sind Marker
- gesetzt, werden diese entfernt.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
-| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
-
-
-
-
-### API.WinQuest (_QuestName, _NoMessage)
-
-Gewinnt den Quest.
-
- Der Status wird auf Over und das Resultat auf Success gesetzt.
-
+Entfernt einen Listener von dem Event.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
-| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+| _EventID | <span class="type">number</span> |  ID des Event |
+| _ID | <span class="type">number</span> |       ID des Listener |
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#API.AddScriptEventListener">API.AddScriptEventListener</a>
+
+
+</ul>
+
+
+
+### QSB.ScriptEvents
+
+Events, um auf Ereignisse zu reagieren.
+
+ <h5>Was sind Script Events</h5>
+
+ Um dem Mapper das (z.T. fehlerbehaftete) Überschreiben von Game Callbacks
+ oder anlegen von (echten) Triggern zu ersparen, wurden die Script Events
+ eingeführt. Sie vereinheitlichen alle diese Operationen. Ein Event kann
+ von einem Modul oder in den Skripten des Anwenders über einen Event Listener
+ oder ein spezielles Game Callback gefangen werden.
+
+ Ein Event zu fangen bedeutet auf ein eingetretenes Ereignis - z.B. Wenn ein
+ Spielstand geladen wurde - zu reagieren. Events werden immer sowohl im
+ globalen als auch lokalen Skript ausgelöst, wenn ein entsprechendes Ereignis
+ aufgetreten ist, anstatt vieler Callbacks, die auf eine spezifische Umgebung
+ beschränkt sind.
+
+ Module bringen manchmal Events mit. Jedes Modul, welches ein neues Event
+ einführt, wird es in seiner API-Beschreibung aufgführen.
+
+ <u>Script Events, die von der QSB direkt bereitgestellt werden:</u>
+
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| ChatOpened |  |        Das Chatfenster wird angezeigt (Parameter: PlayerID) |
+| ChatClosed |  |        Die Chateingabe wird bestätigt (Parameter: Text, PlayerID) |
+| LanguageSet |  |       Die Sprache wurde geändert (Parameter: OldLanguage, NewLanguage) |
+| QuestFailure |  |      Ein Quest schlug fehl (Parameter: QuestID) |
+| QuestInterrupt |  |    Ein Quest wurde unterbrochen (Parameter: QuestID) |
+| QuestReset |  |        Ein Quest wurde zurückgesetzt (Parameter: QuestID) |
+| QuestSuccess |  |      Ein Quest wurde erfolgreich abgeschlossen (Parameter: QuestID) |
+| QuestTrigger |  |      Ein Quest wurde aktiviert (Parameter: QuestID) |
+| LoadscreenClosed |  |  Der Ladebildschirm wurde beendet. |
+| SaveGameLoaded |  |    Der Spielstand wurde geladen. |
 
 
 
@@ -4211,6 +3283,589 @@ Setzt, ab wann Log-Nachrichten geschrieben werden.
 </ul>
 
 
+### API.ActivateDebugMode (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
+
+Aktiviert oder deaktiviert Optionen des Debug Mode.
+
+ <b>Hinweis:</b> Du kannst alle Optionen unbegrenzt oft beliebig ein-
+ und ausschalten.
+
+ <ul>
+ <li><u>Prüfung zum Spielbeginn</u>: <br>
+ Quests werden auf konsistenz geprüft, bevor sie starten. </li>
+ <li><u>Questverfolgung</u>: <br>
+ Jede Statusänderung an einem Quest löst eine Nachricht auf dem Bildschirm
+ aus, die die Änderung wiedergibt. </li>
+ <li><u>Eintwickler Cheaks</u>: <br>
+ Aktivier die Entwickler Cheats. </li>
+ <li><u>Debug Chat-Eingabe</u>: <br>
+ Die Chat-Eingabe kann zur Eingabe von Befehlen genutzt werden. </li>
+ </ul>
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _CheckAtRun | <span class="type">boolean</span> |        Custom Behavior prüfen an/aus |
+| _TraceQuests | <span class="type">boolean</span> |       Quest Trace an/aus |
+| _DevelopingCheats | <span class="type">boolean</span> |  Cheats an/aus |
+| _DevelopingShell | <span class="type">boolean</span> |   Eingabeaufforderung an/aus |
+
+
+
+
+### API.GetGameVersion ()
+
+Gibt die Version des Spiels zurück.
+
+ <b>Hinweis</b>: Unter der Version wird verstanden, ob das Originalspiel
+ oder die History Edition gespielt wird. Zwischen den einzelnen Patches
+ des Originalspiels oder der History Edition wird nicht unterschieden. Es
+ wird die aktuellste Version vorausgesetzt.
+
+
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#QSB.GameVersion">QSB.GameVersion</a>
+
+
+</ul>
+
+
+
+### API.GetGameVariant ()
+
+Gibt die Variante des Spiels zurück.
+
+ <b>Hinweis</b>: Unter der Variante wird verstanden, ob das unveränderte
+ Spiel oder der Community Patch gespielt wird.
+
+
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#QSB.GameVariant">QSB.GameVariant</a>
+
+
+</ul>
+
+
+
+### API.GetScriptEnvironment ()
+
+Gibt die Skriptumgebung zurück.
+
+ <b>Hinweis</b>: Unter dem Environment wird verstanden, ob es sich um das
+ globale oder das lokale Skript handelt.
+
+
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#QSB.Environment">QSB.Environment</a>
+
+
+</ul>
+
+
+
+### API.IsHistoryEditionNetworkGame ()
+
+Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
+ ist.
+
+ <b>Hinweis</b>: Es ist unmöglich, dass Original und History Edition in einer
+ Partie aufeinander treffen, da die alten Server längst abgeschaltet und die
+ Option zum LAN-Spiel in der HE nicht verfügbar ist.
+
+
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
+
+
+
+### API.SendCart (_Position, _PlayerID, _GoodType, _Amount, _CartOverlay, _IgnoreReservation, _Overtake)
+
+Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
+ Gebäude, wird immer die Position des Eingangs genommen.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Position |  |                         Position (Skriptname oder Entity-ID) |
+| _PlayerID | <span class="type">number</span> |            Zielspieler |
+| _GoodType | <span class="type">number</span> |            Warentyp |
+| _Amount | <span class="type">number</span> |              Warenmenge |
+| _CartOverlay | <span class="type">number</span> |         (optional) Overlay für Goldkarren |
+| _IgnoreReservation | <span class="type">boolean</span> |  (optional) Marktplatzreservation ignorieren |
+| _Overtake | <span class="type">boolean</span> |           (optional) Mit Position austauschen |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Entity-ID des erzeugten Wagens |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- API-Call
+</span>API.SendCart(Logic.GetStoreHouse(<span class="number">1</span>), <span class="number">2</span>, Goods.G_Grain, <span class="number">45</span>)</pre>
+
+
+</ul>
+
+
+### API.CreateEntityName (_EntityID)
+
+Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
+ Hat das Entity einen Namen, bleibt dieser unverändert und wird
+ zurückgegeben.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _EntityID | <span class="type">number</span> |  Entity ID |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Skriptname |
+
+
+
+### API.RealTimeGetSecondsPassedSinceGameStart ()
+
+Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
+
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Vergangene reale Zeit |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> RealTime = API.RealTimeGetSecondsPassedSinceGameStart();</pre>
+
+
+</ul>
+
+
+### API.StartJobByEventType (_EventType, _Function, ...)
+
+Erzeugt einen neuen Event-Job.
+
+ <b>Hinweis</b>: Nur wenn ein Event Job mit dieser Funktion gestartet wird,
+ können ResumeJob und YieldJob auf den Job angewendet werden.
+
+ <b>Hinweis</b>: Events.LOGIC_EVENT_ENTITY_CREATED funktioniert nicht!
+
+ <b>Hinweis</b>: Wird ein Table als Argument an den Job übergeben, wird eine
+ Kopie angelegt um Speicherprobleme zu verhindern. Es handelt sich also um
+ eine neue Table und keine Referenz!
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _EventType | <span class="type">number</span> |  Event-Typ |
+| _Function |  |       Funktion (Funktionsreferenz oder String) |
+| ... |  |             Optionale Argumente des Job |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Jobs |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartJobByEventType(
+    Events.LOGIC_EVENT_EVERY_SECOND,
+    FunctionRefToCall
+);</pre>
+
+
+</ul>
+
+
+### API.StartJob (_Function, ...)
+
+Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
+ die Funktion übergeben.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Function |  |  Funktion (Funktionsreferenz oder String) |
+| ... |  |        Liste von Argumenten |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Job ID |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Führt eine Funktion nach 15 Sekunden aus.
+</span>API.StartJob(<span class="keyword">function</span>(_Time, _EntityType)
+    <span class="keyword">if</span> Logic.GetTime() &gt; _Time + <span class="number">15</span> <span class="keyword">then</span>
+        MachWas(_EntityType);
+        <span class="keyword">return</span> <span class="keyword">true</span>;
+    <span class="keyword">end</span>
+<span class="keyword">end</span>, Logic.GetTime(), Entities.U_KnightHealing)
+
+<span class="comment">-- Startet einen Job
+</span>StartSimpleJob(<span class="string">"MeinJob"</span>);</pre>
+
+
+</ul>
+
+
+### API.StartHiResJob (_Function, ...)
+
+Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
+ Sekunde in der Spielzeit. Die weiteren Argumente werden an die Funktion
+ übergeben.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Function |  |  Funktion (Funktionsreferenz oder String) |
+| ... |  |        Liste von Argumenten |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Job ID |
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#API.StartJob">API.StartJob</a>
+
+
+</ul>
+
+
+
+### API.EndJob (_JobID)
+
+Beendet den Job mit der übergebenen ID endgültig.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _JobID | <span class="type">number</span> |  ID des Jobs |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.EndJob(AnyJobID);</pre>
+
+
+</ul>
+
+
+### API.JobIsRunning (_JobID)
+
+Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _JobID | <span class="type">number</span> |  ID des Jobs |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Job ist aktiv |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">if</span> API.JobIsRunning(AnyJobID) <span class="keyword">then</span>
+    <span class="comment">-- Mach was
+</span><span class="keyword">end</span>;</pre>
+
+
+</ul>
+
+
+### API.ResumeJob (_JobID)
+
+Aktiviert einen pausierten Job.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _JobID | <span class="type">number</span> |  ID des Jobs |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.ResumeJob(AnyJobID);</pre>
+
+
+</ul>
+
+
+### API.YieldJob (_JobID)
+
+Pausiert einen aktivien Job.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _JobID | <span class="type">number</span> |  ID des Jobs |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.YieldJob(AnyJobID);</pre>
+
+
+</ul>
+
+
+### API.StartDelay (_Waittime, _Function, ...)
+
+Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+ <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
+ Skript weiterläuft.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Waittime | <span class="type">number</span> |    Wartezeit in Sekunden |
+| _Function | <span class="type">function</span> |  Callback-Funktion |
+| ... |  |  Liste der Argumente |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Verzögerung |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartDelay(
+    <span class="number">30</span>,
+    <span class="keyword">function</span>()
+        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
+    <span class="keyword">end</span>
+)</pre>
+
+
+</ul>
+
+
+### API.StartHiResDelay (_Waittime, _Function, ...)
+
+Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+ <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
+ Skript weiterläuft.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Waittime | <span class="type">number</span> |    Wartezeit in Turns |
+| _Function | <span class="type">function</span> |  Callback-Funktion |
+| ... |  |  Liste der Argumente |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Verzögerung |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartHiResDelay(
+    <span class="number">30</span>,
+    <span class="keyword">function</span>()
+        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
+    <span class="keyword">end</span>
+)</pre>
+
+
+</ul>
+
+
+### API.StartRealTimeDelay (_Waittime, _Function, ...)
+
+Wartet die angebene Zeit in realen Sekunden und führt anschließend die
+ Funktion aus.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+ <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
+ Skript weiterläuft.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Waittime | <span class="type">number</span> |    Wartezeit in realen Sekunden |
+| _Function | <span class="type">function</span> |  Callback-Funktion |
+| ... |  |  Liste der Argumente |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Verzögerung |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartRealTimeDelay(
+    <span class="number">30</span>,
+    <span class="keyword">function</span>()
+        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
+    <span class="keyword">end</span>
+)</pre>
+
+
+</ul>
+
+
 ### ParameterType
 
 Stellt wichtige Kernfunktionen bereit.
@@ -4744,51 +4399,136 @@ Gibt zurück, ob die Sitzung geladen wurde.
 
 
 
-### API.DisableAutoSave (_Flag)
+### API.ReplaceEntity (_Entity, _Type, _NewOwner)
 
-Deaktiviert das automatische Speichern der History Edition.
+Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
+ Rotation, Position und Besitzer werden übernommen.
+
+ Für Siedler wird automatisch die Tasklist TL_NPC_IDLE gesetzt, damit
+ sie nicht versteinert in der Landschaft rumstehen.
+
+ <b>Hinweis</b>: Die Entity-ID ändert sich und beim Ersetzen von
+ Spezialgebäuden kann eine Niederlage erfolgen.
+
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Flag | <span class="type">boolean</span> |  Auto-Speichern ist deaktiviert |
+| _Entity |  |       Entity (Skriptname oder ID) |
+| _Type | <span class="type">number</span> |      Neuer Typ |
+| _NewOwner | <span class="type">number</span> |  (optional) Neuer Besitzer |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Entity-ID des Entity |
 
 
 
+**Beispiel:**
+<ul>
 
-### API.DisableSaving (_Flag)
 
-Deaktiviert das Speichern des Spiels.
+<pre class="example">API.ReplaceEntity(<span class="string">"Stein"</span>, Entities.XD_ScriptEntity)</pre>
+
+
+</ul>
+
+
+### API.SetEntityVulnerableFlag (_Entity, _Flag)
+
+Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Flag | <span class="type">boolean</span> |  Speichern ist deaktiviert |
+| _Entity |  |  Entity (Scriptname oder ID) |
+| _Flag | <span class="type">boolean</span> |  Verwundbar |
 
 
 
 
-### API.DisableLoading (_Flag)
+### API.GetEntityHealth (_Entity)
 
-Deaktiviert das Laden von Spielständen.
+Gibt die relative Gesundheit des Entity zurück.
+
+ <b>Hinweis</b>: Der Wert wird als Prozentwert zurückgegeben. Das bedeutet,
+ der Wert liegt zwischen 0 und 100.
+
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Flag | <span class="type">boolean</span> |  Laden ist deaktiviert |
+| _Entity |  |  Entity (Scriptname oder ID) |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Aktuelle Gesundheit |
+
+
+
+### API.ChangeEntityHealth (_Entity, _Health, _Relative)
+
+Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
+ maximalen Gesundheit geändert werden.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |    Entity (Scriptname oder ID) |
+| _Health | <span class="type">number</span> |    Neue aktuelle Gesundheit |
+| _Relative | <span class="type">boolean</span> |  (Optional) Relativ zur maximalen Gesundheit |
 
 
 
 
-### API.RealTimeGetSecondsPassedSinceGameStart ()
+### API.SetResourceAmount (_Entity, _StartAmount, _RefillAmount)
 
-Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
+Setzt die Menge an Rohstoffen und die durchschnittliche Auffüllmenge
+ in einer Mine.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |        Rohstoffvorkommen (Skriptname oder ID) |
+| _StartAmount | <span class="type">number</span> |   Menge an Rohstoffen |
+| _RefillAmount | <span class="type">number</span> |  Minimale Nachfüllmenge (> 0) |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SetResourceAmount(<span class="string">"mine1"</span>, <span class="number">250</span>, <span class="number">150</span>);</pre>
+
+
+</ul>
+
+
+### API.GetRandomSettlerType ()
+
+Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
+ Es werden nur Stadtsiedler zurückgegeben. Sie können männlich oder
+ weiblich sein.
+
 
 
 
@@ -4796,186 +4536,143 @@ Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | Vergangene reale Zeit |
+| <span class="type">number</span> | Zufälliger Typ |
 
 
 
-**Beispiel:**
-<ul>
+### API.GetRandomMaleSettlerType ()
+
+Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
+ werden nur Stadtsiedler zurückgegeben.
 
 
-<pre class="example"><span class="keyword">local</span> RealTime = API.RealTimeGetSecondsPassedSinceGameStart();</pre>
-
-
-</ul>
-
-
-### API.StartJobByEventType (_EventType, _Function, ...)
-
-Erzeugt einen neuen Event-Job.
-
- <b>Hinweis</b>: Nur wenn ein Event Job mit dieser Funktion gestartet wird,
- können ResumeJob und YieldJob auf den Job angewendet werden.
-
- <b>Hinweis</b>: Events.LOGIC_EVENT_ENTITY_CREATED funktioniert nicht!
-
- <b>Hinweis</b>: Wird ein Table als Argument an den Job übergeben, wird eine
- Kopie angelegt um Speicherprobleme zu verhindern. Es handelt sich also um
- eine neue Table und keine Referenz!
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _EventType | <span class="type">number</span> |  Event-Typ |
-| _Function |  |       Funktion (Funktionsreferenz oder String) |
-| ... |  |             Optionale Argumente des Job |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | ID des Jobs |
+| <span class="type">number</span> | Zufälliger Typ |
 
 
 
-**Beispiel:**
-<ul>
+### API.GetRandomFemaleSettlerType ()
+
+Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
+ werden nur Stadtsiedler zurückgegeben.
 
 
-<pre class="example">API.StartJobByEventType(
-    Events.LOGIC_EVENT_EVERY_SECOND,
-    FunctionRefToCall
-);</pre>
-
-
-</ul>
-
-
-### API.StartJob (_Function, ...)
-
-Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
- die Funktion übergeben.
-
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
-
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Function |  |  Funktion (Funktionsreferenz oder String) |
-| ... |  |        Liste von Argumenten |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | Job ID |
+| <span class="type">number</span> | Zufälliger Typ |
 
 
 
-**Beispiel:**
-<ul>
+### API.GetGroupLeader (_Entity)
 
-
-<pre class="example"><span class="comment">-- Führt eine Funktion nach 15 Sekunden aus.
-</span>API.StartJob(<span class="keyword">function</span>(_Time, _EntityType)
-    <span class="keyword">if</span> Logic.GetTime() &gt; _Time + <span class="number">15</span> <span class="keyword">then</span>
-        MachWas(_EntityType);
-        <span class="keyword">return</span> <span class="keyword">true</span>;
-    <span class="keyword">end</span>
-<span class="keyword">end</span>, Logic.GetTime(), Entities.U_KnightHealing)
-
-<span class="comment">-- Startet einen Job
-</span>StartSimpleJob(<span class="string">"MeinJob"</span>);</pre>
-
-
-</ul>
-
-
-### API.StartHiResJob (_Function, ...)
-
-Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
- Sekunde in der Spielzeit. Die weiteren Argumente werden an die Funktion
- übergeben.
-
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
-
+Gibt den Leader des Soldaten zurück.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Function |  |  Funktion (Funktionsreferenz oder String) |
-| ... |  |        Liste von Argumenten |
+| _Entity |  |  Entity (Skriptname oder ID) |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | Job ID |
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#API.StartJob">API.StartJob</a>
-
-
-</ul>
+| <span class="type">number</span> | Menge an Soldaten |
 
 
 
-### API.EndJob (_JobID)
+### API.GroupHeal (_Entity, _Amount)
 
-Beendet den Job mit der übergebenen ID endgültig.
+Heilt das Entity um die angegebene Menge an Gesundheit.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _JobID | <span class="type">number</span> |  ID des Jobs |
+| _Entity |  |    Entity (Scriptname oder ID) |
+| _Amount | <span class="type">number</span> |    Geheilte Gesundheit |
 
 
 
 
-**Beispiel:**
-<ul>
+### API.GroupHurt (_Entity, _Damage, _Attacker)
 
+Verwundet ein Entity oder ein Battallion um die angegebene
+ Menge an Schaden.  Bei einem Battalion wird der Schaden solange
+ auf Soldaten aufgeteilt, bis er komplett verrechnet wurde.
 
-<pre class="example">API.EndJob(AnyJobID);</pre>
-
-
-</ul>
-
-
-### API.JobIsRunning (_JobID)
-
-Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
 
 
 **Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _JobID | <span class="type">number</span> |  ID des Jobs |
+| _Entity |  |    Entity (Scriptname oder ID) |
+| _Damage | <span class="type">number</span> |    Schaden |
+| _Attacker | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Angreifer |
+
+
+
+
+### API.InteractiveObjectActivate (_ScriptName, _State)
+
+Aktiviert ein Interaktives Objekt.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des Objektes |
+| _State | <span class="type">number</span> |       State des Objektes |
+
+
+
+
+### API.InteractiveObjectDeactivate (_ScriptName)
+
+Deaktiviert ein interaktives Objekt.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Scriptname des Objektes |
+
+
+
+
+### API.GetClosestToTarget (_Target, _List)
+
+Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Target |  |  Entity oder Position |
+| _List | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    Liste von Entities oder Positionen |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">boolean</span> | Job ist aktiv |
+| - | Nähste Entity oder Position |
 
 
 
@@ -4983,70 +4680,17 @@ Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
 <ul>
 
 
-<pre class="example"><span class="keyword">if</span> API.JobIsRunning(AnyJobID) <span class="keyword">then</span>
-    <span class="comment">-- Mach was
-</span><span class="keyword">end</span>;</pre>
+<pre class="example"><span class="keyword">local</span> Clostest = API.GetClosestToTarget(<span class="string">"HQ1"</span>, {<span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>, <span class="string">"Hakim"</span>});</pre>
 
 
 </ul>
 
 
-### API.ResumeJob (_JobID)
+### API.GetPosition (_Entity)
 
-Aktiviert einen pausierten Job.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _JobID | <span class="type">number</span> |  ID des Jobs |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.ResumeJob(AnyJobID);</pre>
-
-
-</ul>
-
-
-### API.YieldJob (_JobID)
-
-Pausiert einen aktivien Job.
-
-
-**Parameters:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _JobID | <span class="type">number</span> |  ID des Jobs |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example">API.YieldJob(AnyJobID);</pre>
-
-
-</ul>
-
-
-### API.StartDelay (_Waittime, _Function, ...)
-
-Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
-
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
-
- <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
- Skript weiterläuft.
+Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
+ IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
+ Tabelle mit XYZ = 0 zurückgegeben.
 
 
 
@@ -5054,16 +4698,14 @@ Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Waittime | <span class="type">number</span> |    Wartezeit in Sekunden |
-| _Function | <span class="type">function</span> |  Callback-Funktion |
-| ... |  |  Liste der Argumente |
+| _Entity |  |  Entity (Skriptname oder ID) |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | ID der Verzögerung |
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionstabelle {X= x, Y= y, Z= z} |
 
 
 
@@ -5071,25 +4713,44 @@ Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 <ul>
 
 
-<pre class="example">API.StartDelay(
-    <span class="number">30</span>,
-    <span class="keyword">function</span>()
-        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
-    <span class="keyword">end</span>
-)</pre>
+<pre class="example"><span class="keyword">local</span> Position = API.GetPosition(<span class="string">"Hans"</span>);</pre>
 
 
 </ul>
 
 
-### API.StartHiResDelay (_Waittime, _Function, ...)
+### API.SetPosition (_Entity, _Target)
 
-Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
+Setzt ein Entity auf eine neue Position
 
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
 
- <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
- Skript weiterläuft.
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |  Entity (Skriptname oder ID) |
+| _Target |  |  Ziel (Skriptname, ID oder Position) |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SetPosition(<span class="string">"Hans"</span>, <span class="string">"Horst"</span>);</pre>
+
+
+</ul>
+
+
+### API.IsValidPosition (_Pos)
+
+Prüft, ob eine Positionstabelle eine gültige Position enthält.
+
+ Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
+ Das ist der Fall bei negativen Werten oder Werten, welche die Größe
+ der Welt übersteigen.
 
 
 
@@ -5097,43 +4758,23 @@ Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Waittime | <span class="type">number</span> |    Wartezeit in Turns |
-| _Function | <span class="type">function</span> |  Callback-Funktion |
-| ... |  |  Liste der Argumente |
+| _Pos | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Positionstable {X= x, Y= y} |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | ID der Verzögerung |
+| <span class="type">boolean</span> | Position ist valide |
 
 
 
-**Beispiel:**
-<ul>
+### API.GetDistance (_Pos1, _Pos2)
 
+Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
+ Skriptnamen oder Positionstables angegeben werden.
 
-<pre class="example">API.StartHiResDelay(
-    <span class="number">30</span>,
-    <span class="keyword">function</span>()
-        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
-    <span class="keyword">end</span>
-)</pre>
-
-
-</ul>
-
-
-### API.StartRealTimeDelay (_Waittime, _Function, ...)
-
-Wartet die angebene Zeit in realen Sekunden und führt anschließend die
- Funktion aus.
-
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
-
- <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
- Skript weiterläuft.
+ Wenn die Distanz nicht bestimmt werden kann, wird -1 zurückgegeben.
 
 
 
@@ -5141,16 +4782,15 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend die
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Waittime | <span class="type">number</span> |    Wartezeit in realen Sekunden |
-| _Function | <span class="type">function</span> |  Callback-Funktion |
-| ... |  |  Liste der Argumente |
+| _Pos1 |  |  Erste Vergleichsposition (Skriptname, ID oder Positions-Table) |
+| _Pos2 |  |  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table) |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | ID der Verzögerung |
+| <span class="type">number</span> | Entfernung zwischen den Punkten |
 
 
 
@@ -5158,14 +4798,385 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend die
 <ul>
 
 
-<pre class="example">API.StartRealTimeDelay(
-    <span class="number">30</span>,
-    <span class="keyword">function</span>()
-        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
-    <span class="keyword">end</span>
-)</pre>
+<pre class="example"><span class="keyword">local</span> Distance = API.GetDistance(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
 
 
 </ul>
+
+
+### API.LookAt (_Entity, _Target, _Offset)
+
+Rotiert ein Entity, sodass es zum Ziel schaut.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |       Entity (Skriptname oder ID) |
+| _Target |  |       Ziel (Skriptname, ID oder Position) |
+| _Offset | <span class="type">number</span> |  Winkel Offset |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.LookAt(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
+
+
+</ul>
+
+
+### API.GetAngleBetween (_Pos1, _Pos2)
+
+Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
+ Skriptnamen oder Positionstables angegeben werden.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Pos1 |  |  Erste Vergleichsposition (Skriptname, ID oder Positions-Table) |
+| _Pos2 |  |  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table) |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Winkel zwischen den Punkten |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Angle = API.GetAngleBetween(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
+
+
+</ul>
+
+
+### API.GetGeometricFocus (...)
+
+Bestimmt die Durchschnittsposition mehrerer Entities.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| ... |  |  Positionen mit Komma getrennt |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Durchschnittsposition aller Positionen |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Center = API.GetGeometricFocus(<span class="string">"Hakim"</span>, <span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>);</pre>
+
+
+</ul>
+
+
+### API.GetLinePosition (_Pos1, _Pos2, _Percentage)
+
+Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
+ zurück.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Pos1 |  |        Erste Position |
+| _Pos2 |  |        Zweite Position |
+| _Percentage | <span class="type">number</span> |  Entfernung zu Erster Position |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Position auf Linie |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Position = API.GetLinePosition(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">0.75</span>);</pre>
+
+
+</ul>
+
+
+### API.GetLinePositions (_Pos1, _Pos2, _Periode)
+
+Gib Positionen im gleichen Abstand auf der Linie zurück.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Pos1 |  |     Erste Position |
+| _Pos2 |  |     Zweite Position |
+| _Periode | <span class="type">number</span> |  Anzahl an Positionen |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionen auf Linie |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> PositionList = API.GetLinePositions(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">6</span>);</pre>
+
+
+</ul>
+
+
+### API.GetCirclePosition (_Target, _Distance, _Angle)
+
+Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Target |  |           Entity oder Position |
+| _Distance | <span class="type">number</span> |         Entfernung um das Zentrum |
+| _Angle | <span class="type">number</span> |            Winkel auf dem Kreis |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Position auf Kreisbahn |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Position = API.GetCirclePosition(<span class="string">"HQ1"</span>, <span class="number">3000</span>, -<span class="number">45</span>);</pre>
+
+
+</ul>
+
+
+### API.GetCirclePositions (_Target, _Distance, _Periode, _Offset)
+
+Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Target |  |           Entity oder Position |
+| _Distance | <span class="type">number</span> |         Entfernung um das Zentrum |
+| _Periode | <span class="type">number</span> |          Anzahl an Positionen |
+| _Offset | <span class="type">number</span> |           Start Offset |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionend auf Kreisbahn |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> PositionList = API.GetCirclePositions(<span class="string">"Position"</span>, <span class="number">3000</span>, <span class="number">6</span>, <span class="number">45</span>);</pre>
+
+
+</ul>
+
+
+### API.GetQuestID (_Name)
+
+Gibt die ID des Quests mit dem angegebenen Namen zurück.  Existiert der
+ Quest nicht, wird nil zurückgegeben.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Quest |
+
+
+
+### API.IsValidQuest (_QuestID)
+
+Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
+ angegeben wird dessen Quest-ID ermittelt und geprüft.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestID | <span class="type">number</span> |  ID oder Name des Quest |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Quest existiert |
+
+
+
+### API.IsValidQuestName (_Name)
+
+Prüft den angegebenen Questnamen auf verbotene Zeichen.
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Name | <span class="type">number</span> |  Name des Quest |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Name ist gültig |
+
+
+
+### API.FailQuest (_QuestName, _NoMessage)
+
+Lässt den Quest fehlschlagen.
+
+ Der Status wird auf Over und das Resultat auf Failure gesetzt.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+
+
+
+
+### API.RestartQuest (_QuestName, _NoMessage)
+
+Startet den Quest neu.
+
+ Der Quest muss beendet sein um ihn wieder neu zu starten. Wird ein Quest
+ neu gestartet, müssen auch alle Trigger wieder neu ausgelöst werden, außer
+ der Quest wird manuell getriggert.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+
+
+
+
+### API.StartQuest (_QuestName, _NoMessage)
+
+Startet den Quest sofort, sofern er existiert.
+
+ Dabei ist es unerheblich, ob die Bedingungen zum Start erfüllt sind.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+
+
+
+
+### API.StopQuest (_QuestName, _NoMessage)
+
+Unterbricht den Quest.
+
+ Der Status wird auf Over und das Resultat auf Interrupt gesetzt. Sind Marker
+ gesetzt, werden diese entfernt.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+
+
+
+
+### API.WinQuest (_QuestName, _NoMessage)
+
+Gewinnt den Quest.
+
+ Der Status wird auf Over und das Resultat auf Success gesetzt.
+
+
+
+**Parameters:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
+| _NoMessage | <span class="type">boolean</span> |  Meldung nicht anzeigen |
+
+
 
 
