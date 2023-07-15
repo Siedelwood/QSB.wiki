@@ -25,6 +25,8 @@ _Flag
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -47,12 +49,16 @@ Fokusiert die Kamera auf dem Entity.
 
 _Entity
  Entity (Skriptname oder ID)
+
 _Rotation
 <span class="type">number</span>
  Kamerawinkel
+
 _ZoomFactor
 <span class="type">number</span>
  Zoomfaktor
+
+
 
 
 
@@ -77,12 +83,16 @@ Fokusiert die Kamera auf dem Primärritter des Spielers.
 _Player
 <span class="type">number</span>
  Partei
+
 _Rotation
 <span class="type">number</span>
  Kamerawinkel
+
 _ZoomFactor
 <span class="type">number</span>
  Zoomfaktor
+
+
 
 
 

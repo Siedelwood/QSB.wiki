@@ -17,6 +17,8 @@ _Flag
 
 
 
+
+
 ### API.DisableSaving (_Flag)
 
 Deaktiviert das Speichern des Spiels.
@@ -30,6 +32,8 @@ _Flag
 
 
 
+
+
 ### API.DisableLoading (_Flag)
 
 Deaktiviert das Laden von Spielständen.
@@ -40,6 +44,8 @@ Deaktiviert das Laden von Spielständen.
 _Flag
 <span class="type">boolean</span>
  Laden ist deaktiviert
+
+
 
 
 
@@ -60,6 +66,8 @@ Ermittelt den lokalisierten Text anhand der eingestellten Sprache der QSB.
 _Text
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Table mit Übersetzungen
+
+
 
 
 
@@ -101,6 +109,8 @@ _Text
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -131,6 +141,8 @@ _Text
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -158,9 +170,12 @@ Schreibt eine Nachricht unten in das Nachrichtenfenster.  Die Nachricht
 _Text
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
   Anzeigetext
+
 _Sound
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  (Optional) Soundeffekt der Nachricht
+
+
 
 
 
@@ -182,6 +197,7 @@ _Sound
 ### API.ClearNotes ()
 
 Löscht alle Nachrichten im Debug Window.
+
 
 
 
@@ -246,6 +262,8 @@ _Message
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -287,9 +305,12 @@ _Name
 <pre><code>    Name, der ersetzt werden soll
 </code></pre>
 
+
 _Replacement
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Wert, der ersetzt wird
+
+
 
 
 
@@ -323,9 +344,12 @@ _Type
 <pre><code>    Typname, der ersetzt werden soll
 </code></pre>
 
+
 _Replacement
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Wert, der ersetzt wird
+
+
 
 
 
@@ -356,6 +380,8 @@ _Name
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -382,8 +408,11 @@ Sendet das Script Event mit der übergebenen ID und überträgt optional
 _EventID
 <span class="type">number</span>
  ID des Event
+
 ...
  Optionale Parameter (nil, string, number, boolean, (array) table)
+
+
 
 
 
@@ -410,8 +439,11 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 _EventName
 <span class="type">number</span>
  Name des Event
+
 ...
  Optionale Parameter (nil, string, number, boolean, (array) table)
+
+
 
 
 
@@ -438,8 +470,11 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 _EventName
 <span class="type">number</span>
  Name des Event
+
 ...
  Optionale Parameter (nil, string, number, boolean, (array) table)
+
+
 
 
 
@@ -471,6 +506,8 @@ _Value
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -496,9 +533,12 @@ Schreibt ein genaues Abbild der Table ins Log.  Funktionen, Threads und
 _Table
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Tabelle, die gedumpt wird
+
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Optionaler Name im Log
+
+
 
 
 
@@ -528,8 +568,11 @@ Speichert den Wert der Custom Variable im globalen und lokalen Skript.
 _Name
 <span class="type">boolean</span>
   Name der Custom Variable
+
 _Value
  Neuer Wert
+
+
 
 
 
@@ -556,8 +599,11 @@ _Name
 <pre><code>Name der Custom Variable
 </code></pre>
 
+
 _Default
  (Optional) Defaultwert falls leer
+
+
 
 
 
@@ -588,9 +634,12 @@ Erstellt einen neuen Listener für das Event.
 _EventID
 <span class="type">number</span>
   ID des Event
+
 _Function
 <span class="type">function</span>
  Listener Funktion
+
+
 
 
 ### Verwandte Themen:
@@ -626,11 +675,14 @@ Entfernt einen Listener von dem Event.
 _EventID
 <span class="type">number</span>
  ID des Event
+
 _ID
 <span class="type">number</span>
 
 <pre><code>  ID des Listener
 </code></pre>
+
+
 
 
 
@@ -674,42 +726,53 @@ ChatOpened
 <pre><code>   Das Chatfenster wird angezeigt (Parameter: PlayerID)
 </code></pre>
 
+
 ChatClosed
 
 <pre><code>   Die Chateingabe wird bestätigt (Parameter: Text, PlayerID)
 </code></pre>
+
 
 LanguageSet
 
 <pre><code>  Die Sprache wurde geändert (Parameter: OldLanguage, NewLanguage)
 </code></pre>
 
+
 QuestFailure
 
 <pre><code> Ein Quest schlug fehl (Parameter: QuestID)
 </code></pre>
 
+
 QuestInterrupt
    Ein Quest wurde unterbrochen (Parameter: QuestID)
+
 QuestReset
 
 <pre><code>   Ein Quest wurde zurückgesetzt (Parameter: QuestID)
 </code></pre>
+
 
 QuestSuccess
 
 <pre><code> Ein Quest wurde erfolgreich abgeschlossen (Parameter: QuestID)
 </code></pre>
 
+
 QuestTrigger
 
 <pre><code> Ein Quest wurde aktiviert (Parameter: QuestID)
 </code></pre>
 
+
 LoadscreenClosed
  Der Ladebildschirm wurde beendet.
+
 SaveGameLoaded
    Der Spielstand wurde geladen.
+
+
 
 
 
@@ -737,6 +800,7 @@ Liste der unterstützten Scripting Values.
 
 
 
+
 ### API.GetInteger (_Entity, _SV)
 
 Gibt den Wert auf dem übergebenen Index für das Entity zurück.
@@ -747,11 +811,14 @@ Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 _Entity
 <span class="type">number</span>
  Entity
+
 _SV
 <span class="type">number</span>
 
 <pre><code> Typ der Scripting Value
 </code></pre>
+
+
 
 
 
@@ -776,11 +843,14 @@ Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 _Entity
 <span class="type">number</span>
  Entity
+
 _SV
 <span class="type">number</span>
 
 <pre><code> Typ der Scripting Value
 </code></pre>
+
+
 
 
 
@@ -806,15 +876,19 @@ Setzt den Wert auf dem übergebenen Index für das Entity.
 _Entity
 <span class="type">number</span>
  Entity
+
 _SV
 <span class="type">number</span>
 
 <pre><code> Typ der Scripting Value
 </code></pre>
 
+
 _Value
 <span class="type">number</span>
   Zu setzender Wert
+
+
 
 
 
@@ -838,15 +912,19 @@ Setzt den Wert auf dem übergebenen Index für das Entity.
 _Entity
 <span class="type">number</span>
  Entity
+
 _SV
 <span class="type">number</span>
 
 <pre><code> Typ der Scripting Value
 </code></pre>
 
+
 _Value
 <span class="type">number</span>
   Zu setzender Wert
+
+
 
 
 
@@ -873,6 +951,8 @@ _Value
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -896,6 +976,8 @@ _Value
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -916,15 +998,20 @@ Aktiviert den Debug.
 _CheckAtRun
 <span class="type">boolean</span>
  Prüfe Quests zur Laufzeit
+
 _TraceQuests
 <span class="type">boolean</span>
  Aktiviert Questverfolgung
+
 _DevelopingCheats
 <span class="type">boolean</span>
  Aktiviert Cheats
+
 _DevelopingShell
 <span class="type">boolean</span>
  Aktiviert Eingabe
+
+
 
 
 ### Verwandte Themen:
@@ -950,6 +1037,8 @@ _ScriptName
 
 
 
+
+
 ### Reward_ObjectActivate (_ScriptName, _State)
 
 Aktiviert ein interaktives Objekt.
@@ -967,8 +1056,11 @@ Aktiviert ein interaktives Objekt.
 
 _ScriptName
  Skriptname des interaktiven Objektes
+
 _State
  Status des Objektes
+
+
 
 
 
@@ -986,41 +1078,52 @@ Initialisiert ein interaktives Objekt.
 
 _ScriptName
  Skriptname des interaktiven Objektes
+
 _Distance
    Entfernung zur Aktivierung
+
 _Time
 
 <pre><code>   Wartezeit bis zur Aktivierung
 </code></pre>
+
 
 _RType1
 
 <pre><code> Warentyp der Belohnung
 </code></pre>
 
+
 _RAmount
 
 <pre><code>Menge der Belohnung
 </code></pre>
+
 
 _CType1
 
 <pre><code> Typ der 1. Ware
 </code></pre>
 
+
 _CAmount1
    Menge der 1. Ware
+
 _CType2
 
 <pre><code> Typ der 2. Ware
 </code></pre>
 
+
 _CAmount2
    Menge der 2. Ware
+
 _Status
 
 <pre><code> Aktivierung (0: Held, 1: immer, 2: niemals)
 </code></pre>
+
+
 
 
 
@@ -1034,8 +1137,10 @@ _Status
 
 _Party1
    ID der ersten Partei
+
 _Party2
    ID der zweiten Partei
+
 _State
 
 <pre><code>Neuer Diplomatiestatus
@@ -1044,10 +1149,13 @@ _State
 
 
 
+
+
 ### Reward_DiplomacyIncrease ()
 
 Verbessert die diplomatischen Beziehungen zwischen Sender und Empfänger
  um einen Grad.
+
 
 
 
@@ -1066,33 +1174,43 @@ Erzeugt Handelsangebote im Lagerhaus des angegebenen Spielers.
 
 _PlayerID
  Partei, die Anbietet
+
 _Amount1
   Menge des 1. Angebot
+
 _Type1
 
 <pre><code>Ware oder Typ des 1. Angebot
 </code></pre>
 
+
 _Amount2
   Menge des 2. Angebot
+
 _Type2
 
 <pre><code>Ware oder Typ des 2. Angebot
 </code></pre>
 
+
 _Amount3
   Menge des 3. Angebot
+
 _Type3
 
 <pre><code>Ware oder Typ des 3. Angebot
 </code></pre>
 
+
 _Amount4
   Menge des 4. Angebot
+
 _Type4
 
 <pre><code>Ware oder Typ des 4. Angebot
 </code></pre>
+
+
 
 
 
@@ -1113,6 +1231,8 @@ _ScriptName
 
 
 
+
+
 ### Reward_DestroyEffect (_EffectName)
 
 Zerstört einen über ein Behavior erzeugten Effekt.
@@ -1122,6 +1242,8 @@ Zerstört einen über ein Behavior erzeugten Effekt.
 
 _EffectName
  Name des Effekts
+
+
 
 
 
@@ -1143,25 +1265,32 @@ _Position
 <pre><code>Skriptname des Entity
 </code></pre>
 
+
 _PlayerID
 
 <pre><code>PlayerID des Battalion
 </code></pre>
+
 
 _UnitType
 
 <pre><code>Einheitentyp der Soldaten
 </code></pre>
 
+
 _Orientation
  Ausrichtung in °
+
 _Soldiers
 
 <pre><code>Anzahl an Soldaten
 </code></pre>
 
+
 _HideFromAI
   Vor KI verstecken
+
+
 
 
 
@@ -1180,30 +1309,38 @@ _Amount
 <pre><code>  Anzahl erzeugter Battalione
 </code></pre>
 
+
 _Position
 
 <pre><code>Skriptname des Entity
 </code></pre>
+
 
 _PlayerID
 
 <pre><code>PlayerID des Battalion
 </code></pre>
 
+
 _UnitType
 
 <pre><code>Einheitentyp der Soldaten
 </code></pre>
 
+
 _Orientation
  Ausrichtung in °
+
 _Soldiers
 
 <pre><code>Anzahl an Soldaten
 </code></pre>
 
+
 _HideFromAI
   Vor KI verstecken
+
+
 
 
 
@@ -1223,23 +1360,29 @@ Erzeugt einen Effekt an der angegebenen Position.
 
 _EffectName
   Einzigartiger Effektname
+
 _TypeName
 
 <pre><code>Typ des Effekt
 </code></pre>
+
 
 _PlayerID
 
 <pre><code>PlayerID des Effekt
 </code></pre>
 
+
 _Location
 
 <pre><code>Position des Effekt
 </code></pre>
 
+
 _Orientation
  Ausrichtung in °
+
+
 
 
 
@@ -1258,20 +1401,26 @@ Ersetzt ein Entity mit dem Skriptnamen durch ein neues Entity.
 
 _ScriptName
   Skriptname des Entity
+
 _PlayerID
 
 <pre><code>PlayerID des Effekt
 </code></pre>
+
 
 _TypeName
 
 <pre><code>Typname des Entity
 </code></pre>
 
+
 _Orientation
  Ausrichtung in °
+
 _HideFromAI
   Vor KI verstecken
+
+
 
 
 
@@ -1290,22 +1439,29 @@ _Amount
 <pre><code>  Anzahl an Entities
 </code></pre>
 
+
 _ScriptName
   Skriptname des Entity
+
 _PlayerID
 
 <pre><code>PlayerID des Effekt
 </code></pre>
+
 
 _TypeName
 
 <pre><code>Einzigartiger Effektname
 </code></pre>
 
+
 _Orientation
  Ausrichtung in °
+
 _HideFromAI
   Vor KI verstecken
+
+
 
 
 
@@ -1322,14 +1478,18 @@ _Settler
 <pre><code> Einheit, die bewegt wird
 </code></pre>
 
+
 _Destination
  Bewegungsziel
+
+
 
 
 
 ### Reward_Victory ()
 
 Der Spieler gewinnt das Spiel.
+
 
 
 
@@ -1343,11 +1503,13 @@ Der Spieler verliert das Spiel.
 
 
 
+
 ### Reward_FakeVictory ()
 
 Zeigt die Siegdekoration an dem Quest an.
 
  Dies ist reine Optik! Der Spieler wird dadurch nicht das Spiel gewinnen.
+
 
 
 
@@ -1369,49 +1531,61 @@ Erzeugt eine Armee, die das angegebene Territorium angreift.
 
 _PlayerID
    PlayerID der Angreifer
+
 _SpawnPoint
  Skriptname des Entstehungspunkt
+
 _Territory
   Zielterritorium
+
 _Sword
 
 <pre><code>  Anzahl Schwertkämpfer (Battalion)
 </code></pre>
+
 
 _Bow
 
 <pre><code>    Anzahl Bogenschützen (Battalion)
 </code></pre>
 
+
 _Cata
 
 <pre><code>   Anzahl Katapulte
 </code></pre>
+
 
 _Towers
 
 <pre><code> Anzahl Belagerungstürme
 </code></pre>
 
+
 _Rams
 
 <pre><code>   Anzahl Rammen
 </code></pre>
+
 
 _Ammo
 
 <pre><code>   Anzahl Munitionswagen
 </code></pre>
 
+
 _Type
 
 <pre><code>   Typ der Soldaten
 </code></pre>
 
+
 _Reuse
 
 <pre><code>  Freie Truppen wiederverwenden
 </code></pre>
+
+
 
 
 
@@ -1430,37 +1604,46 @@ Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
 
 _PlayerID
    PlayerID des Angreifers
+
 _SpawnPoint
  Skriptname des Entstehungspunktes
+
 _Target
 
 <pre><code> Skriptname des Ziels
 </code></pre>
+
 
 _Radius
 
 <pre><code> Aktionsradius um das Ziel
 </code></pre>
 
+
 _Sword
 
 <pre><code>  Anzahl Schwertkämpfer (Battalione)
 </code></pre>
+
 
 _Bow
 
 <pre><code>    Anzahl Bogenschützen (Battalione)
 </code></pre>
 
+
 _Soldier
 
 <pre><code>Typ der Soldaten
 </code></pre>
 
+
 _Reuse
 
 <pre><code>  Freie Truppen wiederverwenden
 </code></pre>
+
+
 
 
 
@@ -1477,44 +1660,55 @@ _PlayerID
 <pre><code> PlayerID des Angreifers
 </code></pre>
 
+
 _SpawnPoint
    Skriptname des Entstehungspunktes
+
 _Target
 
 <pre><code>   Skriptname des Ziels
 </code></pre>
+
 
 _Radius
 
 <pre><code>   Bewachtes Gebiet
 </code></pre>
 
+
 _Time
 
 <pre><code>     Dauer der Bewachung (-1 für unendlich)
 </code></pre>
+
 
 _Sword
 
 <pre><code>    Anzahl Schwertkämpfer (Battalione)
 </code></pre>
 
+
 _Bow
 
 <pre><code>      Anzahl Bogenschützen (Battalione)
 </code></pre>
 
+
 _CaptureCarts
  Soldaten greifen Karren an
+
 _Type
 
 <pre><code>     Typ der Soldaten
 </code></pre>
 
+
 _Reuse
 
 <pre><code>    Freie Truppen wiederverwenden
 </code></pre>
+
+
 
 
 
@@ -1545,15 +1739,19 @@ _Reuse
 
 _PlayerID
  PlayerID des KI
+
 _Fact
 
 <pre><code> Konfigurationseintrag
 </code></pre>
 
+
 _Value
 
 <pre><code>Neuer Wert
 </code></pre>
+
+
 
 
 
@@ -1570,8 +1768,11 @@ _PlayerID
 <pre><code>     PlayerID des KI-Spielers
 </code></pre>
 
+
 _Aggressiveness
    Aggressivitätswert (1 bis 3)
+
+
 
 
 
@@ -1591,8 +1792,11 @@ _PlayerID
 <pre><code>  PlayerID des KI
 </code></pre>
 
+
 _EnemyPlayerID
  PlayerID des Feindes
+
+
 
 
 
@@ -1609,10 +1813,14 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 _Entity
  Skriptname oder ID des Entity
+
 _Type
    Neuer Typ des Entity
+
 _Owner
   Besitzer des Entity
+
+
 
 
 
@@ -1629,10 +1837,13 @@ Setzt die Menge von Rohstoffen in einer Mine.
 
 _ScriptName
  Skriptname der Mine
+
 _Amount
 
 <pre><code> Menge an Rohstoffen
 </code></pre>
+
+
 
 
 
@@ -1648,8 +1859,11 @@ Fügt dem Lagerhaus des Auftragnehmers eine Menge an Rohstoffen hinzu.  Die
 
 _Type
    Rohstofftyp
+
 _Amount
  Menge an Rohstoffen
+
+
 
 
 
@@ -1670,34 +1884,43 @@ _ScriptName
 <pre><code>Skriptname des Spawnpoint
 </code></pre>
 
+
 _Owner
 
 <pre><code>     Empfänger der Lieferung
 </code></pre>
+
 
 _Type
 
 <pre><code>      Typ des Wagens
 </code></pre>
 
+
 _Good
 
 <pre><code>      Typ der Ware
 </code></pre>
+
 
 _Amount
 
 <pre><code>    Menge an Waren
 </code></pre>
 
+
 _OtherPlayer
    Anderer Empfänger als Auftraggeber
+
 _NoReservation
  Platzreservation auf dem Markt ignorieren (Sinnvoll?)
+
 _Replace
 
 <pre><code>   Spawnpoint ersetzen
 </code></pre>
+
+
 
 
 
@@ -1715,8 +1938,11 @@ Gibt dem Auftragnehmer eine Menge an Einheiten.
 
 _Type
    Typ der Einheit
+
 _Amount
  Menge an Einheiten
+
+
 
 
 
@@ -1732,6 +1958,8 @@ _QuestName
 
 
 
+
+
 ### Reward_QuestFailure (_QuestName)
 
 Lässt einen Quest fehlschlagen.
@@ -1741,6 +1969,8 @@ Lässt einen Quest fehlschlagen.
 
 _QuestName
  Name des Quest
+
+
 
 
 
@@ -1756,6 +1986,8 @@ _QuestName
 
 
 
+
+
 ### Reward_QuestActivate (_QuestName)
 
 Triggert einen Quest.
@@ -1765,6 +1997,8 @@ Triggert einen Quest.
 
 _QuestName
  Name des Quest
+
+
 
 
 
@@ -1780,6 +2014,8 @@ _QuestName
 
 
 
+
+
 ### Reward_QuestForceInterrupt (_QuestName, _EndetQuests)
 
 Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
@@ -1789,8 +2025,11 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 _QuestName
    Name des Quest
+
 _EndetQuests
  Bereits beendete unterbrechen
+
+
 
 
 
@@ -1821,12 +2060,16 @@ _Name
 <pre><code> Name der Variable
 </code></pre>
 
+
 _Operator
  Rechen- oder Zuweisungsoperator
+
 _Value
 
 <pre><code>Wert oder andere Custom Variable
 </code></pre>
+
+
 
 
 
@@ -1854,6 +2097,8 @@ _FunctionName
 
 
 
+
+
 ### Reward_Technology (_PlayerID, _Lock, _Technology)
 
 Erlaubt oder verbietet einem Spieler ein Recht.
@@ -1863,13 +2108,17 @@ Erlaubt oder verbietet einem Spieler ein Recht.
 
 _PlayerID
    ID des Spielers
+
 _Lock
 
 <pre><code>   Sperren/Entsperren
 </code></pre>
 
+
 _Technology
  Name des Rechts
+
+
 
 
 
@@ -1889,6 +2138,8 @@ _Amount
 
 
 
+
+
 ### Reward_AI_MountOutpost (_ScriptName, _Type)
 
 Besetzt einen Außenposten mit Soldaten.
@@ -1898,10 +2149,13 @@ Besetzt einen Außenposten mit Soldaten.
 
 _ScriptName
  Skriptname des Außenposten
+
 _Type
 
 <pre><code>   Soldatentyp
 </code></pre>
+
+
 
 
 
@@ -1915,6 +2169,8 @@ Startet einen Quest neu und lößt ihn sofort aus.
 
 _QuestName
  Name des Quest
+
+
 
 
 
@@ -1936,6 +2192,8 @@ _ScriptName
 
 
 
+
+
 ### Reward_SetBuildingUpgradeLevel (_ScriptName, _Level)
 
 Setzt das Upgrade Level des angegebenen Gebäudes.
@@ -1949,8 +2207,11 @@ Setzt das Upgrade Level des angegebenen Gebäudes.
 
 _ScriptName
  Skriptname des Gebäudes
+
 _Level
  Upgrade Level
+
+
 
 
 
@@ -1963,6 +2224,8 @@ Ein Interaktives Objekt muss benutzt werden.
 
 _ScriptName
  Skriptname des interaktiven Objektes
+
+
 
 
 
@@ -1984,15 +2247,20 @@ _GoodType
 <pre><code>  Typ der Ware
 </code></pre>
 
+
 _GoodAmount
 
 <pre><code>Menga der Ware
 </code></pre>
 
+
 _OtherTarget
    Anderes Ziel als Auftraggeber
+
 _IgnoreCapture
  Wagen kann zurückerobert werden
+
+
 
 
 
@@ -2012,12 +2280,16 @@ Es muss ein bestimmter Diplomatiestatus zu einer anderen Patei erreicht
 
 _PlayerID
  Partei, die Entdeckt werden muss
+
 _Relation
  Größer-Kleiner-Relation
+
 _State
 
 <pre><code>Diplomatiestatus
 </code></pre>
+
+
 
 
 
@@ -2038,6 +2310,8 @@ _PlayerID
 
 
 
+
+
 ### Goal_DiscoverTerritory (_Territory)
 
 Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
@@ -2051,6 +2325,8 @@ Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
 
 _Territory
  Name oder ID des Territorium
+
+
 
 
 
@@ -2074,6 +2350,8 @@ _PlayerID
 
 
 
+
+
 ### Goal_StealInformation (_PlayerID)
 
 Es sollen Informationen aus der Burg gestohlen werden.
@@ -2092,6 +2370,8 @@ _PlayerID
 
 
 
+
+
 ### Goal_DestroyAllPlayerUnits (_PlayerID)
 
 Alle Einheiten des Spielers müssen zerstört werden.
@@ -2105,6 +2385,8 @@ Alle Einheiten des Spielers müssen zerstört werden.
 
 _PlayerID
  ID des Spielers
+
+
 
 
 
@@ -2127,6 +2409,8 @@ _ScriptName
 
 
 
+
+
 ### Goal_DestroyType (_EntityType, _Amount, _PlayerID)
 
 Eine Menge an Entities eines Typs müssen zerstört werden.
@@ -2140,13 +2424,17 @@ Eine Menge an Entities eines Typs müssen zerstört werden.
 
 _EntityType
  Typ des Entity
+
 _Amount
 
 <pre><code> Menge an Entities des Typs
 </code></pre>
 
+
 _PlayerID
    Besitzer des Entity
+
+
 
 
 
@@ -2163,17 +2451,22 @@ Eine Entfernung zwischen zwei Entities muss erreicht werden.
 
 _ScriptName1
   Erstes Entity
+
 _ScriptName2
   Zweites Entity
+
 _Relation
 
 <pre><code> Relation
 </code></pre>
 
+
 _Distance
 
 <pre><code> Entfernung
 </code></pre>
+
+
 
 
 
@@ -2191,8 +2484,11 @@ Der Primary Knight des angegebenen Spielers muss sich dem Ziel nähern.
 
 _ScriptName
  Skriptname des Ziels
+
 _Disctande
   (optional) Entfernung zum Ziel
+
+
 
 
 
@@ -2211,16 +2507,22 @@ Eine bestimmte Anzahl an Einheiten einer Kategorie muss sich auf dem
 
 _Territory
   TerritoryID oder TerritoryName
+
 _PlayerID
    PlayerID der Einheiten
+
 _Category
    Kategorie der Einheiten
+
 _Relation
    Mengenrelation (&lt; oder >=)
+
 _Amount
 
 <pre><code> Menge an Einheiten
 </code></pre>
+
+
 
 
 
@@ -2255,10 +2557,13 @@ Der angegebene Spieler muss einen Buff aktivieren.
 
 _PlayerID
  Spieler, der den Buff aktivieren muss
+
 _Buff
 
 <pre><code> Buff, der aktiviert werden soll
 </code></pre>
+
+
 
 
 
@@ -2272,10 +2577,14 @@ Zwei Punkte auf der Spielwelt müssen mit einer Straße verbunden werden.
 
 _Position1
  Erster Endpunkt der Straße
+
 _Position2
  Zweiter Endpunkt der Straße
+
 _OnlyRoads
  Keine Wege akzeptieren
+
+
 
 
 
@@ -2300,10 +2609,14 @@ Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
 
 _PlayerID
   PlayerID, die blockiert wird
+
 _Position1
  Erste Position
+
 _Position2
  Zweite Position
+
+
 
 
 
@@ -2319,6 +2632,8 @@ _Territory
 
 
 
+
+
 ### Goal_ClaimXTerritories (_Amount)
 
 Der Auftragnehmer muss eine Menge an Territorien besitzen.
@@ -2330,6 +2645,8 @@ Der Auftragnehmer muss eine Menge an Territorien besitzen.
 
 _Amount
  Anzahl Territorien
+
+
 
 
 
@@ -2349,13 +2666,17 @@ _Type
 <pre><code>  Typ des Entity
 </code></pre>
 
+
 _Amount
 
 <pre><code>Menge an Entities
 </code></pre>
 
+
 _Territory
  Territorium
+
+
 
 
 
@@ -2368,8 +2689,11 @@ Der Auftragnehmer muss eine Menge von Rohstoffen produzieren.
 
 _Type
    Typ des Rohstoffs
+
 _Amount
  Menge an Rohstoffen
+
+
 
 
 
@@ -2385,10 +2709,14 @@ _Type
 <pre><code> Typ der Ware
 </code></pre>
 
+
 _Amount
    Menge an Waren
+
 _Relation
  Mengenrelation
+
+
 
 
 
@@ -2411,10 +2739,13 @@ Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
 
 _PlayerID
  ID des Spielers
+
 _Need
 
 <pre><code> Bedürfnis
 </code></pre>
+
+
 
 
 
@@ -2428,8 +2759,11 @@ Der angegebene Spieler muss eine Menge an Siedlern in der Stadt haben.
 
 _Amount
    Menge an Siedlern
+
 _PlayerID
  ID des Spielers (Default: 1)
+
+
 
 
 
@@ -2442,6 +2776,8 @@ Der Auftragnehmer muss eine Menge von Ehefrauen in der Stadt haben.
 
 _Amount
  Menge an Ehefrauen
+
+
 
 
 
@@ -2464,10 +2800,14 @@ Ein Spieler muss eine Menge an Soldaten haben.
 
 _PlayerID
  ID des Spielers
+
 _Relation
  Mengenrelation
+
 _Amount
    Menge an Soldaten
+
+
 
 
 
@@ -2521,6 +2861,8 @@ _Title
 
 
 
+
+
 ### Goal_Festivals (_PlayerID, _Amount)
 
 Der angegebene Spieler muss mindestens die Menge an Festen feiern.
@@ -2537,8 +2879,11 @@ Der angegebene Spieler muss mindestens die Menge an Festen feiern.
 
 _PlayerID
  ID des Spielers
+
 _Amount
    Menge an Festen
+
+
 
 
 
@@ -2551,6 +2896,8 @@ Der Auftragnehmer muss eine Einheit gefangen nehmen.
 
 _ScriptName
  Ziel
+
+
 
 
 
@@ -2567,10 +2914,14 @@ _Typ
 <pre><code>  Typ, der gefangen werden soll
 </code></pre>
 
+
 _Amount
    Menge an Einheiten
+
 _PlayerID
  Besitzer der Einheiten
+
+
 
 
 
@@ -2590,6 +2941,8 @@ _ScriptName
 
 
 
+
+
 ### Goal_Refill (_ScriptName)
 
 Der Auftragnehmer muss eine Mine mit einem Geologen wieder auffüllen.
@@ -2602,6 +2955,8 @@ Der Auftragnehmer muss eine Mine mit einem Geologen wieder auffüllen.
 
 _ScriptName
  Skriptname der Mine
+
+
 
 
 
@@ -2624,12 +2979,16 @@ Eine bestimmte Menge an Rohstoffen in einer Mine muss erreicht werden.
 
 _ScriptName
  Skriptname der Mine
+
 _Relation
    Mengenrelation
+
 _Amount
 
 <pre><code> Menge an Rohstoffen
 </code></pre>
+
+
 
 
 
@@ -2641,9 +3000,11 @@ Der Quest schlägt sofort fehl.
 
 
 
+
 ### Goal_InstantSuccess ()
 
 Der Quest wird sofort erfüllt.
+
 
 
 
@@ -2652,6 +3013,7 @@ Der Quest wird sofort erfüllt.
 
 Der Zustand des Quests ändert sich niemals  Wenn ein Zeitlimit auf dem Quest liegt, wird dieses Behavior nicht
  fehlschlagen sondern automatisch erfüllt.
+
 
 
 
@@ -2678,6 +3040,8 @@ Führt eine Funktion im Skript als Goal aus.
 
 _FunctionName
  Name der Funktion
+
+
 
 
 
@@ -2709,12 +3073,16 @@ _Name
 <pre><code> Name der Variable
 </code></pre>
 
+
 _Relation
  Vergleichsoperator
+
 _Value
 
 <pre><code>Wert oder andere Custom Variable mit wert.
 </code></pre>
+
+
 
 
 
@@ -2736,26 +3104,34 @@ Der Spieler kann durch regelmäßiges Begleichen eines Tributes bessere
 
 _GoldAmount
  Menge an Gold
+
 _Periode
 
 <pre><code>Zahlungsperiode in Sekunden
 </code></pre>
+
 
 _Time
 
 <pre><code>   Zeitbegrenzung in Sekunden
 </code></pre>
 
+
 _StartMsg
    Vorschlagnachricht
+
 _SuccessMsg
  Erfolgsnachricht
+
 _FailureMsg
  Fehlschlagnachricht
+
 _Restart
 
 <pre><code>Nach nichtbezahlen neu starten
 </code></pre>
+
+
 
 
 
@@ -2780,40 +3156,52 @@ Erlaubt es dem Spieler ein Territorium zu "mieten".
 
 _Territory
   Name des Territorium
+
 _PlayerID
    PlayerID des Zahlungsanforderer
+
 _Cost
 
 <pre><code>   Menge an Gold
 </code></pre>
+
 
 _Periode
 
 <pre><code>Zahlungsperiode in Sekunden
 </code></pre>
 
+
 _Time
 
 <pre><code>   Zeitbegrenzung in Sekunden
 </code></pre>
 
+
 _StartMsg
    Vorschlagnachricht
+
 _SuccessMsg
  Erfolgsnachricht
+
 _FailMsg
 
 <pre><code>Fehlschlagnachricht
 </code></pre>
 
+
 _HowOften
    Anzahl an Zahlungen (0 = endlos)
+
 _OtherOwner
  Eroberung durch Dritte beendet Quest
+
 _Abort
 
 <pre><code>  Nach nichtbezahlen abbrechen
 </code></pre>
+
+
 
 
 
@@ -2827,6 +3215,8 @@ Deaktiviert ein interaktives Objekt.
 
 _ScriptName
  Skriptname des interaktiven Objektes
+
+
 
 
 
@@ -2847,6 +3237,7 @@ Aktiviert ein interaktives Objekt.
 
 _ScriptName
  Skriptname des interaktiven Objektes
+
 _State
 
 <pre><code>  Status des Objektes
@@ -2855,10 +3246,13 @@ _State
 
 
 
+
+
 ### Reprisal_DiplomacyDecrease ()
 
 Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
  um eine Stufe.
+
 
 
 
@@ -2872,12 +3266,16 @@ Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
 
 _Party1
    ID der ersten Partei
+
 _Party2
    ID der zweiten Partei
+
 _State
 
 <pre><code>Neuer Diplomatiestatus
 </code></pre>
+
+
 
 
 
@@ -2898,6 +3296,8 @@ _ScriptName
 
 
 
+
+
 ### Reprisal_DestroyEffect (_EffectName)
 
 Zerstört einen über ein Behavior erzeugten Effekt.
@@ -2910,9 +3310,12 @@ _EffectName
 
 
 
+
+
 ### Reprisal_Defeat ()
 
 Der Spieler verliert das Spiel.
+
 
 
 
@@ -2922,6 +3325,7 @@ Der Spieler verliert das Spiel.
 Zeigt die Niederlagedekoration am Quest an.
 
  Es handelt sich dabei um reine Optik! Der Spieler wird nicht verlieren.
+
 
 
 
@@ -2940,10 +3344,14 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 _Entity
  Skriptname oder ID des Entity
+
 _Type
    Neuer Typ des Entity
+
 _Owner
   Besitzer des Entity
+
+
 
 
 
@@ -2959,6 +3367,8 @@ _QuestName
 
 
 
+
+
 ### Reprisal_QuestFailure (_QuestName)
 
 Lässt einen Quest fehlschlagen.
@@ -2968,6 +3378,8 @@ Lässt einen Quest fehlschlagen.
 
 _QuestName
  Name des Quest
+
+
 
 
 
@@ -2983,6 +3395,8 @@ _QuestName
 
 
 
+
+
 ### Reprisal_QuestActivate (_QuestName)
 
 Triggert einen Quest.
@@ -2992,6 +3406,8 @@ Triggert einen Quest.
 
 _QuestName
  Name des Quest
+
+
 
 
 
@@ -3007,6 +3423,8 @@ _QuestName
 
 
 
+
+
 ### Reprisal_QuestForceInterrupt (_QuestName, _EndetQuests)
 
 Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
@@ -3016,8 +3434,11 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 _QuestName
    Name des Quest
+
 _EndetQuests
  Bereits beendete unterbrechen
+
+
 
 
 
@@ -3048,12 +3469,16 @@ _Name
 <pre><code> Name der Variable
 </code></pre>
 
+
 _Operator
  Rechen- oder Zuweisungsoperator
+
 _Value
 
 <pre><code>Wert oder andere Custom Variable
 </code></pre>
+
+
 
 
 
@@ -3081,23 +3506,6 @@ _Function
 
 
 
-### Reprisal_Technology (_PlayerID, _Lock, _Technology)
-
-Erlaubt oder verbietet einem Spieler ein Recht.
-
-
-#### Parameters:
-
-_PlayerID
-   ID des Spielers
-_Lock
-
-<pre><code>   Sperren/Entsperren
-</code></pre>
-
-_Technology
- Name des Rechts
-
 
 
 ### Reprisal_Technology (_PlayerID, _Lock, _Technology)
@@ -3109,13 +3517,40 @@ Erlaubt oder verbietet einem Spieler ein Recht.
 
 _PlayerID
    ID des Spielers
+
 _Lock
 
 <pre><code>   Sperren/Entsperren
 </code></pre>
 
+
 _Technology
  Name des Rechts
+
+
+
+
+
+### Reprisal_Technology (_PlayerID, _Lock, _Technology)
+
+Erlaubt oder verbietet einem Spieler ein Recht.
+
+
+#### Parameters:
+
+_PlayerID
+   ID des Spielers
+
+_Lock
+
+<pre><code>   Sperren/Entsperren
+</code></pre>
+
+
+_Technology
+ Name des Rechts
+
+
 
 
 
@@ -3134,6 +3569,8 @@ _PlayerID
 
 
 
+
+
 ### Trigger_OnDiplomacy (_PlayerID, _State)
 
 Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
@@ -3144,10 +3581,13 @@ Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
 
 _PlayerID
  ID der Partei
+
 _State
 
 <pre><code>Diplomatie-Status
 </code></pre>
+
+
 
 
 
@@ -3161,13 +3601,17 @@ Starte den Quest, sobald ein Bedürfnis nicht erfüllt wird.
 
 _PlayerID
  ID des Spielers
+
 _Need
 
 <pre><code> Bedürfnis
 </code></pre>
 
+
 _Amount
    Menge an skreikenden Siedlern
+
+
 
 
 
@@ -3183,6 +3627,8 @@ _ScriptName
 
 
 
+
+
 ### Trigger_OnAmountOfGoods (_PlayerID, _Type, _Amount)
 
 Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
@@ -3193,15 +3639,19 @@ Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
 
 _PlayerID
  ID des Spielers
+
 _Type
 
 <pre><code> Typ des Rohstoffes
 </code></pre>
 
+
 _Amount
 
 <pre><code>Menge an Rohstoffen
 </code></pre>
+
+
 
 
 
@@ -3215,11 +3665,14 @@ Startet den Quest, sobald ein anderer aktiv ist.
 
 _QuestName
  Name des Quest
+
 _Time
 
 <pre><code>  Wartezeit
 </code></pre>
 <p> return Table mit Behavior</p>
+
+
 
 
 
@@ -3233,11 +3686,14 @@ Startet einen Quest, sobald ein anderer fehlschlägt.
 
 _QuestName
  Name des Quest
+
 _Time
 
 <pre><code>  Wartezeit
 </code></pre>
 <p> return Table mit Behavior</p>
+
+
 
 
 
@@ -3255,6 +3711,8 @@ _QuestName
 
 
 
+
+
 ### Trigger_OnQuestInterrupted (_QuestName, _Time)
 
 Startet den Quest, sobald ein anderer unterbrochen wurde.
@@ -3264,11 +3722,14 @@ Startet den Quest, sobald ein anderer unterbrochen wurde.
 
 _QuestName
  Name des Quest
+
 _Time
 
 <pre><code>  Wartezeit
 </code></pre>
 <p> return Table mit Behavior</p>
+
+
 
 
 
@@ -3286,11 +3747,14 @@ Startet den Quest, sobald ein anderer bendet wurde.
 
 _QuestName
  Name des Quest
+
 _Time
 
 <pre><code>  Wartezeit
 </code></pre>
 <p> return Table mit Behavior</p>
+
+
 
 
 
@@ -3304,11 +3768,14 @@ Startet den Quest, sobald ein anderer Quest erfolgreich abgeschlossen wurde.
 
 _QuestName
  Name des Quest
+
 _Time
 
 <pre><code>  Wartezeit
 </code></pre>
 <p> return Table mit Behavior</p>
+
+
 
 
 
@@ -3332,8 +3799,10 @@ _Name
 <pre><code> Name der Variable
 </code></pre>
 
+
 _Relation
  Vergleichsoperator
+
 _Value
 
 <pre><code>Wert oder Custom Variable
@@ -3342,9 +3811,12 @@ _Value
 
 
 
+
+
 ### Trigger_AlwaysActive ()
 
 Startet den Quest sofort.
+
 
 
 
@@ -3361,11 +3833,14 @@ _Month
 
 
 
+
+
 ### Trigger_OnMonsoon ()
 
 Startet den Quest sobald der Monsunregen einsetzt.
 
  <b>Achtung:</b> Dieses Behavior ist nur für Reich des Ostens verfügbar.
+
 
 
 
@@ -3386,9 +3861,12 @@ _Time
 
 
 
+
+
 ### Trigger_OnWaterFreezes ()
 
 Startet den Quest sobald das Wasser gefriert.
+
 
 
 
@@ -3404,6 +3882,7 @@ Startet den Quest niemals.
 
 
 
+
 ### Trigger_OnAtLeastOneQuestFailure (_QuestName1, _QuestName2)
 
 Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
@@ -3413,8 +3892,11 @@ Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
 
 _QuestName1
  Name des ersten Quest
+
 _QuestName2
  Name des zweiten Quest
+
+
 
 
 
@@ -3427,8 +3909,11 @@ Startet den Quest, sobald wenigstens einer von zwei Quests erfolgreich ist.
 
 _QuestName1
  Name des ersten Quest
+
 _QuestName2
  Name des zweiten Quest
+
+
 
 
 
@@ -3441,32 +3926,40 @@ Startet den Quest, sobald mindestens X von Y Quests erfolgreich sind.
 
 _MinAmount
    Mindestens zu erfüllen (max. 5)
+
 _QuestAmount
  Anzahl geprüfter Quests (max. 5 und >= _MinAmount)
+
 _Quest1
 
 <pre><code>  Name des 1. Quest
 </code></pre>
+
 
 _Quest2
 
 <pre><code>  Name des 2. Quest
 </code></pre>
 
+
 _Quest3
 
 <pre><code>  Name des 3. Quest
 </code></pre>
+
 
 _Quest4
 
 <pre><code>  Name des 4. Quest
 </code></pre>
 
+
 _Quest5
 
 <pre><code>  Name des 5. Quest
 </code></pre>
+
+
 
 
 
@@ -3489,6 +3982,8 @@ _FunctionName
 
 
 
+
+
 ### Trigger_OnEffectDestroyed (_EffectName)
 
 Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
@@ -3502,6 +3997,8 @@ Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
 
 _EffectName
  Name des Effekt
+
+
 
 
 
@@ -3550,9 +4047,12 @@ Setzt, ab wann Log-Nachrichten geschrieben werden.
 _ScreenLogLevel
 <span class="type">number</span>
  Level für Bildschirmausgabe
+
 _FileLogLevel
 <span class="type">number</span>
    Level für Dateiausgaabe
+
+
 
 
 
@@ -3595,18 +4095,23 @@ _CheckAtRun
 <pre><code>   Custom Behavior prüfen an/aus
 </code></pre>
 
+
 _TraceQuests
 <span class="type">boolean</span>
 
 <pre><code>  Quest Trace an/aus
 </code></pre>
 
+
 _DevelopingCheats
 <span class="type">boolean</span>
  Cheats an/aus
+
 _DevelopingShell
 <span class="type">boolean</span>
   Eingabeaufforderung an/aus
+
+
 
 
 
@@ -3618,6 +4123,7 @@ Gibt die Version des Spiels zurück.
  oder die History Edition gespielt wird. Zwischen den einzelnen Patches
  des Originalspiels oder der History Edition wird nicht unterschieden. Es
  wird die aktuellste Version vorausgesetzt.
+
 
 
 
@@ -3643,6 +4149,7 @@ Gibt die Variante des Spiels zurück.
 
 
 
+
 ### Verwandte Themen:
 <ul>
 
@@ -3660,6 +4167,7 @@ Gibt die Skriptumgebung zurück.
 
  <b>Hinweis</b>: Unter dem Environment wird verstanden, ob es sich um das
  globale oder das lokale Skript handelt.
+
 
 
 
@@ -3688,6 +4196,7 @@ Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
 
 
 
+
 ### API.SendCart (_Position, _PlayerID, _GoodType, _Amount, _CartOverlay, _IgnoreReservation, _Overtake)
 
 Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
@@ -3702,11 +4211,13 @@ _Position
 <pre><code>                    Position (Skriptname oder Entity-ID)
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
 
 <pre><code>       Zielspieler
 </code></pre>
+
 
 _GoodType
 <span class="type">number</span>
@@ -3714,11 +4225,13 @@ _GoodType
 <pre><code>       Warentyp
 </code></pre>
 
+
 _Amount
 <span class="type">number</span>
 
 <pre><code>         Warenmenge
 </code></pre>
+
 
 _CartOverlay
 <span class="type">number</span>
@@ -3726,14 +4239,18 @@ _CartOverlay
 <pre><code>    (optional) Overlay für Goldkarren
 </code></pre>
 
+
 _IgnoreReservation
 <span class="type">boolean</span>
  (optional) Marktplatzreservation ignorieren
+
 _Overtake
 <span class="type">boolean</span>
 
 <pre><code>      (optional) Mit Position austauschen
 </code></pre>
+
+
 
 
 
@@ -3764,9 +4281,12 @@ _EntityID
 
 
 
+
+
 ### API.RealTimeGetSecondsPassedSinceGameStart ()
 
 Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
+
 
 
 
@@ -3801,15 +4321,19 @@ Erzeugt einen neuen Event-Job.
 _EventType
 <span class="type">number</span>
  Event-Typ
+
 _Function
 
 <pre><code>  Funktion (Funktionsreferenz oder String)
 </code></pre>
 
+
 ...
 
 <pre><code>        Optionale Argumente des Job
 </code></pre>
+
+
 
 
 
@@ -3840,10 +4364,13 @@ Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
 
 _Function
  Funktion (Funktionsreferenz oder String)
+
 ...
 
 <pre><code>   Liste von Argumenten
 </code></pre>
+
+
 
 
 
@@ -3881,10 +4408,13 @@ Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
 
 _Function
  Funktion (Funktionsreferenz oder String)
+
 ...
 
 <pre><code>   Liste von Argumenten
 </code></pre>
+
+
 
 
 
@@ -3912,6 +4442,8 @@ _JobID
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -3932,6 +4464,8 @@ Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
 _JobID
 <span class="type">number</span>
  ID des Jobs
+
+
 
 
 
@@ -3960,6 +4494,8 @@ _JobID
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -3980,6 +4516,8 @@ Pausiert einen aktivien Job.
 _JobID
 <span class="type">number</span>
  ID des Jobs
+
+
 
 
 
@@ -4009,11 +4547,15 @@ Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 _Waittime
 <span class="type">number</span>
    Wartezeit in Sekunden
+
 _Function
 <span class="type">function</span>
  Callback-Funktion
+
 ...
  Liste der Argumente
+
+
 
 
 
@@ -4048,11 +4590,15 @@ Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
 _Waittime
 <span class="type">number</span>
    Wartezeit in Turns
+
 _Function
 <span class="type">function</span>
  Callback-Funktion
+
 ...
  Liste der Argumente
+
+
 
 
 
@@ -4088,11 +4634,15 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend die
 _Waittime
 <span class="type">number</span>
    Wartezeit in realen Sekunden
+
 _Function
 <span class="type">function</span>
  Callback-Funktion
+
 ...
  Liste der Argumente
+
+
 
 
 
@@ -4492,6 +5042,7 @@ Stellt wichtige Kernfunktionen bereit.
 
 
 
+
 ### QSB.Environment
 
 Konstanten der Script Environments
@@ -4501,8 +5052,11 @@ Konstanten der Script Environments
 
 GLOBAL
  Die globale Skriptumgebung
+
 LOCAL
   Die lokale Skriptumgebung
+
+
 
 
 
@@ -4518,8 +5072,11 @@ ORIGINAL
 <pre><code>    Das Originalspiel
 </code></pre>
 
+
 HISTORY_EDITION
  Die History Edition
+
+
 
 
 
@@ -4532,8 +5089,11 @@ Konstanten der Spielvarianten
 
 VANILLA
    Das unmodifizierte Spiel
+
 COMMUNITY
  Der Community Patch
+
+
 
 
 
@@ -4550,6 +5110,8 @@ Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
 #### Parameters:
 
 _PlayerID
+
+
 
 
 
@@ -4575,12 +5137,15 @@ _SlotID
 
 
 
+
+
 ### API.GetActivePlayers ()
 
 Gibt eine Liste aller Spieler im Spiel zurück.
 
  <h5>Multiplayer</h5>
  Nur für Multiplayer ausgelegt! Nicht im Singleplayer nutzen!
+
 
 
 
@@ -4597,12 +5162,14 @@ Gibt alle Spieler zurück, auf die gerade gewartet wird.
 
 
 
+
 ### API.IsMultiplayerLoaded ()
 
 Gibt zurück, ob die Sitzung geladen wurde.
 
  <h5>Multiplayer</h5>
  Nur für Multiplayer ausgelegt! Nicht im Singleplayer nutzen!
+
 
 
 
@@ -4628,15 +5195,19 @@ _Entity
 <pre><code>  Entity (Skriptname oder ID)
 </code></pre>
 
+
 _Type
 <span class="type">number</span>
 
 <pre><code> Neuer Typ
 </code></pre>
 
+
 _NewOwner
 <span class="type">number</span>
  (optional) Neuer Besitzer
+
+
 
 
 
@@ -4659,9 +5230,12 @@ Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
 
 _Entity
  Entity (Scriptname oder ID)
+
 _Flag
 <span class="type">boolean</span>
  Verwundbar
+
+
 
 
 
@@ -4681,6 +5255,8 @@ _Entity
 
 
 
+
+
 ### API.ChangeEntityHealth (_Entity, _Health, _Relative)
 
 Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
@@ -4692,12 +5268,16 @@ Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
 
 _Entity
    Entity (Scriptname oder ID)
+
 _Health
 <span class="type">number</span>
    Neue aktuelle Gesundheit
+
 _Relative
 <span class="type">boolean</span>
  (Optional) Relativ zur maximalen Gesundheit
+
+
 
 
 
@@ -4714,12 +5294,16 @@ _Entity
 <pre><code>   Rohstoffvorkommen (Skriptname oder ID)
 </code></pre>
 
+
 _StartAmount
 <span class="type">number</span>
   Menge an Rohstoffen
+
 _RefillAmount
 <span class="type">number</span>
  Minimale Nachfüllmenge (> 0)
+
+
 
 
 
@@ -4743,6 +5327,7 @@ Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
 
 
 
+
 ### API.GetRandomMaleSettlerType ()
 
 Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
@@ -4752,10 +5337,12 @@ Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
 
 
 
+
 ### API.GetRandomFemaleSettlerType ()
 
 Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
  werden nur Stadtsiedler zurückgegeben.
+
 
 
 
@@ -4773,6 +5360,8 @@ _Entity
 
 
 
+
+
 ### API.GroupHeal (_Entity, _Amount)
 
 Heilt das Entity um die angegebene Menge an Gesundheit.
@@ -4782,9 +5371,12 @@ Heilt das Entity um die angegebene Menge an Gesundheit.
 
 _Entity
    Entity (Scriptname oder ID)
+
 _Amount
 <span class="type">number</span>
    Geheilte Gesundheit
+
+
 
 
 
@@ -4800,12 +5392,16 @@ Verwundet ein Entity oder ein Battallion um die angegebene
 
 _Entity
    Entity (Scriptname oder ID)
+
 _Damage
 <span class="type">number</span>
    Schaden
+
 _Attacker
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Angreifer
+
+
 
 
 
@@ -4819,11 +5415,14 @@ Aktiviert ein Interaktives Objekt.
 _ScriptName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Skriptname des Objektes
+
 _State
 <span class="type">number</span>
 
 <pre><code>  State des Objektes
 </code></pre>
+
+
 
 
 
@@ -4841,6 +5440,8 @@ _ScriptName
 
 
 
+
+
 ### API.GetClosestToTarget (_Target, _List)
 
 Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
@@ -4850,9 +5451,12 @@ Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
 
 _Target
  Entity oder Position
+
 _List
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
    Liste von Entities oder Positionen
+
+
 
 
 
@@ -4881,6 +5485,8 @@ _Entity
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -4900,8 +5506,11 @@ Setzt ein Entity auf eine neue Position
 
 _Entity
  Entity (Skriptname oder ID)
+
 _Target
  Ziel (Skriptname, ID oder Position)
+
+
 
 
 
@@ -4933,6 +5542,8 @@ _Pos
 
 
 
+
+
 ### API.GetDistance (_Pos1, _Pos2)
 
 Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
@@ -4946,8 +5557,11 @@ Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
 
 _Pos1
  Erste Vergleichsposition (Skriptname, ID oder Positions-Table)
+
 _Pos2
  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table)
+
+
 
 
 
@@ -4973,14 +5587,18 @@ _Entity
 <pre><code>  Entity (Skriptname oder ID)
 </code></pre>
 
+
 _Target
 
 <pre><code>  Ziel (Skriptname, ID oder Position)
 </code></pre>
 
+
 _Offset
 <span class="type">number</span>
  Winkel Offset
+
+
 
 
 
@@ -5005,8 +5623,11 @@ Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
 
 _Pos1
  Erste Vergleichsposition (Skriptname, ID oder Positions-Table)
+
 _Pos2
  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table)
+
+
 
 
 
@@ -5029,6 +5650,8 @@ Bestimmt die Durchschnittsposition mehrerer Entities.
 
 ...
  Positionen mit Komma getrennt
+
+
 
 
 
@@ -5055,14 +5678,18 @@ _Pos1
 <pre><code>   Erste Position
 </code></pre>
 
+
 _Pos2
 
 <pre><code>   Zweite Position
 </code></pre>
 
+
 _Percentage
 <span class="type">number</span>
  Entfernung zu Erster Position
+
+
 
 
 
@@ -5088,14 +5715,18 @@ _Pos1
 <pre><code>Erste Position
 </code></pre>
 
+
 _Pos2
 
 <pre><code>Zweite Position
 </code></pre>
 
+
 _Periode
 <span class="type">number</span>
  Anzahl an Positionen
+
+
 
 
 
@@ -5121,17 +5752,21 @@ _Target
 <pre><code>      Entity oder Position
 </code></pre>
 
+
 _Distance
 <span class="type">number</span>
 
 <pre><code>    Entfernung um das Zentrum
 </code></pre>
 
+
 _Angle
 <span class="type">number</span>
 
 <pre><code>       Winkel auf dem Kreis
 </code></pre>
+
+
 
 
 
@@ -5158,11 +5793,13 @@ _Target
 <pre><code>      Entity oder Position
 </code></pre>
 
+
 _Distance
 <span class="type">number</span>
 
 <pre><code>    Entfernung um das Zentrum
 </code></pre>
+
 
 _Periode
 <span class="type">number</span>
@@ -5170,11 +5807,14 @@ _Periode
 <pre><code>     Anzahl an Positionen
 </code></pre>
 
+
 _Offset
 <span class="type">number</span>
 
 <pre><code>      Start Offset
 </code></pre>
+
+
 
 
 
@@ -5204,6 +5844,8 @@ _Name
 
 
 
+
+
 ### API.IsValidQuest (_QuestID)
 
 Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
@@ -5216,6 +5858,8 @@ Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
 _QuestID
 <span class="type">number</span>
  ID oder Name des Quest
+
+
 
 
 
@@ -5232,6 +5876,8 @@ _Name
 
 
 
+
+
 ### API.FailQuest (_QuestName, _NoMessage)
 
 Lässt den Quest fehlschlagen.
@@ -5245,9 +5891,12 @@ Lässt den Quest fehlschlagen.
 _QuestName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name des Quest
+
 _NoMessage
 <span class="type">boolean</span>
  Meldung nicht anzeigen
+
+
 
 
 
@@ -5266,9 +5915,12 @@ Startet den Quest neu.
 _QuestName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name des Quest
+
 _NoMessage
 <span class="type">boolean</span>
  Meldung nicht anzeigen
+
+
 
 
 
@@ -5285,9 +5937,12 @@ Startet den Quest sofort, sofern er existiert.
 _QuestName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name des Quest
+
 _NoMessage
 <span class="type">boolean</span>
  Meldung nicht anzeigen
+
+
 
 
 
@@ -5305,9 +5960,12 @@ Unterbricht den Quest.
 _QuestName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name des Quest
+
 _NoMessage
 <span class="type">boolean</span>
  Meldung nicht anzeigen
+
+
 
 
 
@@ -5324,9 +5982,12 @@ Gewinnt den Quest.
 _QuestName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name des Quest
+
 _NoMessage
 <span class="type">boolean</span>
  Meldung nicht anzeigen
+
+
 
 
 

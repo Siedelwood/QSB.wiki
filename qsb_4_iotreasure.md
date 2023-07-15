@@ -32,11 +32,13 @@ _Name
 <pre><code>  Name der zu ersetzenden Script Entity
 </code></pre>
 
+
 _Good
 <span class="type">number</span>
 
 <pre><code>  Warentyp
 </code></pre>
+
 
 _Min
 <span class="type">number</span>
@@ -44,20 +46,25 @@ _Min
 <pre><code>   Mindestmenge
 </code></pre>
 
+
 _Max
 <span class="type">number</span>
 
 <pre><code>   (Optional) Maximalmenge
 </code></pre>
 
+
 _Condition
 <span class="type">number</span>
  (Optional) Bedingung zur Aktivierung
+
 _Action
 <span class="type">number</span>
 
 <pre><code>(Optional) Aktion nach Aktivierung
 </code></pre>
+
+
 
 
 
@@ -96,6 +103,8 @@ _Name
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -123,6 +132,8 @@ _Name
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -147,6 +158,8 @@ Erstellt eine Schatztruhe mit zufälligen Gütern.
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name der zu ersetzenden Script Entity
+
+
 
 
 
@@ -178,11 +191,13 @@ _Name
 <pre><code>  Name des Script Entity
 </code></pre>
 
+
 _Good
 <span class="type">number</span>
 
 <pre><code>  Warentyp
 </code></pre>
+
 
 _Min
 <span class="type">number</span>
@@ -190,20 +205,25 @@ _Min
 <pre><code>   Mindestmenge
 </code></pre>
 
+
 _Max
 <span class="type">number</span>
 
 <pre><code>   (Optional) Maximalmenge
 </code></pre>
 
+
 _Condition
 <span class="type">number</span>
  (Optional) Bedingung zur Aktivierung
+
 _Action
 <span class="type">number</span>
 
 <pre><code>(Optional) Aktion nach Aktivierung
 </code></pre>
+
+
 
 
 

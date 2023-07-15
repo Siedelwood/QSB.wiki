@@ -32,8 +32,11 @@ _Sound
 <pre><code>Pfad des Sound
 </code></pre>
 
+
 _PlayerID
  (Optional) ID des menschlichen Spielers
+
+
 
 
 
@@ -74,23 +77,29 @@ _Sound
 <pre><code>Pfad des Sound
 </code></pre>
 
+
 _X
 
 <pre><code>    X-Position des Sound
 </code></pre>
+
 
 _Y
 
 <pre><code>    Y-Position des Sound
 </code></pre>
 
+
 _Z
 
 <pre><code>    Z-Position des Sound
 </code></pre>
 
+
 _PlayerID
  (Optional) ID des menschlichen Spielers
+
+
 
 
 
@@ -119,6 +128,8 @@ _File
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -136,6 +147,7 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
 
 
+
 **Beispiel:**
 <ul>
 
@@ -149,6 +161,7 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 ### API.SoundSave ()
 
 Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
+
 
 
 
@@ -179,6 +192,8 @@ _Volume
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -202,6 +217,8 @@ Setzt die Lautstärke der Musik.
 
 _Volume
  Lautstärke
+
+
 
 
 
@@ -231,6 +248,8 @@ _Volume
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -254,6 +273,8 @@ Setzt die Lautstärke der Stimmen.
 
 _Volume
  Lautstärke
+
+
 
 
 
@@ -281,6 +302,8 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 _Volume
  Lautstärke
+
+
 
 
 
@@ -342,8 +365,11 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 _Playlist
  Pfad zur Playlist
+
 _PlayerID
  (Optional) ID des menschlichen Spielers
+
+
 
 
 
@@ -366,8 +392,11 @@ Beendet eine Event Playlist.
 
 _Playlist
  Pfad zur Playlist
+
 _PlayerID
  (Optional) ID des menschlichen Spielers
+
+
 
 
 
@@ -384,6 +413,7 @@ _PlayerID
 ### API.StopVoice ()
 
 Stoppt alle als Stimme abgespielten aktiven Sounds.
+
 
 
 

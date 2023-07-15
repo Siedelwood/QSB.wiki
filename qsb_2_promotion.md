@@ -14,10 +14,13 @@ Events, auf die reagiert werden kann.
 
 KnightTitleChanged
  Der Spieler hat einen neuen Titel erlangt (Parameter: PlayerID, TitleID)
+
 GoodsConsumed
 
 <pre><code>  Güter werden von Siedlern konsumiert (Parameter: ConsumerID, GoodType, BuildingID)
 </code></pre>
+
+
 
 
 
@@ -32,9 +35,12 @@ Prüft, ob der Spieler befördert werden kann.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _KnightTitle
 <span class="type">number</span>
  Nächster Titel
+
+
 
 
 

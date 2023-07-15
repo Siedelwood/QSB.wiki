@@ -22,22 +22,28 @@ CutsceneStarted
 <pre><code>       Eine Cutscene beginnt (Parameter: PlayerID, CutsceneTable)
 </code></pre>
 
+
 CutsceneEnded
 
 <pre><code>         Eine Cutscene endet (Parameter: PlayerID, CutsceneTable)
 </code></pre>
 
+
 CutsceneSkipButtonPressed
  Der Spieler beschleunigt die Wiedergabegeschwindigkeit (Parameter: PlayerID)
+
 CutsceneFlightStarted
 
 <pre><code> Ein Flight wird gestartet (Parameter: PlayerID, PageIndex, Duration)
 </code></pre>
 
+
 CutsceneFlightEnded
 
 <pre><code>   Ein Flight ist beendet (Parameter: PlayerID, PageIndex)
 </code></pre>
+
+
 
 
 
@@ -55,6 +61,8 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 _Cutscene
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Cutscene Definition
+
+
 
 
 
@@ -78,6 +86,8 @@ Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
+
 
 
 
@@ -144,15 +154,19 @@ Startet eine Cutscene.
 _Cutscene
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Definition der Cutscene
+
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 <pre><code> Name der Cutscene
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
  Empfänger der Cutscene
+
+
 
 
 
@@ -270,6 +284,8 @@ _Data
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -302,9 +318,12 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
    Bezeichner des Cutscene
+
 _Cutscene
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Funktionsname als String
+
+
 
 
 
@@ -321,9 +340,12 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
    Bezeichner des Cutscene
+
 _Cutscene
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Funktionsname als String
+
+
 
 
 
@@ -340,12 +362,16 @@ _Name
 <pre><code> Bezeichner des Cutscene
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Waittime
 <span class="type">number</span>
  (optional) Wartezeit in Sekunden
+
+
 
 
 

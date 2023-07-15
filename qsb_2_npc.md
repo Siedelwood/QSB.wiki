@@ -20,6 +20,8 @@ NpcInteraction
 
 
 
+
+
 ### API.NpcCompose (_Data)
 
 Erstellt einen neuen NPC für den angegebenen Siedler.
@@ -72,6 +74,8 @@ Erstellt einen neuen NPC für den angegebenen Siedler.
 _Data
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Definition des NPC
+
+
 
 
 
@@ -138,6 +142,8 @@ _Data
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -158,6 +164,8 @@ Prüft, ob der NPC gerade aktiv ist.
 _Data
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  NPC Table
+
+
 
 
 
@@ -184,15 +192,19 @@ _Data
 <pre><code> NPC Table
 </code></pre>
 
+
 _Hero
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 <pre><code> (Optional) Skriptname des Helden
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
  (Optional) Spieler ID
+
+
 
 
 
@@ -274,6 +286,8 @@ _Data
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -310,9 +324,12 @@ Der Held muss einen Nichtspielercharakter ansprechen.
 _NpcName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
   Skriptname des NPC
+
 _HeroName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  (optional) Skriptname des Helden
+
+
 
 
 

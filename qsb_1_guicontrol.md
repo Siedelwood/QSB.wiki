@@ -39,6 +39,8 @@ BuildingPlaced
 
 
 
+
+
 ### API.AddShortcutEntry (_Key, _Description)
 
 Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
@@ -58,9 +60,12 @@ _Key
 <pre><code>     Tastenkombination
 </code></pre>
 
+
 _Description
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Beschreibung des Hotkey
+
+
 
 
 
@@ -77,6 +82,8 @@ _PlayerID
 
 
 
+
+
 ### API.GetTerritoryName (_TerritoryID)
 
 Gibt den Namen des Territoriums zurück.
@@ -87,6 +94,8 @@ Gibt den Namen des Territoriums zurück.
 _TerritoryID
 <span class="type">number</span>
  ID des Territoriums
+
+
 
 
 
@@ -107,6 +116,8 @@ _Flag
 
 
 
+
+
 ### API.HideBuyTerritory (_Flag)
 
 Versteckt den Button zum Territorienkauf oder blendet ihn ein.
@@ -121,6 +132,8 @@ Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 _Flag
 <span class="type">boolean</span>
  Widget versteckt
+
+
 
 
 
@@ -141,6 +154,8 @@ _Flag
 
 
 
+
+
 ### API.HideKnightAbility (_Flag)
 
 Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
@@ -155,6 +170,8 @@ Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 _Flag
 <span class="type">boolean</span>
  Widget versteckt
+
+
 
 
 
@@ -175,6 +192,8 @@ _Flag
 
 
 
+
+
 ### API.HideMinimap (_Flag)
 
 Graut die Minimap aus oder macht sie wieder verwendbar.
@@ -189,6 +208,8 @@ Graut die Minimap aus oder macht sie wieder verwendbar.
 _Flag
 <span class="type">boolean</span>
  Widget versteckt
+
+
 
 
 
@@ -209,6 +230,8 @@ _Flag
 
 
 
+
+
 ### API.HideSelectionButton (_Flag)
 
 Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
@@ -223,6 +246,8 @@ Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 _Flag
 <span class="type">boolean</span>
  Widget versteckt
+
+
 
 
 
@@ -243,6 +268,8 @@ _Flag
 
 
 
+
+
 ### API.HideWeatherMenu (_Flag)
 
 Versteckt den Button des Wettermenüs oder blendet ihn ein.
@@ -260,6 +287,8 @@ _Flag
 
 
 
+
+
 ### API.RemoveShortcutEntry (_ID)
 
 Entfernt eine Beschreibung eines benutzerdefinierten Hotkeys.
@@ -270,6 +299,8 @@ Entfernt eine Beschreibung eines benutzerdefinierten Hotkeys.
 _ID
 <span class="type">number</span>
  Index in Table
+
+
 
 
 
@@ -304,15 +335,20 @@ Setzt einen Icon aus einer Icon Matrix.
 _WidgetID
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Widgetpfad oder ID
+
 _Coordinates
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Koordinaten [Format: {x, y, addon}]
+
 _Size
 <span class="type">number</span>
  (Optional) Größe des Icon
+
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  (Optional) Base Name der Icon Matrix
+
+
 
 
 
@@ -345,15 +381,20 @@ Setzt eine andere Spielerfarbe.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Color
 <span class="type">number</span>
  Spielerfarbe
+
 _Logo
 <span class="type">number</span>
  Logo (optional)
+
 _Pattern
 <span class="type">number</span>
  Pattern (optional)
+
+
 
 
 
@@ -371,9 +412,12 @@ Gibt dem Spieler einen neuen Namen.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name des Spielers
+
+
 
 
 
@@ -403,9 +447,12 @@ Setzt das Portrait eines Spielers.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Portrait
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Name des Models
+
+
 
 
 
@@ -441,24 +488,30 @@ _Title
 <pre><code>    Titel des Tooltip
 </code></pre>
 
+
 _Text
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 <pre><code>     Text des Tooltip
 </code></pre>
 
+
 _DisabledText
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Textzusatz wenn inaktiv
+
 _Costs
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
 
 <pre><code>    Kostentabelle
 </code></pre>
 
+
 _InSettlement
 <span class="type">boolean</span>
  Kosten in Siedlung suchen
+
+
 
 
 ### Verwandte Themen:
@@ -494,15 +547,19 @@ _Title
 <pre><code>    Titel des Tooltip
 </code></pre>
 
+
 _Text
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 <pre><code>     Text des Tooltip
 </code></pre>
 
+
 _DisabledText
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Textzusatz wenn inaktiv
+
+
 
 
 
@@ -521,6 +578,8 @@ Setzt die Spielgeschwindigkeit auf Stufe 1 fest oder gibt sie wieder frei.
 _Flag
 <span class="type">boolean</span>
  Speedbremse ist aktiv
+
+
 
 
 

@@ -27,6 +27,8 @@ SelectionChanged
 
 
 
+
+
 ### API.DisableReleaseSiegeEngines (_Flag)
 
 Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
@@ -37,6 +39,8 @@ Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 _Flag
 <span class="type">boolean</span>
  Deaktiviert (false) / Aktiviert (true)
+
+
 
 
 
@@ -63,6 +67,8 @@ _Flag
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -86,6 +92,8 @@ _Flag
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -106,6 +114,8 @@ Gibt alle selektierten Entities zurück.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
+
 
 
 
@@ -136,6 +146,8 @@ _PlayerID
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -158,9 +170,12 @@ _Entity
 <pre><code>            Entity das selektiert sein soll (Skriptname oder ID)
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
  ID des selektierenden Spielers
+
+
 
 
 

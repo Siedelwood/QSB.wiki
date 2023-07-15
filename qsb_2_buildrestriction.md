@@ -46,6 +46,8 @@ _ID
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -69,16 +71,21 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Category
 <span class="type">number</span>
   Entity-Kategorie
+
 _Position
   Position oder Skriptname
+
 _Area
 <span class="type">number</span>
 
 <pre><code>  Größe des Gebiets
 </code></pre>
+
+
 
 
 
@@ -106,11 +113,15 @@ Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Category
 <span class="type">number</span>
   Entity-Kategorie
+
 _Territory
  ID oder Name des Territorium
+
+
 
 
 
@@ -146,11 +157,15 @@ Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Function
 <span class="type">function</span>
  Funktion im lokalen Skript
+
 _Message
   (Optional) Nachricht für Bau gesperrt (String, Table)
+
+
 
 
 
@@ -182,19 +197,24 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Type
 <span class="type">number</span>
 
 <pre><code>  Entity-Typ
 </code></pre>
 
+
 _Position
   Position oder Skriptname
+
 _Area
 <span class="type">number</span>
 
 <pre><code>  Größe des Gebiets
 </code></pre>
+
+
 
 
 
@@ -222,14 +242,18 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Type
 <span class="type">number</span>
 
 <pre><code>  Entity-Typ
 </code></pre>
 
+
 _Territory
  ID oder Name des Territorium
+
+
 
 
 
@@ -265,11 +289,15 @@ Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Function
 <span class="type">function</span>
  Funktion im lokalen Skript
+
 _Message
   (Optional) Nachricht für Bau gesperrt (String, Table)
+
+
 
 
 
@@ -301,13 +329,17 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Position
   Position oder Skriptname
+
 _Area
 <span class="type">number</span>
 
 <pre><code>  Größe des Gebiets
 </code></pre>
+
+
 
 
 
@@ -335,8 +367,11 @@ Verhindert den Bau von Straßen in dem Territorium.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Territory
  ID oder Name des Territorium
+
+
 
 
 
@@ -363,13 +398,17 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Position
   Position oder Skriptname
+
 _Area
 <span class="type">number</span>
 
 <pre><code>  Größe des Gebiets
 </code></pre>
+
+
 
 
 
@@ -397,8 +436,11 @@ Verhindert den Bau von Pfaden in dem Territorium.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Territory
  ID oder Name des Territorium
+
+
 
 
 
@@ -428,6 +470,8 @@ _ID
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -451,16 +495,21 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Category
 <span class="type">number</span>
   Entity-Kategorie
+
 _Position
   Position oder Skriptname
+
 _Area
 <span class="type">number</span>
 
 <pre><code>  Größe des Gebiets
 </code></pre>
+
+
 
 
 
@@ -488,11 +537,15 @@ Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Category
 <span class="type">number</span>
   Entity-Kategorie
+
 _Territory
  ID oder Name des Territorium
+
+
 
 
 
@@ -528,11 +581,15 @@ Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Function
 <span class="type">function</span>
  Funktion im lokalen Skript
+
 _Message
   (Optional) Nachricht für Abriss gesperrt (String, Table)
+
+
 
 
 
@@ -564,19 +621,24 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Type
 <span class="type">number</span>
 
 <pre><code>  Entity-Typ
 </code></pre>
 
+
 _Position
   Position oder Skriptname
+
 _Area
 <span class="type">number</span>
 
 <pre><code>  Größe des Gebiets
 </code></pre>
+
+
 
 
 
@@ -604,14 +666,18 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 _PlayerID
 <span class="type">number</span>
   ID des Spielers
+
 _Type
 <span class="type">number</span>
 
 <pre><code>  Entity-Typ
 </code></pre>
 
+
 _Territory
  ID oder Name des Territorium
+
+
 
 
 
@@ -638,9 +704,12 @@ Verhindert den Abriss eines benannten Gebäudes.
 _PlayerID
 <span class="type">number</span>
    SpielerID
+
 _ScriptName
 <span class="type">String</span>
  Skriptname des Entity
+
+
 
 
 

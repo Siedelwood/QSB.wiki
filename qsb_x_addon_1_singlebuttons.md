@@ -18,6 +18,8 @@ _Amount
  Setze Kosten für den Rückbau von Gebäuden
 
 
+
+
 ### Verwandte Themen:
 <ul>
 
@@ -55,6 +57,8 @@ _Flag
  Downgrade nutzen
 
 
+
+
 ### Verwandte Themen:
 <ul>
 
@@ -88,6 +92,8 @@ Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglic
 _Flag
 <span class="type">boolean</span>
  Single Reserve nutzen
+
+
 
 
 ### Verwandte Themen:
@@ -124,6 +130,8 @@ Aktiviert oder deaktiviert die Single Stop Buttons.  Single Stop ermöglicht
 _Flag
 <span class="type">boolean</span>
  Single Stop nutzen
+
+
 
 
 ### Verwandte Themen:

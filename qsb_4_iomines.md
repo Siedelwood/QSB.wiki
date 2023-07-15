@@ -20,6 +20,8 @@ InteractiveMineDepleted
 
 
 
+
+
 ### API.CreateIOIronMine (_Data)
 
 Erstelle eine verschüttete Eisenmine.
@@ -96,6 +98,8 @@ Erstelle eine verschüttete Eisenmine.
 _Data
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Datentabelle der Mine
+
+
 
 
 ### Verwandte Themen:
@@ -216,6 +220,8 @@ Erstelle eine verschüttete Steinmine.
 _Data
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Datentabelle der Mine
+
+
 
 
 ### Verwandte Themen:

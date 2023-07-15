@@ -24,18 +24,23 @@ DialogStarted
 <pre><code>    Ein Dialog beginnt (Parameter: PlayerID, DialogTable)
 </code></pre>
 
+
 DialogEnded
 
 <pre><code>      Ein Dialog endet (Parameter: PlayerID, DialogTable)
 </code></pre>
+
 
 DialogPageShown
 
 <pre><code>  Ein Dialog endet (Parameter: PlayerID, PageIndex)
 </code></pre>
 
+
 DialogOptionSelected
  Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID)
+
+
 
 
 
@@ -52,6 +57,8 @@ Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
 _Dialog
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Dialog Definition
+
+
 
 
 
@@ -78,6 +85,8 @@ Prüft ob für den Spieler gerade ein Dialog aktiv ist.
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
+
 
 
 
@@ -146,15 +155,19 @@ Startet einen Dialog.
 _Dialog
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
    Definition des Dialog
+
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 <pre><code> Name des Dialog
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
  Empfänger des Dialog
+
+
 
 
 
@@ -325,6 +338,8 @@ _Page
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -410,11 +425,13 @@ _Name
 <pre><code>     (Optional) Name der Seite
 </code></pre>
 
+
 _Sender
 <span class="type">number</span>
 
 <pre><code>   Spieler-ID des Akteur
 </code></pre>
+
 
 _Target
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
@@ -422,11 +439,13 @@ _Target
 <pre><code>   Entity auf die die Kamera schaut
 </code></pre>
 
+
 _Title
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 <pre><code>    Name des Sprechers
 </code></pre>
+
 
 _Text
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
@@ -434,14 +453,18 @@ _Text
 <pre><code>     Text der Seite
 </code></pre>
 
+
 _DialogCamera
 <span class="type">boolean</span>
  Nahsicht an/aus
+
 _Action
 <span class="type">function</span>
 
 <pre><code>   (Optional) Callback-Funktion
 </code></pre>
+
+
 
 
 
@@ -472,9 +495,12 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
    Bezeichner des Dialog
+
 _Dialog
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Funktionsname als String
+
+
 
 
 
@@ -491,9 +517,12 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 _Name
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
    Bezeichner des Dialog
+
 _Dialog
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Funktionsname als String
+
+
 
 
 
@@ -510,12 +539,16 @@ _Name
 <pre><code> Bezeichner des Dialog
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
  ID des Spielers
+
 _Waittime
 <span class="type">number</span>
  (optional) Wartezeit in Sekunden
+
+
 
 
 

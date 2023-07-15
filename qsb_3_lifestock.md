@@ -26,6 +26,8 @@ AnimalBreed
 
 
 
+
+
 ### API.ActivateCattleBreeding (_Flag)
 
 Erlaube oder verbiete dem Spieler Kühe zu züchten.
@@ -39,6 +41,8 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 _Flag
 <span class="type">boolean</span>
  Kuhzucht aktiv/inaktiv
+
+
 
 
 
@@ -66,6 +70,8 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 _Flag
 <span class="type">boolean</span>
  Schafzucht aktiv/inaktiv
+
+
 
 
 
@@ -152,6 +158,8 @@ Konfiguriert die Zucht von Kühen.
 _Data
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Konfiguration der Zucht
+
+
 
 
 
@@ -242,6 +250,8 @@ Konfiguriert die Zucht von Schafen.
 _Data
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
  Konfiguration der Zucht
+
+
 
 
 

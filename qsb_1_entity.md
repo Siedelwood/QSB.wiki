@@ -19,28 +19,41 @@ Events, auf die reagiert werden kann.
 
 EntitySpawned
  Ein Entity wurde aus einem Spawner erzeugt. (Parameter: EntityID, PlayerID, SpawnerID)
+
 SettlerAttracted
  Ein Siedler kommt in die Siedlung. (Parameter: EntityID, PlayerID)
+
 EntityDestroyed
  Ein Entity wurde zerstört. Wird auch durch Spieler ändern ausgelöst! (Parameter: EntityID, PlayerID)
+
 EntityHurt
  Ein Entity wurde angegriffen. (Parameter: AttackedEntityID, AttackedPlayerID, AttackingEntityID, AttackingPlayerID)
+
 EntityKilled
  Ein Entity wurde getötet. (Parameter: KilledEntityID, KilledPlayerID, KillerEntityID, KillerPlayerID)
+
 EntityOwnerChanged
  Ein Entity wechselt den Besitzer. (Parameter: OldIDList, OldPlayer, NewIDList, OldPlayer)
+
 EntityResourceChanged
  Resourcen im Entity verändern sich. (Parameter: EntityID, GoodType, OldAmount, NewAmount)
+
 BuildingConstructed
  Ein Gebäude wurde fertiggestellt. (Parameter: BuildingID, PlayerID)
+
 BuildingUpgraded
  Ein Gebäude wurde aufgewertet. (Parameter: BuildingID, PlayerID, NewUpgradeLevel)
+
 BuildingUpgradeCollapsed
  Eine Ausbaustufe eines Gebäudes wurde zerstört. (Parameter: BuildingID, PlayerID, NewUpgradeLevel)
+
 ThiefInfiltratedBuilding
  Ein Dieb hat ein Gebäude infiltriert. (Parameter: ThiefID, PlayerID, BuildingID, BuildingPlayerID)
+
 ThiefDeliverEarnings
  Ein Dieb liefert seine Beute ab. (Parameter: ThiefID, PlayerID, BuildingID, BuildingPlayerID, GoldAmount)
+
+
 
 
 
@@ -60,6 +73,8 @@ Führt eine benutzerdefinierte Suche nach Entities aus.
 _Filter
 <span class="type">function</span>
  Funktion zur Filterung
+
+
 
 
 
@@ -102,9 +117,12 @@ _PlayerID
 <pre><code>           (Optional) ID des Besitzers
 </code></pre>
 
+
 _WithoutDefeatResistant
 <span class="type">boolean</span>
  (Optional) Niederlageresistente Entities filtern
+
+
 
 
 ### Verwandte Themen:
@@ -143,6 +161,8 @@ _Pattern
  Suchwort
 
 
+
+
 ### Verwandte Themen:
 <ul>
 
@@ -178,14 +198,19 @@ _Area
 <pre><code> Größe des Suchgebiet
 </code></pre>
 
+
 _Position
  Mittelpunkt (EntityID, Skriptname oder Table)
+
 _Category
 <span class="type">number</span>
  Category des Entity
+
 _PlayerID
 <span class="type">number</span>
  (Optional) ID des Besitzers
+
+
 
 
 ### Verwandte Themen:
@@ -219,12 +244,16 @@ Findet alle Entities der Kategorie in einem Territorium.
 _Territory
 <span class="type">number</span>
  Territorium für die Suche
+
 _Category
 <span class="type">number</span>
   Category des Entity
+
 _PlayerID
 <span class="type">number</span>
   (Optional) ID des Besitzers
+
+
 
 
 ### Verwandte Themen:
@@ -261,17 +290,22 @@ _Area
 <pre><code> Größe des Suchgebiet
 </code></pre>
 
+
 _Position
  Mittelpunkt (EntityID, Skriptname oder Table)
+
 _Type
 <span class="type">number</span>
 
 <pre><code> Typ des Entity
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
  (Optional) ID des Besitzers
+
+
 
 
 ### Verwandte Themen:
@@ -305,15 +339,19 @@ Findet alle Entities des Typs in einem Territorium.
 _Territory
 <span class="type">number</span>
  Territorium für die Suche
+
 _Type
 <span class="type">number</span>
 
 <pre><code>  Typ des Entity
 </code></pre>
 
+
 _PlayerID
 <span class="type">number</span>
   (Optional) ID des Besitzers
+
+
 
 
 ### Verwandte Themen:
@@ -354,6 +392,8 @@ _Flag
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -380,6 +420,8 @@ Deaktiviert die Standardaktion wenn ein Dieb einen Brunnen sabotiert.
 _Flag
 <span class="type">boolean</span>
  Standardeffekt deaktiviert
+
+
 
 
 
@@ -410,6 +452,8 @@ Deaktiviert die Standardaktion wenn ein Dieb in ein Lagerhaus eindringt.
 _Flag
 <span class="type">boolean</span>
  Standardeffekt deaktiviert
+
+
 
 
 

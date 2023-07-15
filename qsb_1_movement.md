@@ -14,17 +14,23 @@ EntityArrived
 <pre><code>   Ein Entity hat das Ziel erreicht. (Parameter: EntityID, Position, DataIndex)
 </code></pre>
 
+
 EntityStuck
 
 <pre><code>     Ein Entity kann das Ziel nicht erreichen. (Parameter: EntityID, Position, DataIndex)
 </code></pre>
 
+
 EntityAtCheckpoint
   Ein Entity hat einen Wegpunkt erreicht. (Parameter: EntityID, Position, DataIndex)
+
 PathFindingFinished
  Ein Pfad wurde erfolgreich gefunden (Parameter: PathID)
+
 PathFindingFailed
    Ein Pfad konnte nicht ermittelt werden (Parameter: PathID)
+
+
 
 
 
@@ -47,14 +53,18 @@ _Entity
 <pre><code>     Bewegtes Entity (Skriptname oder ID)
 </code></pre>
 
+
 _Target
 
 <pre><code>     Ziel (Skriptname, ID oder Position)
 </code></pre>
 
+
 _IgnoreBlocking
 <span class="type">boolean</span>
  Direkten Weg benutzen
+
+
 
 
 
@@ -92,10 +102,12 @@ _Entity
 <pre><code>     Bewegtes Entity (Skriptname oder ID)
 </code></pre>
 
+
 _Target
 
 <pre><code>     Ziel (Skriptname, ID oder Position)
 </code></pre>
+
 
 _Action
 <span class="type">function</span>
@@ -103,9 +115,12 @@ _Action
 <pre><code>     Funktion wenn Entity ankommt
 </code></pre>
 
+
 _IgnoreBlocking
 <span class="type">boolean</span>
  Direkten Weg benutzen
+
+
 
 
 
@@ -140,19 +155,24 @@ _Entity
 <pre><code>     Bewegtes Entity (Skriptname oder ID)
 </code></pre>
 
+
 _Target
 
 <pre><code>     Ziel (Skriptname, ID oder Position)
 </code></pre>
+
 
 _LookAt
 
 <pre><code>     Angeschaute Position (Skriptname, ID oder Position)
 </code></pre>
 
+
 _IgnoreBlocking
 <span class="type">boolean</span>
  Direkten Weg benutzen
+
+
 
 
 
@@ -188,11 +208,15 @@ _Entity
 <pre><code>     Bewegtes Entity (Skriptname oder ID)
 </code></pre>
 
+
 _WaypointList
    Liste mit Wegpunkten
+
 _IgnoreBlocking
 <span class="type">boolean</span>
  Direkten Weg benutzen
+
+
 
 
 
@@ -225,10 +249,12 @@ _Entity
 <pre><code>     Bewegtes Entity (Skriptname oder ID)
 </code></pre>
 
+
 _Target
 
 <pre><code>     Ziel (Skriptname, ID oder Position)
 </code></pre>
+
 
 _Distance
 <span class="type">number</span>
@@ -236,15 +262,19 @@ _Distance
 <pre><code>   Entfernung zum Ziel
 </code></pre>
 
+
 _Angle
 <span class="type">number</span>
 
 <pre><code>      Winkel zum Ziel
 </code></pre>
 
+
 _IgnoreBlocking
 <span class="type">boolean</span>
  Ignoriere Blocking
+
+
 
 
 
@@ -267,10 +297,14 @@ Positioniert ein Entity und lässt es einen Ort ansehen.
 
 _Entity
  Bewegtes Entity (Skriptname oder ID)
+
 _Target
  Ziel (Skriptname, ID oder Position)
+
 _LookAt
  Angeschaute Position (Skriptname, ID oder Position)
+
+
 
 
 
@@ -293,16 +327,21 @@ Positioniert ein Entity relativ zu einer Position.
 
 _Entity
   Bewegtes Entity (Skriptname oder ID)
+
 _Target
   Ziel (Skriptname, ID oder Position)
+
 _Distance
 <span class="type">number</span>
  Entfernung zum Ziel
+
 _Angle
 <span class="type">number</span>
 
 <pre><code>Winkel zum Ziel
 </code></pre>
+
+
 
 
 
@@ -327,6 +366,8 @@ Prüft ob ein Pfad mit der ID noch gesucht wird.
 _ID
 <span class="type">number</span>
  ID des Pfad
+
+
 
 
 
@@ -355,6 +396,8 @@ _ID
 
 
 
+
+
 **Beispiel:**
 <ul>
 
@@ -377,6 +420,8 @@ Gibt den Pfad mit der ID als Liste von Entity-IDs zurück.
 _ID
 <span class="type">number</span>
  ID des Pfad
+
+
 
 
 
@@ -414,13 +459,17 @@ Beginnt die Wegsuche zwischen zwei Punkten.
 
 _StartPosition
  Beginn des Pfad (Position, Skriptname oder ID)
+
 _EndPosition
    Ende des Pfad (Position, Skriptname oder ID)
+
 _NodeFilter
 <span class="type">function</span>
 
 <pre><code>(Optional) Filterfunktion für Wegpunkte
 </code></pre>
+
+
 
 
 

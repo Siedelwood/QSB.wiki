@@ -47,6 +47,8 @@ _ScriptName
  Skriptname des Objektes
 
 
+
+
 ### Verwandte Themen:
 <ul>
 
@@ -80,17 +82,22 @@ ObjectClicked
 <pre><code> Der Spieler klickt auf den Button des IO (Parameter: ScriptName, KnightID, PlayerID)
 </code></pre>
 
+
 ObjectInteraction
  Es wird mit einem interaktiven Objekt interagiert (Parameter: ScriptName, KnightID, PlayerID)
+
 ObjectDelete
 
 <pre><code>  Eine Interaktion wird von einem Objekt entfernt (Parameter: ScriptName)
 </code></pre>
 
+
 ObjectReset
 
 <pre><code>   Der Zustand eines interaktiven Objekt wird zurückgesetzt (Parameter: ScriptName)
 </code></pre>
+
+
 
 
 
@@ -113,17 +120,21 @@ Aktiviert ein Interaktives Objekt, sodass es von den Spielern
 _ScriptName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Skriptname des Objektes
+
 _State
 <span class="type">number</span>
 
 <pre><code>  State des Objektes
 </code></pre>
 
+
 ...
 <span class="type">number</span>
 
 <pre><code>     (Optional) Liste mit PlayerIDs
 </code></pre>
+
+
 
 
 
@@ -142,11 +153,14 @@ Deaktiviert ein interaktives Objekt, sodass es nicht mehr von den Spielern
 _ScriptName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Scriptname des Objektes
+
 ...
 <span class="type">number</span>
 
 <pre><code>     (Optional) Liste mit PlayerIDs
 </code></pre>
+
+
 
 
 
@@ -165,8 +179,11 @@ Erzeugt eine Beschriftung für Custom Objects.
 _Key
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
   Typname des Entity
+
 _Text
  Text der Beschriftung
+
+
 
 
 
@@ -200,6 +217,8 @@ Setzt das interaktive Objekt zurück.  Dadurch verhält es sich, wie vor der
 _ScriptName
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Skriptname des Objektes
+
+
 
 
 ### Verwandte Themen:
@@ -376,6 +395,8 @@ _Description
  Beschreibung
 
 
+
+
 ### Verwandte Themen:
 <ul>
 
@@ -417,15 +438,20 @@ Der Spieler muss bis zu 4 interaktive Objekte benutzen.
 _Object1
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  Erstes Objekt
+
 _Object2
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  (optional) Zweites Objekt
+
 _Object3
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  (optional) Drittes Objekt
+
 _Object4
 <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
  (optional) Viertes Objekt
+
+
 
 
 
