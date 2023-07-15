@@ -1,7 +1,7 @@
 # Module <code>qsb</code>
 Offnet das Chatfenster für eine Eingabe.
  <b>Hinweis</b>: Im Multiplayer kann der Chat nicht über Skript gesteuert
- werden.
+ wersdftrgsetrden.
 
 
 ### API.DisableAutoSave (_Flag)
