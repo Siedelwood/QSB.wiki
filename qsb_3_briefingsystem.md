@@ -12,9 +12,7 @@ Ermöglicht Briefings für verschiedene Verwendungszwecke.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -30,7 +28,6 @@ Events, auf die reagiert werden kann.
 
 
 ### API.AddBriefingPages (_Briefing)
-
 Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
  Briefing.  Diese Funktion muss vor dem Start eines Briefing aufgerufen werden,
  damit Seiten gebunden werden können. Je nach Bedarf können Rückgaben von
@@ -38,7 +35,7 @@ Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -78,11 +75,10 @@ Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
 
 
 ### API.IsBriefingActive (_PlayerID)
-
 Prüft ob für den Spieler gerade ein Briefing aktiv ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -98,7 +94,6 @@ Prüft ob für den Spieler gerade ein Briefing aktiv ist.
 
 
 ### API.StartBriefing (_Briefing, _Name, _PlayerID)
-
 Startet ein Briefing.
 
  Die Funktion bekommt ein Table mit der Briefingdefinition, wenn sie
@@ -217,7 +212,7 @@ Startet ein Briefing.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -339,7 +334,6 @@ Startet ein Briefing.
 
 
 ### AP (_Data)
-
 Erzeugt eine neue Seite für das Briefing.
 
  <b>Achtung</b>: Diese Funktion wird von
@@ -512,7 +506,7 @@ Erzeugt eine neue Seite für das Briefing.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -591,7 +585,6 @@ Erzeugt eine neue Seite für das Briefing.
 
 
 ### ASP (...)
-
 Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
  <b>Achtung</b>: Diese Funktion wird von
@@ -654,7 +647,7 @@ Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -693,14 +686,13 @@ Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
 
 ### Reprisal_Briefing (_Name, _Briefing)
-
 Ruft die Funktion auf und startet das enthaltene Briefing.
 
  Jedes Briefing braucht einen eindeutigen Namen!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -711,14 +703,13 @@ Ruft die Funktion auf und startet das enthaltene Briefing.
 
 
 ### Reward_Briefing (_Name, _Briefing)
-
 Ruft die Funktion auf und startet das enthaltene Briefing.
 
  Jedes Briefing braucht einen eindeutigen Namen!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -729,11 +720,10 @@ Ruft die Funktion auf und startet das enthaltene Briefing.
 
 
 ### Trigger_Briefing (_Name, _PlayerID, _Waittime)
-
 Prüft, ob ein Briefing beendet ist und startet dann den Quest.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

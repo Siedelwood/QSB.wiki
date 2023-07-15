@@ -17,9 +17,7 @@ Die Optionen für selektierte Einheiten können individualisiert werden.
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -30,11 +28,10 @@ Events, auf die reagiert werden kann.
 
 
 ### API.DisableReleaseSiegeEngines (_Flag)
-
 Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -54,11 +51,10 @@ Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 
 ### API.DisableReleaseSoldiers (_Flag)
-
 Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -78,11 +74,10 @@ Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 
 ### API.DisableReleaseThieves (_Flag)
-
 Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -102,11 +97,10 @@ Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 
 ### API.GetSelectedEntities (_PlayerID)
-
 Gibt alle selektierten Entities zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -132,7 +126,6 @@ Gibt alle selektierten Entities zurück.
 
 
 ### API.GetSelectedEntity (_PlayerID)
-
 Gibt die ID des selektierten Entity zurück.
 
  Wenn mehr als ein Entity selektiert sind, wird das erste Entity
@@ -140,7 +133,7 @@ Gibt die ID des selektierten Entity zurück.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -166,11 +159,10 @@ Gibt die ID des selektierten Entity zurück.
 
 
 ### API.IsEntityInSelection (_Entity, _PlayerID)
-
 Prüft ob das Entity selektiert ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

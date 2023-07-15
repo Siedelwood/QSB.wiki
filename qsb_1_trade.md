@@ -4,9 +4,7 @@ Es kann in den Ablauf von Kauf und Verkauf eingegriffen werden.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -18,7 +16,6 @@ Events, auf die reagiert werden kann.
 
 
 ### QSB.TraderTypes
-
 Typen der Händler
 
 | Name | Typ | Beschreibung |
@@ -32,11 +29,10 @@ Typen der Händler
 
 
 ### API.AddEntertainerOffer (_VendorID, _OfferType)
-
 Lässt einen NPC-Spieler einen Entertainer anbieten.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -58,11 +54,10 @@ Lässt einen NPC-Spieler einen Entertainer anbieten.
 
 
 ### API.AddGoodOffer (_VendorID, _OfferType, _OfferAmount, _RefreshRate)
-
 Lässt einen NPC-Spieler Waren anbieten.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -86,14 +81,13 @@ Lässt einen NPC-Spieler Waren anbieten.
 
 
 ### API.AddMercenaryOffer (_VendorID, _OfferType, _OfferAmount, _RefreshRate)
-
 Lässt einen NPC-Spieler Söldner anbieten.
 
  <b>Hinweis</b>: Stadtlagerhäuser können keine Söldner anbieten!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -117,13 +111,12 @@ Lässt einen NPC-Spieler Söldner anbieten.
 
 
 ### API.GetOfferCount (_PlayerID)
-
 Gibt die Menge an Angeboten im Lagerhaus des Spielers zurück.  Wenn
  der Spieler kein Lagerhaus hat, wird 0 zurückgegeben.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -150,14 +143,13 @@ Gibt die Menge an Angeboten im Lagerhaus des Spielers zurück.  Wenn
 
 
 ### API.GetOfferInformation (_PlayerID)
-
 Gibt die Angebotsinformationen des Spielers aus.  In dem Table stehen
  ID des Spielers, ID des Lagerhaus, Menge an Angeboten insgesamt und
  alle Angebote der Händlertypen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -195,11 +187,10 @@ Gibt die Angebotsinformationen des Spielers aus.  In dem Table stehen
 
 
 ### API.GetTradeOfferWaggonAmount (_PlayerID, _GoodOrEntityType)
-
 Gibt die aktuelle Anzahl an Angeboten des Typs zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -227,12 +218,11 @@ Gibt die aktuelle Anzahl an Angeboten des Typs zurück.
 
 
 ### API.IsGoodOrUnitOffered (_PlayerID, _GoodOrEntityType)
-
 Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
  Verkauf angeboten wird.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -262,7 +252,6 @@ Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
 
 
 ### API.ModifyTradeOffer (_PlayerID, _GoodOrEntityType, _NewAmount)
-
 Ändert die aktuelle Menge des Angebots im Händelrgebäude.
 
  Es kann ein beliebiger positiver Wert gesetzt werden. Es gibt keine
@@ -274,7 +263,7 @@ Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -301,7 +290,6 @@ Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
 
 
 ### API.PurchaseSetBasePriceForPlayer (_PlayerID, _Function)
-
 Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
  den angegebenen Spieler.
  Die Funktion muss den Basispreis der Ware zurückgeben.
@@ -322,7 +310,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -343,7 +331,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 ### API.PurchaseSetConditionForPlayer (_PlayerID, _Function)
-
 Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
  Bedingungen betreffen nur den angegebenen Spieler.
  Die Funktion muss true zurückgeben, wenn gekauft werden darf.
@@ -365,7 +352,7 @@ Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -386,7 +373,6 @@ Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
 
 
 ### API.PurchaseSetDefaultBasePrice (_Function)
-
 Setzt die Funktion zur Bestimmung des Basispreis.
  Die Funktion muss den Basispreis der Ware zurückgeben.
 
@@ -403,7 +389,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -423,7 +409,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 ### API.PurchaseSetDefaultCondition (_Function)
-
 Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
  Die Funktion muss true zurückgeben, wenn verkauft werden darf.
 
@@ -441,7 +426,7 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -461,7 +446,6 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 ### API.PurchaseSetDefaultInflation (_Function)
-
 Setzt die Funktion zur Berechnung der Preisinflation.
  Die Funktion muss den von der Inflation beeinflussten Preis zurückgeben.
 
@@ -480,7 +464,7 @@ Setzt die Funktion zur Berechnung der Preisinflation.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -500,7 +484,6 @@ Setzt die Funktion zur Berechnung der Preisinflation.
 
 
 ### API.PurchaseSetDefaultTraderAbility (_Function)
-
 Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
  Helden.  Die Funktion muss den angepassten Preis zurückgeben.
 
@@ -518,7 +501,7 @@ Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -538,7 +521,6 @@ Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
 
 
 ### API.PurchaseSetInflationForPlayer (_PlayerID, _Function)
-
 Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
  nur den angegebenen Spieler.
  Die Funktion muss den von der Inflation beeinflussten Preis zurückgeben.
@@ -561,7 +543,7 @@ Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -582,7 +564,6 @@ Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
 
 
 ### API.PurchaseSetTraderAbilityForPlayer (_PlayerID, _Function)
-
 Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
  Änderung betrifft nur den angegebenen Spieler.
  Die Funktion muss den angepassten Preis zurückgeben.
@@ -604,7 +585,7 @@ Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -625,13 +606,12 @@ Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
 
 
 ### API.RemoveTradeOffer (_PlayerID, _GoodOrEntityType)
-
 Entfernt das Angebot vom Lagerhaus des Spielers, wenn es vorhanden
  ist.  Es wird immer nur das erste Angebot des Typs entfernt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -653,7 +633,6 @@ Entfernt das Angebot vom Lagerhaus des Spielers, wenn es vorhanden
 
 
 ### API.SaleSetBasePriceForPlayer (_PlayerID, _Function)
-
 Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
  den angegebenen Spieler.
  Die Funktion muss den Basispreis der Ware zurückgeben.
@@ -674,7 +653,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -695,7 +674,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 ### API.SaleSetConditionForPlayer (_PlayerID, _Function)
-
 Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
  Bedingungen betreffen nur den angegebenen Spieler.
  Die Funktion muss true zurückgeben, wenn verkauft werden darf.
@@ -717,7 +695,7 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -738,7 +716,6 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
 
 
 ### API.SaleSetDefaultBasePrice (_Function)
-
 Setzt die Funktion zur Bestimmung des Basispreis.
  Die Funktion muss den Basispreis der Ware zurückgeben.
 
@@ -755,7 +732,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -775,7 +752,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 ### API.SaleSetDefaultCondition (_Function)
-
 Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
  Die Funktion muss true zurückgeben, wenn verkauft werden darf.
 
@@ -793,7 +769,7 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -813,7 +789,6 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 ### API.SaleSetDefaultDeflation (_Function)
-
 Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
  Die Funktion muss den von der Deflation beeinflussten Erlös zurückgeben.
 
@@ -832,7 +807,7 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -852,7 +827,6 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
 
 
 ### API.SaleSetDefaultTraderAbility (_Function)
-
 Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
  Die Funktion muss den angepassten Preis zurückgeben.
 
@@ -870,7 +844,7 @@ Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -890,7 +864,6 @@ Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
 
 
 ### API.SaleSetDeflationForPlayer (_PlayerID, _Function)
-
 Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
  betrifft nur den angegebenen Spieler.
  Die Funktion muss den von der Deflation beeinflussten Erlös zurückgeben.
@@ -913,7 +886,7 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -934,7 +907,6 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
 
 
 ### API.SaleSetTraderAbilityForPlayer (_PlayerID, _Function)
-
 Setzt die Funktion zur Kalkulation des Verkreisfaktors des Helden.  Die
  Änderung betrifft nur den angegebenen Spieler.
  Die Funktion muss den angepassten Preis zurückgeben.
@@ -956,7 +928,7 @@ Setzt die Funktion zur Kalkulation des Verkreisfaktors des Helden.  Die
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

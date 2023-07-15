@@ -3,13 +3,11 @@ Offnet das Chatfenster für eine Eingabe.
  <b>Hinweis</b>: Im Multiplayer kann der Chat nicht über Skript gesteuert
  werden.
 
-
 ### API.DisableAutoSave (_Flag)
-
 Deaktiviert das automatische Speichern der History Edition.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -19,11 +17,10 @@ Deaktiviert das automatische Speichern der History Edition.
 
 
 ### API.DisableSaving (_Flag)
-
 Deaktiviert das Speichern des Spiels.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -33,11 +30,10 @@ Deaktiviert das Speichern des Spiels.
 
 
 ### API.DisableLoading (_Flag)
-
 Deaktiviert das Laden von Spielständen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -47,7 +43,6 @@ Deaktiviert das Laden von Spielständen.
 
 
 ### API.Localize (_Text)
-
 Ermittelt den lokalisierten Text anhand der eingestellten Sprache der QSB.
 
  Wird ein normaler String übergeben, wird dieser sofort zurückgegeben.
@@ -58,7 +53,7 @@ Ermittelt den lokalisierten Text anhand der eingestellten Sprache der QSB.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -92,7 +87,6 @@ Ermittelt den lokalisierten Text anhand der eingestellten Sprache der QSB.
 
 
 ### API.Note (_Text)
-
 Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
  Bildschirm und ist nicht statisch.
 
@@ -103,7 +97,7 @@ Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -123,7 +117,6 @@ Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
 
 
 ### API.StaticNote (_Text)
-
 Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
  Bildschirm und verbleibt dauerhaft am Bildschirm.
 
@@ -134,7 +127,7 @@ Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -154,7 +147,6 @@ Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
 
 
 ### API.Message (_Text, _Sound)
-
 Schreibt eine Nachricht unten in das Nachrichtenfenster.  Die Nachricht
  verschwindet nach einigen Sekunden.
 
@@ -165,7 +157,7 @@ Schreibt eine Nachricht unten in das Nachrichtenfenster.  Die Nachricht
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -191,7 +183,6 @@ Schreibt eine Nachricht unten in das Nachrichtenfenster.  Die Nachricht
 
 
 ### API.ClearNotes ()
-
 Löscht alle Nachrichten im Debug Window.
 
 
@@ -209,7 +200,6 @@ Löscht alle Nachrichten im Debug Window.
 
 
 ### API.ConvertPlaceholders (_Message)
-
 Ersetzt alle Platzhalter im Text oder in der Table.
 
  Mögliche Platzhalter:
@@ -250,7 +240,7 @@ Ersetzt alle Platzhalter im Text oder in der Table.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -289,7 +279,6 @@ Ersetzt alle Platzhalter im Text oder in der Table.
 
 
 ### API.AddNamePlaceholder (_Name, _Replacement)
-
 Fügt einen Platzhalter für den angegebenen Namen hinzu.
 
  Innerhalb des Textes wird der Plathalter wie folgt geschrieben:
@@ -298,7 +287,7 @@ Fügt einen Platzhalter für den angegebenen Namen hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -320,7 +309,6 @@ API.AddNamePlaceholder(<span class="string">"Scriptname"</span>, {de = <span cla
 
 
 ### API.AddEntityTypePlaceholder (_Type, _Replacement)
-
 Fügt einen Platzhalter für einen Entity-Typ hinzu.
 
  Innerhalb des Textes wird der Plathalter wie folgt geschrieben:
@@ -330,7 +318,7 @@ Fügt einen Platzhalter für einen Entity-Typ hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -352,11 +340,10 @@ API.AddNamePlaceholder(<span class="string">"B_Castle_SE"</span>, {de = <span cl
 
 
 ### API.RegisterScriptEvent (_Name)
-
 Legt ein neues Script Event an.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -382,7 +369,6 @@ Legt ein neues Script Event an.
 
 
 ### API.SendScriptEvent (_EventID, ...)
-
 Sendet das Script Event mit der übergebenen ID und überträgt optional
  Parameter.
 
@@ -392,7 +378,7 @@ Sendet das Script Event mit der übergebenen ID und überträgt optional
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -413,14 +399,13 @@ Sendet das Script Event mit der übergebenen ID und überträgt optional
 
 
 ### API.BroadcastScriptEventToGlobal (_EventName, ...)
-
 Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
  Das Event wird synchron für alle Spieler gesendet.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -441,14 +426,13 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 ### API.SendScriptEventToGlobal (_EventName, ...)
-
 Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
  Das Event wird asynchron für den kontrollierenden Spieler gesendet.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -469,7 +453,6 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 ### API.ToBoolean (_Value)
-
 Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
 
  Jeder String, der mit j, t, y oder + beginnt, wird als true interpretiert.
@@ -479,7 +462,7 @@ Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -508,13 +491,12 @@ Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
 
 
 ### API.DumpTable (_Table, _Name)
-
 Schreibt ein genaues Abbild der Table ins Log.  Funktionen, Threads und
  Metatables werden als Adresse geschrieben.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -536,7 +518,6 @@ API.DumpTable(Table)</pre>
 
 
 ### API.SaveCustomVariable (_Name, _Value)
-
 Speichert den Wert der Custom Variable im globalen und lokalen Skript.
 
  Des weiteren wird in beiden Umgebungen ein Event ausgelöst, wenn der Wert
@@ -545,7 +526,7 @@ Speichert den Wert der Custom Variable im globalen und lokalen Skript.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -566,11 +547,10 @@ Speichert den Wert der Custom Variable im globalen und lokalen Skript.
 
 
 ### API.ObtainCustomVariable (_Name, _Default)
-
 Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -597,7 +577,6 @@ Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
 
 
 ### API.AddScriptEventListener (_EventID, _Function)
-
 Erstellt einen neuen Listener für das Event.
 
  An den Listener werden die gleichen Parameter übergeben, die für das Event
@@ -608,7 +587,7 @@ Erstellt einen neuen Listener für das Event.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -647,11 +626,10 @@ Erstellt einen neuen Listener für das Event.
 
 
 ### API.RemoveScriptEventListener (_EventID, _ID)
-
 Entfernt einen Listener von dem Event.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -672,7 +650,6 @@ Entfernt einen Listener von dem Event.
 
 
 ### QSB.ScriptEvents
-
 Events, um auf Ereignisse zu reagieren.
 
  <h5>Was sind Script Events</h5>
@@ -712,7 +689,6 @@ Events, um auf Ereignisse zu reagieren.
 
 
 ### QSB.ScriptingValue
-
 Liste der unterstützten Scripting Values.
 
  <ul>
@@ -737,11 +713,10 @@ Liste der unterstützten Scripting Values.
 
 
 ### API.GetInteger (_Entity, _SV)
-
 Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -768,11 +743,10 @@ Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
 ### API.GetFloat (_Entity, _SV)
-
 Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -799,12 +773,11 @@ Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
 ### API.SetInteger (_Entity, _SV, _Value)
-
 Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -826,11 +799,10 @@ Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
 ### API.SetFloat (_Entity, _SV, _Value)
-
 Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -852,11 +824,10 @@ Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
 ### API.ConvertIntegerToFloat (_Value)
-
 Konvertirert den Wert in eine Ganzzahl.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -882,11 +853,10 @@ Konvertirert den Wert in eine Ganzzahl.
 
 
 ### API.ConvertFloatToInteger (_Value)
-
 Konvertirert den Wert in eine Gleitkommazahl.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -912,11 +882,10 @@ Konvertirert den Wert in eine Gleitkommazahl.
 
 
 ### Reward_DEBUG (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
-
 Aktiviert den Debug.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -939,11 +908,10 @@ Aktiviert den Debug.
 
 
 ### Reward_ObjectDeactivate (_ScriptName)
-
 Deaktiviert ein interaktives Objekt
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -953,7 +921,6 @@ Deaktiviert ein interaktives Objekt
 
 
 ### Reward_ObjectActivate (_ScriptName, _State)
-
 Aktiviert ein interaktives Objekt.
 
  Der Status bestimmt, wie das objekt aktiviert wird.
@@ -965,7 +932,7 @@ Aktiviert ein interaktives Objekt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -976,7 +943,6 @@ Aktiviert ein interaktives Objekt.
 
 
 ### Reward_ObjectInit (_ScriptName, _Distance, _Time, _RType1, _RAmount, _CType1, _CAmount1, _CType2, _CAmount2, _Status)
-
 Initialisiert ein interaktives Objekt.
 
  Interaktive Objekte können Kosten und Belohnungen enthalten, müssen sie
@@ -985,7 +951,7 @@ Initialisiert ein interaktives Objekt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1004,11 +970,10 @@ Initialisiert ein interaktives Objekt.
 
 
 ### Reward_Diplomacy (_Party1, _Party2, _State)
-
 Änder den Diplomatiestatus zwischen zwei Spielern.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1020,7 +985,6 @@ Initialisiert ein interaktives Objekt.
 
 
 ### Reward_DiplomacyIncrease ()
-
 Verbessert die diplomatischen Beziehungen zwischen Sender und Empfänger
  um einen Grad.
 
@@ -1029,7 +993,6 @@ Verbessert die diplomatischen Beziehungen zwischen Sender und Empfänger
 
 
 ### Reward_TradeOffers (_PlayerID, _Amount1, _Type1, _Amount2, _Type2, _Amount3, _Type3, _Amount4, _Type4)
-
 Erzeugt Handelsangebote im Lagerhaus des angegebenen Spielers.
 
  Sollen Angebote gelöscht werden, muss "-" als Ware ausgewählt werden.
@@ -1038,7 +1001,7 @@ Erzeugt Handelsangebote im Lagerhaus des angegebenen Spielers.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1056,7 +1019,6 @@ Erzeugt Handelsangebote im Lagerhaus des angegebenen Spielers.
 
 
 ### Reward_DestroyEntity (_ScriptName)
-
 Ein benanntes Entity wird entfernt.
 
  <b>Hinweis</b>: Das Entity wird durch ein XD_ScriptEntity ersetzt. Es
@@ -1064,7 +1026,7 @@ Ein benanntes Entity wird entfernt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1074,11 +1036,10 @@ Ein benanntes Entity wird entfernt.
 
 
 ### Reward_DestroyEffect (_EffectName)
-
 Zerstört einen über ein Behavior erzeugten Effekt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1088,7 +1049,6 @@ Zerstört einen über ein Behavior erzeugten Effekt.
 
 
 ### Reward_CreateBattalion (_Position, _PlayerID, _UnitType, _Orientation, _Soldiers, _HideFromAI)
-
 Ersetzt ein Entity mit einem Batallion.
 
  Ist die Position ein Gebäude, werden die Battalione am Eingang erzeugt und
@@ -1098,7 +1058,7 @@ Ersetzt ein Entity mit einem Batallion.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1113,14 +1073,13 @@ Ersetzt ein Entity mit einem Batallion.
 
 
 ### Reward_CreateSeveralBattalions (_Amount, _Position, _PlayerID, _UnitType, _Orientation, _Soldiers, _HideFromAI)
-
 Erzeugt eine Menga von Battalionen an der Position.
 
  Die erzeugten Battalione können vor der KI ihres Besitzers versteckt werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1136,7 +1095,6 @@ Erzeugt eine Menga von Battalionen an der Position.
 
 
 ### Reward_CreateEffect (_EffectName, _TypeName, _PlayerID, _Location, _Orientation)
-
 Erzeugt einen Effekt an der angegebenen Position.
 
  Der Effekt kann über seinen Namen jeder Zeit gelöscht werden.
@@ -1147,7 +1105,7 @@ Erzeugt einen Effekt an der angegebenen Position.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1161,7 +1119,6 @@ Erzeugt einen Effekt an der angegebenen Position.
 
 
 ### Reward_CreateEntity (_ScriptName, _PlayerID, _TypeName, _Orientation, _HideFromAI)
-
 Ersetzt ein Entity mit dem Skriptnamen durch ein neues Entity.
 
  Ist die Position ein Gebäude, werden die Entities am Eingang erzeugt und
@@ -1171,7 +1128,7 @@ Ersetzt ein Entity mit dem Skriptnamen durch ein neues Entity.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1185,14 +1142,13 @@ Ersetzt ein Entity mit dem Skriptnamen durch ein neues Entity.
 
 
 ### Reward_CreateSeveralEntities (_Amount, _ScriptName, _PlayerID, _TypeName, _Orientation, _HideFromAI)
-
 Erzeugt mehrere Entities an der angegebenen Position.
 
  Die erzeugten Entities können vor der KI ihres Besitzers versteckt werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1207,12 +1163,11 @@ Erzeugt mehrere Entities an der angegebenen Position.
 
 
 ### Reward_MoveSettler (_Settler, _Destination)
-
 Bewegt einen Siedler, einen Helden oder ein Battalion zum angegebenen
  Zielort.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1223,7 +1178,6 @@ Bewegt einen Siedler, einen Helden oder ein Battalion zum angegebenen
 
 
 ### Reward_Victory ()
-
 Der Spieler gewinnt das Spiel.
 
 
@@ -1231,7 +1185,6 @@ Der Spieler gewinnt das Spiel.
 
 
 ### Reward_Defeat ()
-
 Der Spieler verliert das Spiel.
 
 
@@ -1241,7 +1194,6 @@ Der Spieler verliert das Spiel.
 
 
 ### Reward_FakeVictory ()
-
 Zeigt die Siegdekoration an dem Quest an.
 
  Dies ist reine Optik! Der Spieler wird dadurch nicht das Spiel gewinnen.
@@ -1252,7 +1204,6 @@ Zeigt die Siegdekoration an dem Quest an.
 
 
 ### Reward_AI_SpawnAndAttackTerritory (_PlayerID, _SpawnPoint, _Territory, _Sword, _Bow, _Cata, _Towers, _Rams, _Ammo, _Type, _Reuse)
-
 Erzeugt eine Armee, die das angegebene Territorium angreift.
 
  Die Armee wird versuchen Gebäude auf dem Territrium zu zerstören.
@@ -1263,7 +1214,7 @@ Erzeugt eine Armee, die das angegebene Territorium angreift.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1283,7 +1234,6 @@ Erzeugt eine Armee, die das angegebene Territorium angreift.
 
 
 ### Reward_AI_SpawnAndAttackArea (_PlayerID, _SpawnPoint, _Target, _Radius, _Sword, _Bow, _Soldier, _Reuse)
-
 Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
 
  Dabei werden die Soldaten alle erreichbaren Gebäude in Brand stecken. Ist
@@ -1292,7 +1242,7 @@ Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1309,11 +1259,10 @@ Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
 
 
 ### Reward_AI_SpawnAndProtectArea (_PlayerID, _SpawnPoint, _Target, _Radius, _Time, _Sword, _Bow, _CaptureCarts, _Type, _Reuse)
-
 Erstellt eine Armee, die das Zielgebiet verteidigt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1332,7 +1281,6 @@ Erstellt eine Armee, die das Zielgebiet verteidigt.
 
 
 ### Reward_AI_SetNumericalFact (_PlayerID, _Fact, _Value)
-
 Ändert die Konfiguration eines KI-Spielers.
 
  Optionen:
@@ -1353,7 +1301,7 @@ Erstellt eine Armee, die das Zielgebiet verteidigt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1365,11 +1313,10 @@ Erstellt eine Armee, die das Zielgebiet verteidigt.
 
 
 ### Reward_AI_Aggressiveness (_PlayerID, _Aggressiveness)
-
 Stellt den Aggressivitätswert des KI-Spielers nachträglich ein.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1380,7 +1327,6 @@ Stellt den Aggressivitätswert des KI-Spielers nachträglich ein.
 
 
 ### Reward_AI_SetEnemy (_PlayerID, _EnemyPlayerID)
-
 Stellt den Feind des Skirmish-KI ein.
 
  Der Skirmish-KI (maximale Aggressivität) kann nur einen Spieler als Feind
@@ -1388,7 +1334,7 @@ Stellt den Feind des Skirmish-KI ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1399,7 +1345,6 @@ Stellt den Feind des Skirmish-KI ein.
 
 
 ### Reward_ReplaceEntity (_Entity, _Type, _Owner)
-
 Ein Entity wird durch ein neues anderen Typs ersetzt.
 
  Das neue Entity übernimmt Skriptname, Besitzer und Ausrichtung des
@@ -1407,7 +1352,7 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1419,7 +1364,6 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 
 ### Reward_SetResourceAmount (_ScriptName, _Amount)
-
 Setzt die Menge von Rohstoffen in einer Mine.
 
  <b>Achtung:</b> Im Reich des Ostens darf die Mine nicht eingestürzt sein!
@@ -1427,7 +1371,7 @@ Setzt die Menge von Rohstoffen in einer Mine.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1438,13 +1382,12 @@ Setzt die Menge von Rohstoffen in einer Mine.
 
 
 ### Reward_Resources (_Type, _Amount)
-
 Fügt dem Lagerhaus des Auftragnehmers eine Menge an Rohstoffen hinzu.  Die
  Rohstoffe werden direkt ins Lagerhaus bzw. die Schatzkammer gelegt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1455,7 +1398,6 @@ Fügt dem Lagerhaus des Auftragnehmers eine Menge an Rohstoffen hinzu.  Die
 
 
 ### Reward_SendCart (_ScriptName, _Owner, _Type, _Good, _Amount, _OtherPlayer, _NoReservation, _Replace)
-
 Entsendet einen Karren zum angegebenen Spieler.
 
  Wenn der Spawnpoint ein Gebäude ist, wird der Wagen am Eingang erstellt.
@@ -1464,7 +1406,7 @@ Entsendet einen Karren zum angegebenen Spieler.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1481,7 +1423,6 @@ Entsendet einen Karren zum angegebenen Spieler.
 
 
 ### Reward_Units (_Type, _Amount)
-
 Gibt dem Auftragnehmer eine Menge an Einheiten.
 
  Die Einheiten erscheinen an der Burg. Hat der Spieler keine Burg, dann
@@ -1489,7 +1430,7 @@ Gibt dem Auftragnehmer eine Menge an Einheiten.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1500,11 +1441,10 @@ Gibt dem Auftragnehmer eine Menge an Einheiten.
 
 
 ### Reward_QuestRestart (_QuestName)
-
 Startet einen Quest neu.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1514,11 +1454,10 @@ Startet einen Quest neu.
 
 
 ### Reward_QuestFailure (_QuestName)
-
 Lässt einen Quest fehlschlagen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1528,11 +1467,10 @@ Lässt einen Quest fehlschlagen.
 
 
 ### Reward_QuestSuccess (_QuestName)
-
 Wertet einen Quest als erfolgreich.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1542,11 +1480,10 @@ Wertet einen Quest als erfolgreich.
 
 
 ### Reward_QuestActivate (_QuestName)
-
 Triggert einen Quest.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1556,11 +1493,10 @@ Triggert einen Quest.
 
 
 ### Reward_QuestInterrupt (_QuestName)
-
 Unterbricht einen Quest.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1570,11 +1506,10 @@ Unterbricht einen Quest.
 
 
 ### Reward_QuestForceInterrupt (_QuestName, _EndetQuests)
-
 Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1585,7 +1520,6 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 ### Reward_CustomVariables (_Name, _Operator, _Value)
-
 Ändert den Wert einer benutzerdefinierten Variable.
 
  Benutzerdefinierte Variablen können ausschließlich Zahlen sein. Nutze
@@ -1604,7 +1538,7 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1616,7 +1550,6 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 ### Reward_MapScriptFunction (_FunctionName)
-
 Führt eine Funktion im Skript als Reward aus.
 
  Wird ein Funktionsname als String übergeben, wird die Funktion mit den
@@ -1631,7 +1564,7 @@ Führt eine Funktion im Skript als Reward aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1641,11 +1574,10 @@ Führt eine Funktion im Skript als Reward aus.
 
 
 ### Reward_Technology (_PlayerID, _Lock, _Technology)
-
 Erlaubt oder verbietet einem Spieler ein Recht.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1657,7 +1589,6 @@ Erlaubt oder verbietet einem Spieler ein Recht.
 
 
 ### Reward_PrestigePoints (_Amount)
-
 Gibt dem Auftragnehmer eine Anzahl an Prestigepunkten.
 
  Prestige hat i.d.R. keine Funktion und wird nur als Zusatzpunkte in der
@@ -1665,7 +1596,7 @@ Gibt dem Auftragnehmer eine Anzahl an Prestigepunkten.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1675,11 +1606,10 @@ Gibt dem Auftragnehmer eine Anzahl an Prestigepunkten.
 
 
 ### Reward_AI_MountOutpost (_ScriptName, _Type)
-
 Besetzt einen Außenposten mit Soldaten.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1690,11 +1620,10 @@ Besetzt einen Außenposten mit Soldaten.
 
 
 ### Reward_QuestRestartForceActive (_QuestName)
-
 Startet einen Quest neu und lößt ihn sofort aus.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1704,7 +1633,6 @@ Startet einen Quest neu und lößt ihn sofort aus.
 
 
 ### Reward_UpgradeBuilding (_ScriptName)
-
 Baut das angegebene Gabäude um eine Stufe aus.  Das Gebäude wird durch einen
  Arbeiter um eine Stufe erweitert. Der Arbeiter muss zuerst aus dem Lagerhaus
  kommen und sich zum Gebäude bewegen.
@@ -1714,7 +1642,7 @@ Baut das angegebene Gabäude um eine Stufe aus.  Das Gebäude wird durch einen
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1724,7 +1652,6 @@ Baut das angegebene Gabäude um eine Stufe aus.  Das Gebäude wird durch einen
 
 
 ### Reward_SetBuildingUpgradeLevel (_ScriptName, _Level)
-
 Setzt das Upgrade Level des angegebenen Gebäudes.
 
  Ein Geböude erhält sofort eine neue Stufe, ohne dass ein Arbeiter kommen
@@ -1732,7 +1659,7 @@ Setzt das Upgrade Level des angegebenen Gebäudes.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1743,11 +1670,10 @@ Setzt das Upgrade Level des angegebenen Gebäudes.
 
 
 ### Goal_ActivateObject (_ScriptName)
-
 Ein Interaktives Objekt muss benutzt werden.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1757,7 +1683,6 @@ Ein Interaktives Objekt muss benutzt werden.
 
 
 ### Goal_Deliver (_GoodType, _GoodAmount, _OtherTarget, _IgnoreCapture)
-
 Einem Spieler müssen Rohstoffe oder Waren gesendet werden.
 
  In der Regel wird zum Auftraggeber gesendet. Es ist aber möglich auch zu
@@ -1767,7 +1692,7 @@ Einem Spieler müssen Rohstoffe oder Waren gesendet werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1780,7 +1705,6 @@ Einem Spieler müssen Rohstoffe oder Waren gesendet werden.
 
 
 ### Goal_Diplomacy (_PlayerID, _Relation, _State)
-
 Es muss ein bestimmter Diplomatiestatus zu einer anderen Patei erreicht
  werden.  Der Status kann eine Verbesserung oder eine Verschlechterung zum
  aktuellen Status sein.
@@ -1791,7 +1715,7 @@ Es muss ein bestimmter Diplomatiestatus zu einer anderen Patei erreicht
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1803,7 +1727,6 @@ Es muss ein bestimmter Diplomatiestatus zu einer anderen Patei erreicht
 
 
 ### Goal_DiscoverPlayer (_PlayerID)
-
 Das Heimatterritorium des Spielers muss entdeckt werden.
 
  Das Heimatterritorium ist immer das, wo sich Burg oder Lagerhaus der
@@ -1811,7 +1734,7 @@ Das Heimatterritorium des Spielers muss entdeckt werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1821,7 +1744,6 @@ Das Heimatterritorium des Spielers muss entdeckt werden.
 
 
 ### Goal_DiscoverTerritory (_Territory)
-
 Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
 
  Wenn ein Spieler zuvor mit seinen Einheiten auf dem Territorium war, ist
@@ -1829,7 +1751,7 @@ Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1839,7 +1761,6 @@ Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
 
 
 ### Goal_DestroyPlayer (_PlayerID)
-
 Eine andere Partei muss besiegt werden.
 
  Die Partei gilt als besiegt, wenn ein Hauptgebäude (Burg, Kirche, Lager)
@@ -1851,7 +1772,7 @@ Eine andere Partei muss besiegt werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1861,7 +1782,6 @@ Eine andere Partei muss besiegt werden.
 
 
 ### Goal_StealInformation (_PlayerID)
-
 Es sollen Informationen aus der Burg gestohlen werden.
 
  Der Spieler muss einen Dieb entsenden um Informationen aus der Burg zu
@@ -1871,7 +1791,7 @@ Es sollen Informationen aus der Burg gestohlen werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1881,7 +1801,6 @@ Es sollen Informationen aus der Burg gestohlen werden.
 
 
 ### Goal_DestroyAllPlayerUnits (_PlayerID)
-
 Alle Einheiten des Spielers müssen zerstört werden.
 
  <b>Achtung</b>: Bei normalen Parteien, welche ein Dorf oder eine Stadt
@@ -1889,7 +1808,7 @@ Alle Einheiten des Spielers müssen zerstört werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1899,7 +1818,6 @@ Alle Einheiten des Spielers müssen zerstört werden.
 
 
 ### Goal_DestroyScriptEntity (_ScriptName)
-
 Ein benanntes Entity muss zerstört werden.
 
  Ein Entity gilt als zerstört, wenn es nicht mehr existiert oder während
@@ -1910,7 +1828,7 @@ Ein benanntes Entity muss zerstört werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1920,7 +1838,6 @@ Ein benanntes Entity muss zerstört werden.
 
 
 ### Goal_DestroyType (_EntityType, _Amount, _PlayerID)
-
 Eine Menge an Entities eines Typs müssen zerstört werden.
 
  <b>Achtung</b>: Wenn Raubtiere zerstört werden sollen, muss Spieler 0
@@ -1928,7 +1845,7 @@ Eine Menge an Entities eines Typs müssen zerstört werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1940,7 +1857,6 @@ Eine Menge an Entities eines Typs müssen zerstört werden.
 
 
 ### Goal_EntityDistance (_ScriptName1, _ScriptName2, _Relation, _Distance)
-
 Eine Entfernung zwischen zwei Entities muss erreicht werden.
 
  Je nach angegebener Relation muss die Entfernung unter- oder überschritten
@@ -1948,7 +1864,7 @@ Eine Entfernung zwischen zwei Entities muss erreicht werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1961,7 +1877,6 @@ Eine Entfernung zwischen zwei Entities muss erreicht werden.
 
 
 ### Goal_KnightDistance (_ScriptName, _Disctande)
-
 Der Primary Knight des angegebenen Spielers muss sich dem Ziel nähern.
 
  Die Distanz, die unterschritten werden muss, kann frei bestimmt werden.
@@ -1969,7 +1884,7 @@ Der Primary Knight des angegebenen Spielers muss sich dem Ziel nähern.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1980,7 +1895,6 @@ Der Primary Knight des angegebenen Spielers muss sich dem Ziel nähern.
 
 
 ### Goal_UnitsOnTerritory (_Territory, _PlayerID, _Category, _Relation, _Amount)
-
 Eine bestimmte Anzahl an Einheiten einer Kategorie muss sich auf dem
  Territorium befinden.
 
@@ -1990,7 +1904,7 @@ Eine bestimmte Anzahl an Einheiten einer Kategorie muss sich auf dem
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2004,7 +1918,6 @@ Eine bestimmte Anzahl an Einheiten einer Kategorie muss sich auf dem
 
 
 ### Goal_ActivateBuff (_PlayerID, _Buff)
-
 Der angegebene Spieler muss einen Buff aktivieren.
 
  <u>Buffs "Aufstieg eines Königreich"</u>
@@ -2029,7 +1942,7 @@ Der angegebene Spieler muss einen Buff aktivieren.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2040,11 +1953,10 @@ Der angegebene Spieler muss einen Buff aktivieren.
 
 
 ### Goal_BuildRoad (_Position1, _Position2, _OnlyRoads)
-
 Zwei Punkte auf der Spielwelt müssen mit einer Straße verbunden werden.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2056,7 +1968,6 @@ Zwei Punkte auf der Spielwelt müssen mit einer Straße verbunden werden.
 
 
 ### Goal_BuildWall (_PlayerID, _Position1, _Position2)
-
 Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
 
  Einschränken bedeutet, dass sich der angegebene Spieler nicht von Punkt A
@@ -2072,7 +1983,7 @@ Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2084,11 +1995,10 @@ Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
 
 
 ### Goal_Claim (_Territory)
-
 Ein bestimmtes Territorium muss vom Auftragnehmer eingenommen werden.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2098,13 +2008,12 @@ Ein bestimmtes Territorium muss vom Auftragnehmer eingenommen werden.
 
 
 ### Goal_ClaimXTerritories (_Amount)
-
 Der Auftragnehmer muss eine Menge an Territorien besitzen.
  Das Heimatterritorium des Spielers wird mitgezählt!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2114,7 +2023,6 @@ Der Auftragnehmer muss eine Menge an Territorien besitzen.
 
 
 ### Goal_Create (_Type, _Amount, _Territory)
-
 Der Auftragnehmer muss auf dem Territorium einen Entitytyp erstellen.
 
  Dieses Behavior eignet sich für Aufgaben vom Schlag "Baue X Getreidefarmen
@@ -2122,7 +2030,7 @@ Der Auftragnehmer muss auf dem Territorium einen Entitytyp erstellen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2134,11 +2042,10 @@ Der Auftragnehmer muss auf dem Territorium einen Entitytyp erstellen.
 
 
 ### Goal_Produce (_Type, _Amount)
-
 Der Auftragnehmer muss eine Menge von Rohstoffen produzieren.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2149,11 +2056,10 @@ Der Auftragnehmer muss eine Menge von Rohstoffen produzieren.
 
 
 ### Goal_GoodAmount (_Type, _Amount, _Relation)
-
 Der Spieler muss eine bestimmte Menge einer Ware erreichen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2165,7 +2071,6 @@ Der Spieler muss eine bestimmte Menge einer Ware erreichen.
 
 
 ### Goal_SatisfyNeed (_PlayerID, _Need)
-
 Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
 
  <u>Bedürfnisse</u>
@@ -2179,7 +2084,7 @@ Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2190,11 +2095,10 @@ Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
 
 
 ### Goal_SettlersNumber (_Amount, _PlayerID)
-
 Der angegebene Spieler muss eine Menge an Siedlern in der Stadt haben.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2205,11 +2109,10 @@ Der angegebene Spieler muss eine Menge an Siedlern in der Stadt haben.
 
 
 ### Goal_Spouses (_Amount)
-
 Der Auftragnehmer muss eine Menge von Ehefrauen in der Stadt haben.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2219,7 +2122,6 @@ Der Auftragnehmer muss eine Menge von Ehefrauen in der Stadt haben.
 
 
 ### Goal_SoldierCount (_PlayerID, _Relation, _Amount)
-
 Ein Spieler muss eine Menge an Soldaten haben.
 
  <u>Relationen</u>
@@ -2233,7 +2135,7 @@ Ein Spieler muss eine Menge an Soldaten haben.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2245,7 +2147,6 @@ Ein Spieler muss eine Menge an Soldaten haben.
 
 
 ### Goal_KnightTitle (_Title)
-
 Der Auftragnehmer muss wenigstens einen bestimmten Titel erreichen.
 
  Folgende Titel können verwendet werden:
@@ -2287,7 +2188,7 @@ Der Auftragnehmer muss wenigstens einen bestimmten Titel erreichen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2297,7 +2198,6 @@ Der Auftragnehmer muss wenigstens einen bestimmten Titel erreichen.
 
 
 ### Goal_Festivals (_PlayerID, _Amount)
-
 Der angegebene Spieler muss mindestens die Menge an Festen feiern.
 
  Ein Fest wird gewertet, sobald die Metfässer auf dem Markt erscheinen. Diese
@@ -2308,7 +2208,7 @@ Der angegebene Spieler muss mindestens die Menge an Festen feiern.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2319,11 +2219,10 @@ Der angegebene Spieler muss mindestens die Menge an Festen feiern.
 
 
 ### Goal_Capture (_ScriptName)
-
 Der Auftragnehmer muss eine Einheit gefangen nehmen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2333,12 +2232,11 @@ Der Auftragnehmer muss eine Einheit gefangen nehmen.
 
 
 ### Goal_CaptureType (_Typ, _Amount, _PlayerID)
-
 Der Auftragnehmer muss eine Menge von Einheiten eines Typs von einem
  Spieler gefangen nehmen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2350,7 +2248,6 @@ Der Auftragnehmer muss eine Menge von Einheiten eines Typs von einem
 
 
 ### Goal_Protect (_ScriptName)
-
 Der Auftragnehmer muss das angegebene Entity beschützen.
 
  Wird ein Wagen zerstört oder in das Lagerhaus / die Burg eines Feindes
@@ -2358,7 +2255,7 @@ Der Auftragnehmer muss das angegebene Entity beschützen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2368,14 +2265,13 @@ Der Auftragnehmer muss das angegebene Entity beschützen.
 
 
 ### Goal_Refill (_ScriptName)
-
 Der Auftragnehmer muss eine Mine mit einem Geologen wieder auffüllen.
 
  <b>Achtung</b>: Dieses Behavior ist nur in "Reich des Ostens" verfügbar.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2385,7 +2281,6 @@ Der Auftragnehmer muss eine Mine mit einem Geologen wieder auffüllen.
 
 
 ### Goal_ResourceAmount (_ScriptName, _Relation, _Amount)
-
 Eine bestimmte Menge an Rohstoffen in einer Mine muss erreicht werden.
 
  Dieses Behavior eignet sich besonders für den Einsatz als versteckter
@@ -2399,7 +2294,7 @@ Eine bestimmte Menge an Rohstoffen in einer Mine muss erreicht werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2411,7 +2306,6 @@ Eine bestimmte Menge an Rohstoffen in einer Mine muss erreicht werden.
 
 
 ### Goal_InstantFailure ()
-
 Der Quest schlägt sofort fehl.
 
 
@@ -2419,7 +2313,6 @@ Der Quest schlägt sofort fehl.
 
 
 ### Goal_InstantSuccess ()
-
 Der Quest wird sofort erfüllt.
 
 
@@ -2427,7 +2320,6 @@ Der Quest wird sofort erfüllt.
 
 
 ### Goal_NoChange ()
-
 Der Zustand des Quests ändert sich niemals  Wenn ein Zeitlimit auf dem Quest liegt, wird dieses Behavior nicht
  fehlschlagen sondern automatisch erfüllt.
 
@@ -2437,7 +2329,6 @@ Der Zustand des Quests ändert sich niemals  Wenn ein Zeitlimit auf dem Quest li
 
 
 ### Goal_MapScriptFunction (_FunctionName)
-
 Führt eine Funktion im Skript als Goal aus.
 
  Die Funktion muss entweder true, false oder nichts zurückgeben.
@@ -2453,7 +2344,7 @@ Führt eine Funktion im Skript als Goal aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2463,7 +2354,6 @@ Führt eine Funktion im Skript als Goal aus.
 
 
 ### Goal_CustomVariables (_Name, _Relation, _Value)
-
 Eine benutzerdefinierte Variable muss einen bestimmten Wert haben.
 
  Custom Variables können ausschließlich Zahlen enthalten. Bevor eine
@@ -2483,7 +2373,7 @@ Eine benutzerdefinierte Variable muss einen bestimmten Wert haben.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2495,7 +2385,6 @@ Eine benutzerdefinierte Variable muss einen bestimmten Wert haben.
 
 
 ### Goal_TributeDiplomacy (_GoldAmount, _Periode, _Time, _StartMsg, _SuccessMsg, _FailureMsg, _Restart)
-
 Der Spieler kann durch regelmäßiges Begleichen eines Tributes bessere
  Diplomatie zu einem Spieler erreichen.
 
@@ -2507,7 +2396,7 @@ Der Spieler kann durch regelmäßiges Begleichen eines Tributes bessere
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2523,7 +2412,6 @@ Der Spieler kann durch regelmäßiges Begleichen eines Tributes bessere
 
 
 ### Goal_TributeClaim (_Territory, _PlayerID, _Cost, _Periode, _Time, _StartMsg, _SuccessMsg, _FailMsg, _HowOften, _OtherOwner, _Abort)
-
 Erlaubt es dem Spieler ein Territorium zu "mieten".
 
  Zerstört der Spieler den Außenposten, schlägt der Quest fehl und das
@@ -2538,7 +2426,7 @@ Erlaubt es dem Spieler ein Territorium zu "mieten".
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2558,11 +2446,10 @@ Erlaubt es dem Spieler ein Territorium zu "mieten".
 
 
 ### Reprisal_ObjectDeactivate (_ScriptName)
-
 Deaktiviert ein interaktives Objekt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2572,7 +2459,6 @@ Deaktiviert ein interaktives Objekt.
 
 
 ### Reprisal_ObjectActivate (_ScriptName, _State)
-
 Aktiviert ein interaktives Objekt.
 
  Der Status bestimmt, wie das Objekt aktiviert wird.
@@ -2584,7 +2470,7 @@ Aktiviert ein interaktives Objekt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2595,7 +2481,6 @@ Aktiviert ein interaktives Objekt.
 
 
 ### Reprisal_DiplomacyDecrease ()
-
 Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
  um eine Stufe.
 
@@ -2604,11 +2489,10 @@ Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
 
 
 ### Reprisal_Diplomacy (_Party1, _Party2, _State)
-
 Änder den Diplomatiestatus zwischen zwei Spielern.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2620,7 +2504,6 @@ Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
 
 
 ### Reprisal_DestroyEntity (_ScriptName)
-
 Ein benanntes Entity wird entfernt.
 
  <b>Hinweis</b>: Das Entity wird durch ein XD_ScriptEntity ersetzt. Es
@@ -2628,7 +2511,7 @@ Ein benanntes Entity wird entfernt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2638,11 +2521,10 @@ Ein benanntes Entity wird entfernt.
 
 
 ### Reprisal_DestroyEffect (_EffectName)
-
 Zerstört einen über ein Behavior erzeugten Effekt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2652,7 +2534,6 @@ Zerstört einen über ein Behavior erzeugten Effekt.
 
 
 ### Reprisal_Defeat ()
-
 Der Spieler verliert das Spiel.
 
 
@@ -2660,7 +2541,6 @@ Der Spieler verliert das Spiel.
 
 
 ### Reprisal_FakeDefeat ()
-
 Zeigt die Niederlagedekoration am Quest an.
 
  Es handelt sich dabei um reine Optik! Der Spieler wird nicht verlieren.
@@ -2671,7 +2551,6 @@ Zeigt die Niederlagedekoration am Quest an.
 
 
 ### Reprisal_ReplaceEntity (_Entity, _Type, _Owner)
-
 Ein Entity wird durch ein neues anderen Typs ersetzt.
 
  Das neue Entity übernimmt Skriptname, Besitzer  und Ausrichtung des
@@ -2679,7 +2558,7 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2691,11 +2570,10 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 
 ### Reprisal_QuestRestart (_QuestName)
-
 Startet einen Quest neu.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2705,11 +2583,10 @@ Startet einen Quest neu.
 
 
 ### Reprisal_QuestFailure (_QuestName)
-
 Lässt einen Quest fehlschlagen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2719,11 +2596,10 @@ Lässt einen Quest fehlschlagen.
 
 
 ### Reprisal_QuestSuccess (_QuestName)
-
 Wertet einen Quest als erfolgreich.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2733,11 +2609,10 @@ Wertet einen Quest als erfolgreich.
 
 
 ### Reprisal_QuestActivate (_QuestName)
-
 Triggert einen Quest.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2747,11 +2622,10 @@ Triggert einen Quest.
 
 
 ### Reprisal_QuestInterrupt (_QuestName)
-
 Unterbricht einen Quest.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2761,11 +2635,10 @@ Unterbricht einen Quest.
 
 
 ### Reprisal_QuestForceInterrupt (_QuestName, _EndetQuests)
-
 Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2776,7 +2649,6 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 ### Reprisal_CustomVariables (_Name, _Operator, _Value)
-
 Ändert den Wert einer benutzerdefinierten Variable.
 
  Benutzerdefinierte Variablen können ausschließlich Zahlen sein. Nutze
@@ -2795,7 +2667,7 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2807,7 +2679,6 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 ### Reprisal_MapScriptFunction (_Function)
-
 Führt eine Funktion im Skript als Reprisal aus.
 
  Wird ein Funktionsname als String übergeben, wird die Funktion mit den
@@ -2822,7 +2693,7 @@ Führt eine Funktion im Skript als Reprisal aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2832,11 +2703,10 @@ Führt eine Funktion im Skript als Reprisal aus.
 
 
 ### Reprisal_Technology (_PlayerID, _Lock, _Technology)
-
 Erlaubt oder verbietet einem Spieler ein Recht.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2848,11 +2718,10 @@ Erlaubt oder verbietet einem Spieler ein Recht.
 
 
 ### Reprisal_Technology (_PlayerID, _Lock, _Technology)
-
 Erlaubt oder verbietet einem Spieler ein Recht.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2864,14 +2733,13 @@ Erlaubt oder verbietet einem Spieler ein Recht.
 
 
 ### Trigger_PlayerDiscovered (_PlayerID)
-
 Starte den Quest, wenn ein anderer Spieler entdeckt wurde.
 
  Ein Spieler ist dann entdeckt, wenn sein Heimatterritorium aufgedeckt wird.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2881,12 +2749,11 @@ Starte den Quest, wenn ein anderer Spieler entdeckt wurde.
 
 
 ### Trigger_OnDiplomacy (_PlayerID, _State)
-
 Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
  der geforderte Diplomatiestatus herrscht.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2897,11 +2764,10 @@ Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
 
 
 ### Trigger_OnNeedUnsatisfied (_PlayerID, _Need, _Amount)
-
 Starte den Quest, sobald ein Bedürfnis nicht erfüllt wird.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2913,11 +2779,10 @@ Starte den Quest, sobald ein Bedürfnis nicht erfüllt wird.
 
 
 ### Trigger_OnResourceDepleted (_ScriptName)
-
 Startet den Quest, wenn die angegebene Mine erschöpft ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2927,12 +2792,11 @@ Startet den Quest, wenn die angegebene Mine erschöpft ist.
 
 
 ### Trigger_OnAmountOfGoods (_PlayerID, _Type, _Amount)
-
 Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
  im Lagerhaus hat.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2944,11 +2808,10 @@ Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
 
 
 ### Trigger_OnQuestActive (_QuestName, _Time)
-
 Startet den Quest, sobald ein anderer aktiv ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2960,11 +2823,10 @@ Startet den Quest, sobald ein anderer aktiv ist.
 
 
 ### Trigger_OnQuestFailure (_QuestName, _Time)
-
 Startet einen Quest, sobald ein anderer fehlschlägt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2976,11 +2838,10 @@ Startet einen Quest, sobald ein anderer fehlschlägt.
 
 
 ### Trigger_OnQuestNotTriggered (_QuestName)
-
 Startet einen Quest, wenn ein anderer noch nicht ausgelöst wurde.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2991,11 +2852,10 @@ Startet einen Quest, wenn ein anderer noch nicht ausgelöst wurde.
 
 
 ### Trigger_OnQuestInterrupted (_QuestName, _Time)
-
 Startet den Quest, sobald ein anderer unterbrochen wurde.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3007,7 +2867,6 @@ Startet den Quest, sobald ein anderer unterbrochen wurde.
 
 
 ### Trigger_OnQuestOver (_QuestName, _Time)
-
 Startet den Quest, sobald ein anderer bendet wurde.
 
  Dabei ist das Resultat egal. Der Quest kann entweder erfolgreich beendet
@@ -3015,7 +2874,7 @@ Startet den Quest, sobald ein anderer bendet wurde.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3027,11 +2886,10 @@ Startet den Quest, sobald ein anderer bendet wurde.
 
 
 ### Trigger_OnQuestSuccess (_QuestName, _Time)
-
 Startet den Quest, sobald ein anderer Quest erfolgreich abgeschlossen wurde.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3043,7 +2901,6 @@ Startet den Quest, sobald ein anderer Quest erfolgreich abgeschlossen wurde.
 
 
 ### Trigger_CustomVariables (_Name, _Relation, _Value)
-
 Startet den Quest, wenn eine benutzerdefinierte Variable einen bestimmten
  Wert angenommen hat.
 
@@ -3054,7 +2911,7 @@ Startet den Quest, wenn eine benutzerdefinierte Variable einen bestimmten
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3066,7 +2923,6 @@ Startet den Quest, wenn eine benutzerdefinierte Variable einen bestimmten
 
 
 ### Trigger_AlwaysActive ()
-
 Startet den Quest sofort.
 
 
@@ -3074,11 +2930,10 @@ Startet den Quest sofort.
 
 
 ### Trigger_OnMonth (_Month)
-
 Startet den Quest im angegebenen Monat.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3088,7 +2943,6 @@ Startet den Quest im angegebenen Monat.
 
 
 ### Trigger_OnMonsoon ()
-
 Startet den Quest sobald der Monsunregen einsetzt.
 
  <b>Achtung:</b> Dieses Behavior ist nur für Reich des Ostens verfügbar.
@@ -3099,14 +2953,13 @@ Startet den Quest sobald der Monsunregen einsetzt.
 
 
 ### Trigger_Time (_Time)
-
 Startet den Quest sobald der Timer abgelaufen ist.
 
  Der Timer zählt immer vom Start der Map an.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3116,7 +2969,6 @@ Startet den Quest sobald der Timer abgelaufen ist.
 
 
 ### Trigger_OnWaterFreezes ()
-
 Startet den Quest sobald das Wasser gefriert.
 
 
@@ -3124,7 +2976,6 @@ Startet den Quest sobald das Wasser gefriert.
 
 
 ### Trigger_NeverTriggered ()
-
 Startet den Quest niemals.
 
  Quests, für die dieser Trigger gesetzt ist, müssen durch einen anderen
@@ -3136,11 +2987,10 @@ Startet den Quest niemals.
 
 
 ### Trigger_OnAtLeastOneQuestFailure (_QuestName1, _QuestName2)
-
 Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3151,11 +3001,10 @@ Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
 
 
 ### Trigger_OnAtLeastOneQuestSuccess (_QuestName1, _QuestName2)
-
 Startet den Quest, sobald wenigstens einer von zwei Quests erfolgreich ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3166,11 +3015,10 @@ Startet den Quest, sobald wenigstens einer von zwei Quests erfolgreich ist.
 
 
 ### Trigger_OnAtLeastXOfYQuestsSuccess (_MinAmount, _QuestAmount, _Quest1, _Quest2, _Quest3, _Quest4, _Quest5)
-
 Startet den Quest, sobald mindestens X von Y Quests erfolgreich sind.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3186,7 +3034,6 @@ Startet den Quest, sobald mindestens X von Y Quests erfolgreich sind.
 
 
 ### Trigger_MapScriptFunction (_FunctionName)
-
 Führt eine Funktion im Skript als Trigger aus.
 
  Die Funktion muss entweder true or false zurückgeben.
@@ -3196,7 +3043,7 @@ Führt eine Funktion im Skript als Trigger aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3206,7 +3053,6 @@ Führt eine Funktion im Skript als Trigger aus.
 
 
 ### Trigger_OnEffectDestroyed (_EffectName)
-
 Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
 
  <b>Achtung</b>: Das Behavior kann nur auf Effekte angewand werden, die
@@ -3214,7 +3060,7 @@ Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3224,7 +3070,6 @@ Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
 
 
 ### API.SetLogLevel (_ScreenLogLevel, _FileLogLevel)
-
 Setzt, ab wann Log-Nachrichten geschrieben werden.
 
  Es wird zwischen der Ausgabe am Bildschirm und dem Wegschreiben ins Log
@@ -3263,7 +3108,7 @@ Setzt, ab wann Log-Nachrichten geschrieben werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3284,7 +3129,6 @@ Setzt, ab wann Log-Nachrichten geschrieben werden.
 
 
 ### API.ActivateDebugMode (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
-
 Aktiviert oder deaktiviert Optionen des Debug Mode.
 
  <b>Hinweis:</b> Du kannst alle Optionen unbegrenzt oft beliebig ein-
@@ -3304,7 +3148,7 @@ Aktiviert oder deaktiviert Optionen des Debug Mode.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3317,7 +3161,6 @@ Aktiviert oder deaktiviert Optionen des Debug Mode.
 
 
 ### API.GetGameVersion ()
-
 Gibt die Version des Spiels zurück.
 
  <b>Hinweis</b>: Unter der Version wird verstanden, ob das Originalspiel
@@ -3347,7 +3190,6 @@ Gibt die Version des Spiels zurück.
 
 
 ### API.GetGameVariant ()
-
 Gibt die Variante des Spiels zurück.
 
  <b>Hinweis</b>: Unter der Variante wird verstanden, ob das unveränderte
@@ -3375,7 +3217,6 @@ Gibt die Variante des Spiels zurück.
 
 
 ### API.GetScriptEnvironment ()
-
 Gibt die Skriptumgebung zurück.
 
  <b>Hinweis</b>: Unter dem Environment wird verstanden, ob es sich um das
@@ -3403,7 +3244,6 @@ Gibt die Skriptumgebung zurück.
 
 
 ### API.IsHistoryEditionNetworkGame ()
-
 Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
  ist.
 
@@ -3423,13 +3263,12 @@ Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
 
 
 ### API.SendCart (_Position, _PlayerID, _GoodType, _Amount, _CartOverlay, _IgnoreReservation, _Overtake)
-
 Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
  Gebäude, wird immer die Position des Eingangs genommen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3462,13 +3301,12 @@ Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
 
 
 ### API.CreateEntityName (_EntityID)
-
 Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
  Hat das Entity einen Namen, bleibt dieser unverändert und wird
  zurückgegeben.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3484,7 +3322,6 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
 
 
 ### API.RealTimeGetSecondsPassedSinceGameStart ()
-
 Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
 
 
@@ -3508,7 +3345,6 @@ Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
 
 
 ### API.StartJobByEventType (_EventType, _Function, ...)
-
 Erzeugt einen neuen Event-Job.
 
  <b>Hinweis</b>: Nur wenn ein Event Job mit dieser Funktion gestartet wird,
@@ -3522,7 +3358,7 @@ Erzeugt einen neuen Event-Job.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3553,7 +3389,6 @@ Erzeugt einen neuen Event-Job.
 
 
 ### API.StartJob (_Function, ...)
-
 Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
  die Funktion übergeben.
 
@@ -3561,7 +3396,7 @@ Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3597,7 +3432,6 @@ Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
 
 
 ### API.StartHiResJob (_Function, ...)
-
 Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
  Sekunde in der Spielzeit. Die weiteren Argumente werden an die Funktion
  übergeben.
@@ -3606,7 +3440,7 @@ Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3633,11 +3467,10 @@ Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
 
 
 ### API.EndJob (_JobID)
-
 Beendet den Job mit der übergebenen ID endgültig.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3657,11 +3490,10 @@ Beendet den Job mit der übergebenen ID endgültig.
 
 
 ### API.JobIsRunning (_JobID)
-
 Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3689,11 +3521,10 @@ Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
 
 
 ### API.ResumeJob (_JobID)
-
 Aktiviert einen pausierten Job.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3713,11 +3544,10 @@ Aktiviert einen pausierten Job.
 
 
 ### API.YieldJob (_JobID)
-
 Pausiert einen aktivien Job.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3737,7 +3567,6 @@ Pausiert einen aktivien Job.
 
 
 ### API.StartDelay (_Waittime, _Function, ...)
-
 Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 
  Die Funktion kann als Referenz, Inline oder als String übergeben werden.
@@ -3747,7 +3576,7 @@ Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3780,7 +3609,6 @@ Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 
 
 ### API.StartHiResDelay (_Waittime, _Function, ...)
-
 Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
 
  Die Funktion kann als Referenz, Inline oder als String übergeben werden.
@@ -3790,7 +3618,7 @@ Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3823,7 +3651,6 @@ Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
 
 
 ### API.StartRealTimeDelay (_Waittime, _Function, ...)
-
 Wartet die angebene Zeit in realen Sekunden und führt anschließend die
  Funktion aus.
 
@@ -3834,7 +3661,7 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend die
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3867,7 +3694,6 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend die
 
 
 ### ParameterType
-
 Stellt wichtige Kernfunktionen bereit.
 
  <h5>Behobene Fehler</h5>
@@ -4249,11 +4075,10 @@ Stellt wichtige Kernfunktionen bereit.
 
 
 ### QSB.Environment
-
 Konstanten der Script Environments
 
 
-**Fields:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4264,11 +4089,10 @@ Konstanten der Script Environments
 
 
 ### QSB.GameVersion
-
 Konstanten der Spielversionen
 
 
-**Fields:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4279,11 +4103,10 @@ Konstanten der Spielversionen
 
 
 ### QSB.GameVariant
-
 Konstanten der Spielvarianten
 
 
-**Fields:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4294,7 +4117,6 @@ Konstanten der Spielvarianten
 
 
 ### API.GetPlayerSlotID (_PlayerID)
-
 Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
  Slot okkupiert oder ist nicht menschlich, wird -1 zurückgegeben.
 
@@ -4303,7 +4125,7 @@ Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4320,7 +4142,6 @@ Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
 
 
 ### API.GetSlotPlayerID (_SlotID)
-
 Gibt den Spieler zurück, welcher den Slot okkupiert.  Hat der Slot keinen
  Spieler oder ist der Spieler nicht menschlich, wird -1 zurückgegeben.
 
@@ -4329,7 +4150,7 @@ Gibt den Spieler zurück, welcher den Slot okkupiert.  Hat der Slot keinen
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4346,7 +4167,6 @@ Gibt den Spieler zurück, welcher den Slot okkupiert.  Hat der Slot keinen
 
 
 ### API.GetActivePlayers ()
-
 Gibt eine Liste aller Spieler im Spiel zurück.
 
  <h5>Multiplayer</h5>
@@ -4364,7 +4184,6 @@ Gibt eine Liste aller Spieler im Spiel zurück.
 
 
 ### API.GetDelayedPlayers ()
-
 Gibt alle Spieler zurück, auf die gerade gewartet wird.
 
  <h5>Multiplayer</h5>
@@ -4382,7 +4201,6 @@ Gibt alle Spieler zurück, auf die gerade gewartet wird.
 
 
 ### API.IsMultiplayerLoaded ()
-
 Gibt zurück, ob die Sitzung geladen wurde.
 
  <h5>Multiplayer</h5>
@@ -4400,7 +4218,6 @@ Gibt zurück, ob die Sitzung geladen wurde.
 
 
 ### API.ReplaceEntity (_Entity, _Type, _NewOwner)
-
 Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
  Rotation, Position und Besitzer werden übernommen.
 
@@ -4412,7 +4229,7 @@ Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4440,11 +4257,10 @@ Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
 
 
 ### API.SetEntityVulnerableFlag (_Entity, _Flag)
-
 Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4455,7 +4271,6 @@ Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
 
 
 ### API.GetEntityHealth (_Entity)
-
 Gibt die relative Gesundheit des Entity zurück.
 
  <b>Hinweis</b>: Der Wert wird als Prozentwert zurückgegeben. Das bedeutet,
@@ -4463,7 +4278,7 @@ Gibt die relative Gesundheit des Entity zurück.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4479,13 +4294,12 @@ Gibt die relative Gesundheit des Entity zurück.
 
 
 ### API.ChangeEntityHealth (_Entity, _Health, _Relative)
-
 Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
  maximalen Gesundheit geändert werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4497,12 +4311,11 @@ Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
 
 
 ### API.SetResourceAmount (_Entity, _StartAmount, _RefillAmount)
-
 Setzt die Menge an Rohstoffen und die durchschnittliche Auffüllmenge
  in einer Mine.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4524,7 +4337,6 @@ Setzt die Menge an Rohstoffen und die durchschnittliche Auffüllmenge
 
 
 ### API.GetRandomSettlerType ()
-
 Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
  Es werden nur Stadtsiedler zurückgegeben. Sie können männlich oder
  weiblich sein.
@@ -4541,7 +4353,6 @@ Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
 
 
 ### API.GetRandomMaleSettlerType ()
-
 Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
  werden nur Stadtsiedler zurückgegeben.
 
@@ -4557,7 +4368,6 @@ Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
 
 
 ### API.GetRandomFemaleSettlerType ()
-
 Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
  werden nur Stadtsiedler zurückgegeben.
 
@@ -4573,11 +4383,10 @@ Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
 
 
 ### API.GetGroupLeader (_Entity)
-
 Gibt den Leader des Soldaten zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4593,11 +4402,10 @@ Gibt den Leader des Soldaten zurück.
 
 
 ### API.GroupHeal (_Entity, _Amount)
-
 Heilt das Entity um die angegebene Menge an Gesundheit.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4608,14 +4416,13 @@ Heilt das Entity um die angegebene Menge an Gesundheit.
 
 
 ### API.GroupHurt (_Entity, _Damage, _Attacker)
-
 Verwundet ein Entity oder ein Battallion um die angegebene
  Menge an Schaden.  Bei einem Battalion wird der Schaden solange
  auf Soldaten aufgeteilt, bis er komplett verrechnet wurde.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4627,11 +4434,10 @@ Verwundet ein Entity oder ein Battallion um die angegebene
 
 
 ### API.InteractiveObjectActivate (_ScriptName, _State)
-
 Aktiviert ein Interaktives Objekt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4642,11 +4448,10 @@ Aktiviert ein Interaktives Objekt.
 
 
 ### API.InteractiveObjectDeactivate (_ScriptName)
-
 Deaktiviert ein interaktives Objekt.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4656,11 +4461,10 @@ Deaktiviert ein interaktives Objekt.
 
 
 ### API.GetClosestToTarget (_Target, _List)
-
 Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4687,14 +4491,13 @@ Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
 
 
 ### API.GetPosition (_Entity)
-
 Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
  IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
  Tabelle mit XYZ = 0 zurückgegeben.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4720,11 +4523,10 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 ### API.SetPosition (_Entity, _Target)
-
 Setzt ein Entity auf eine neue Position
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4745,7 +4547,6 @@ Setzt ein Entity auf eine neue Position
 
 
 ### API.IsValidPosition (_Pos)
-
 Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
  Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
@@ -4754,7 +4555,7 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4770,7 +4571,6 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 ### API.GetDistance (_Pos1, _Pos2)
-
 Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
  Skriptnamen oder Positionstables angegeben werden.
 
@@ -4778,7 +4578,7 @@ Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4805,11 +4605,10 @@ Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
 
 
 ### API.LookAt (_Entity, _Target, _Offset)
-
 Rotiert ein Entity, sodass es zum Ziel schaut.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4831,13 +4630,12 @@ Rotiert ein Entity, sodass es zum Ziel schaut.
 
 
 ### API.GetAngleBetween (_Pos1, _Pos2)
-
 Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
  Skriptnamen oder Positionstables angegeben werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4864,11 +4662,10 @@ Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
 
 
 ### API.GetGeometricFocus (...)
-
 Bestimmt die Durchschnittsposition mehrerer Entities.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4894,12 +4691,11 @@ Bestimmt die Durchschnittsposition mehrerer Entities.
 
 
 ### API.GetLinePosition (_Pos1, _Pos2, _Percentage)
-
 Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
  zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4927,11 +4723,10 @@ Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
 
 
 ### API.GetLinePositions (_Pos1, _Pos2, _Periode)
-
 Gib Positionen im gleichen Abstand auf der Linie zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4959,11 +4754,10 @@ Gib Positionen im gleichen Abstand auf der Linie zurück.
 
 
 ### API.GetCirclePosition (_Target, _Distance, _Angle)
-
 Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4991,11 +4785,10 @@ Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
 
 
 ### API.GetCirclePositions (_Target, _Distance, _Periode, _Offset)
-
 Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5024,13 +4817,12 @@ Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
 
 
 ### API.GetQuestID (_Name)
-
 Gibt die ID des Quests mit dem angegebenen Namen zurück.  Existiert der
  Quest nicht, wird nil zurückgegeben.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5046,13 +4838,12 @@ Gibt die ID des Quests mit dem angegebenen Namen zurück.  Existiert der
 
 
 ### API.IsValidQuest (_QuestID)
-
 Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
  angegeben wird dessen Quest-ID ermittelt und geprüft.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5068,11 +4859,10 @@ Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
 
 
 ### API.IsValidQuestName (_Name)
-
 Prüft den angegebenen Questnamen auf verbotene Zeichen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5088,14 +4878,13 @@ Prüft den angegebenen Questnamen auf verbotene Zeichen.
 
 
 ### API.FailQuest (_QuestName, _NoMessage)
-
 Lässt den Quest fehlschlagen.
 
  Der Status wird auf Over und das Resultat auf Failure gesetzt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5106,7 +4895,6 @@ Lässt den Quest fehlschlagen.
 
 
 ### API.RestartQuest (_QuestName, _NoMessage)
-
 Startet den Quest neu.
 
  Der Quest muss beendet sein um ihn wieder neu zu starten. Wird ein Quest
@@ -5115,7 +4903,7 @@ Startet den Quest neu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5126,14 +4914,13 @@ Startet den Quest neu.
 
 
 ### API.StartQuest (_QuestName, _NoMessage)
-
 Startet den Quest sofort, sofern er existiert.
 
  Dabei ist es unerheblich, ob die Bedingungen zum Start erfüllt sind.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5144,7 +4931,6 @@ Startet den Quest sofort, sofern er existiert.
 
 
 ### API.StopQuest (_QuestName, _NoMessage)
-
 Unterbricht den Quest.
 
  Der Status wird auf Over und das Resultat auf Interrupt gesetzt. Sind Marker
@@ -5152,7 +4938,7 @@ Unterbricht den Quest.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5163,14 +4949,13 @@ Unterbricht den Quest.
 
 
 ### API.WinQuest (_QuestName, _NoMessage)
-
 Gewinnt den Quest.
 
  Der Status wird auf Over und das Resultat auf Success gesetzt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

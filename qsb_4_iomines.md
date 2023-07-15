@@ -10,9 +10,7 @@ Stellt Minen bereit, die wie Ruinen aktiviert werden können.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_2_Objects.QSB_2_Objects.html">(2) Interaktive Objekte</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -23,7 +21,6 @@ Events, auf die reagiert werden kann.
 
 
 ### API.CreateIOIronMine (_Data)
-
 Erstelle eine verschüttete Eisenmine.
 
  Werden keine Materialkosten bestimmt, benötigt der Bau der Mine 500 Gold und
@@ -93,7 +90,7 @@ Erstelle eine verschüttete Eisenmine.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -143,7 +140,6 @@ Erstelle eine verschüttete Eisenmine.
 
 
 ### API.CreateIOStoneMine (_Data)
-
 Erstelle eine verschüttete Steinmine.
 
  Werden keine Materialkosten bestimmt, benötigt der Bau der Mine 500 Gold und
@@ -214,7 +210,7 @@ Erstelle eine verschüttete Steinmine.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

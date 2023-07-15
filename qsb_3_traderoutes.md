@@ -27,9 +27,7 @@ Ermöglicht einen KI-Spieler als Hafen einzurichten.
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.QSB_1_Trade.QSB_1_Trade.html">(1) Handelserweiterung</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -43,7 +41,6 @@ Events, auf die reagiert werden kann.
 
 
 ### API.AddTradeRoute (_PlayerID, _Route)
-
 Fügt eine Handelsroute zu einem Hafen hinzu.
 
  Für jede Handelsroute eines Hafens erscheint ein Handelsschiff, das den Hafen
@@ -95,7 +92,7 @@ Fügt eine Handelsroute zu einem Hafen hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -153,7 +150,6 @@ Fügt eine Handelsroute zu einem Hafen hinzu.
 
 
 ### API.ChangeTradeRouteGoods (_PlayerID, _RouteName, _RouteOffers)
-
 Andert das Warenangebot einer Handelsroute.
 
  Es können nur bestehende Handelsrouten geändert werden. Die Änderung wird
@@ -161,7 +157,7 @@ Andert das Warenangebot einer Handelsroute.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -207,7 +203,6 @@ Andert das Warenangebot einer Handelsroute.
 
 
 ### API.DisposeHarbor (_PlayerID)
-
 Entfernt den Schiffshändler vom Lagerhaus des Spielers.
 
  <b>Hinweis</b>: Die Routen werden sofort gelöscht. Schiffe, die sich mitten
@@ -217,7 +212,7 @@ Entfernt den Schiffshändler vom Lagerhaus des Spielers.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -237,14 +232,13 @@ Entfernt den Schiffshändler vom Lagerhaus des Spielers.
 
 
 ### API.InitHarbor (_PlayerID, ...)
-
 Fügt einen Schiffshändler im Lagerhaus des Spielers hinzu.
 
  Optional kann eine Liste von Handelsrouten übergeben werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -275,7 +269,6 @@ Fügt einen Schiffshändler im Lagerhaus des Spielers hinzu.
 
 
 ### API.RemoveTradeRoute (_PlayerID, _RouteName)
-
 Löscht eine Handelsroute, wenn ihr Zyklus beendet ist.
 
  Der Befehl erzeugt einen Job, welcher auf das Ende des Zyklus wartet und
@@ -283,7 +276,7 @@ Löscht eine Handelsroute, wenn ihr Zyklus beendet ist.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

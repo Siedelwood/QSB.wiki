@@ -61,9 +61,7 @@ Aufträge können über das Skript erstellt werden.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_1_Requester.QSB_1_Requester.html">(1) Requester</a></li>
  </ul>
-
 ### QSB.SegmentResult
-
 Die Abschlussarten eines Quest Segment.
 
 | Name | Typ | Beschreibung |
@@ -76,7 +74,6 @@ Die Abschlussarten eines Quest Segment.
 
 
 ### API.CreateNestedQuest (_Data)
-
 Erstellt einen verschachtelten Auftrag.
 
  Verschachtelte Aufträge (Nested Quests) vereinfachen aufschreiben und
@@ -110,7 +107,7 @@ Erstellt einen verschachtelten Auftrag.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -187,7 +184,6 @@ Erstellt einen verschachtelten Auftrag.
 
 
 ### API.CreateQuest (_Data)
-
 Erstellt einen Quest.
 
  Ein Auftrag braucht immer wenigstens ein Goal und einen Trigger um ihn
@@ -213,7 +209,7 @@ Erstellt einen Quest.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

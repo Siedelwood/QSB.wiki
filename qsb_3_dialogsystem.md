@@ -14,9 +14,7 @@ Dialoge können verwendet werden, um Gespräche darzustellen.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -30,14 +28,13 @@ Events, auf die reagiert werden kann.
 
 
 ### API.AddDialogPages (_Dialog)
-
 Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
  sie an selbigen.  Diese Funktion muss vor dem Start eines Dialog aufgerufen
  werden um Seiten hinzuzufügen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -67,11 +64,10 @@ Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
 
 
 ### API.IsDialogActive (_PlayerID)
-
 Prüft ob für den Spieler gerade ein Dialog aktiv ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -87,7 +83,6 @@ Prüft ob für den Spieler gerade ein Dialog aktiv ist.
 
 
 ### API.StartDialog (_Dialog, _Name, _PlayerID)
-
 Startet einen Dialog.
 
  Die Funktion bekommt ein Table mit der Dialogdefinition, wenn sie
@@ -146,7 +141,7 @@ Startet einen Dialog.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -185,7 +180,6 @@ Startet einen Dialog.
 
 
 ### AP (_Page)
-
 Erstellt eine Seite für einen Dialog.
 
  <b>Achtung</b>: Diese Funktion wird von
@@ -316,7 +310,7 @@ Erstellt eine Seite für einen Dialog.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -398,7 +392,6 @@ Erstellt eine Seite für einen Dialog.
 
 
 ### ASP (_Name, _Sender, _Target, _Title, _Text, _DialogCamera, _Action)
-
 Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
  das Entity ein Siedler ist. Die Kamera schaut den Siedler an.
 
@@ -408,7 +401,7 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -443,14 +436,13 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
 
 
 ### Reprisal_Dialog (_Name, _Dialog)
-
 Ruft die Funktion auf und startet das enthaltene Dialog.
 
  Jedes Dialog braucht einen eindeutigen Namen!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -461,14 +453,13 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 
 
 ### Reward_Dialog (_Name, _Dialog)
-
 Ruft die Funktion auf und startet das enthaltene Dialog.
 
  Jedes Dialog braucht einen eindeutigen Namen!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -479,11 +470,10 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 
 
 ### Trigger_Dialog (_Name, _PlayerID, _Waittime)
-
 Prüft, ob ein Dialog beendet ist und startet dann den Quest.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

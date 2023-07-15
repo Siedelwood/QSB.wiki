@@ -12,9 +12,7 @@ Ermöglicht die Verwendung von echten Kameraflügen.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -29,14 +27,13 @@ Events, auf die reagiert werden kann.
 
 
 ### API.AddCutscenePages (_Cutscene)
-
 Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
  Funktion muss vor dem Start einer Cutscene aufgerufen werden, damit Seiten
  gebunden werden können.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -62,11 +59,10 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 
 
 ### API.IsCutsceneActive (_PlayerID)
-
 Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -82,7 +78,6 @@ Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
 
 
 ### API.StartCutscene (_Cutscene, _Name, _PlayerID)
-
 Startet eine Cutscene.
 
  Die Funktion bekommt ein Table mit der Definition der Cutscene, wenn sie
@@ -139,7 +134,7 @@ Startet eine Cutscene.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -174,7 +169,6 @@ Startet eine Cutscene.
 
 
 ### AP (_Data)
-
 Erzeugt einen neuen Flight für die Cutscene.
 
  <p>(→ Beispiel #1)</p>
@@ -255,7 +249,7 @@ Erzeugt einen neuen Flight für die Cutscene.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -284,14 +278,13 @@ Erzeugt einen neuen Flight für die Cutscene.
 
 
 ### Reprisal_Cutscene (_Name, _Cutscene)
-
 Ruft die Funktion auf und startet das enthaltene Cutscene.
 
  Jede Cutscene braucht einen eindeutigen Namen!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -302,14 +295,13 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 
 
 ### Reward_Cutscene (_Name, _Cutscene)
-
 Ruft die Funktion auf und startet das enthaltene Cutscene.
 
  Jede Cutscene braucht einen eindeutigen Namen!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -320,11 +312,10 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 
 
 ### Trigger_Cutscene (_Name, _PlayerID, _Waittime)
-
 Prüft, ob ein Cutscene beendet ist und startet dann den Quest.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

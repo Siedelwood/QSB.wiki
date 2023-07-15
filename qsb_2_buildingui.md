@@ -5,9 +5,7 @@ Ermöglicht es zusätzliche Buttons im Gebäudemenü platzieren.
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(0) Anzeigesteuerung</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -22,7 +20,6 @@ Events, auf die reagiert werden kann.
 
 
 ### API.AddBuildingButton (_Action, _Tooltip, _Update)
-
 Fügt einen allgemeinen Gebäudeschalter hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -31,7 +28,7 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -82,7 +79,6 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 
 
 ### API.AddBuildingButtonAtPosition (_X, _Y, _Action, _Tooltip, _Update)
-
 Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -93,7 +89,7 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -148,7 +144,6 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
 
 ### API.AddBuildingButtonByEntity (_ScriptName, _Action, _Tooltip, _Update)
-
 Fügt einen Gebäudeschalter für das Entity hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -158,7 +153,7 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -187,7 +182,6 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 ### API.AddBuildingButtonByEntityAtPosition (_ScriptName, _X, _Y, _Action, _Tooltip, _Update)
-
 Fügt einen Gebäudeschalter für das Entity hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -197,7 +191,7 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -228,7 +222,6 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 ### API.AddBuildingButtonByType (_Type, _Action, _Tooltip, _Update)
-
 Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -238,7 +231,7 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -267,7 +260,6 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 ### API.AddBuildingButtonByTypeAtPosition (_Type, _X, _Y, _Action, _Tooltip, _Update)
-
 Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -277,7 +269,7 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -308,11 +300,10 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 ### API.DropBuildingButton (_ID)
-
 Entfernt einen allgemeinen Gebäudeschalter.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -332,11 +323,10 @@ Entfernt einen allgemeinen Gebäudeschalter.
 
 
 ### API.DropBuildingButtonFromEntity (_ScriptName, _ID)
-
 Entfernt einen Gebäudeschalter vom benannten Gebäude.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -357,11 +347,10 @@ Entfernt einen Gebäudeschalter vom benannten Gebäude.
 
 
 ### API.DropBuildingButtonFromType (_Type, _ID)
-
 Entfernt einen Gebäudeschalter vom Gebäudetypen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

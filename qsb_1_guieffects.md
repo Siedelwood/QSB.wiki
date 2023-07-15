@@ -19,9 +19,7 @@ Ermöglicht die Nutzung von verschiedenen Anzeigeeffekte.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -41,11 +39,10 @@ Events, auf die reagiert werden kann.
 
 
 ### API.ActivateBorderScroll (_PlayerID)
-
 Akliviert border Scroll wieder und löst die Fixierung auf ein Entity auf.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -55,14 +52,13 @@ Akliviert border Scroll wieder und löst die Fixierung auf ein Entity auf.
 
 
 ### API.ActivateImageScreen (_PlayerID, _Image, _Red, _Green, _Blue, _Alpha)
-
 Blendet eine Graphic über der Spielwelt aber hinter dem Interface ein.
  Die Grafik muss im 16:9-Format sein. Bei 4:3-Auflösungen wird
  links und rechts abgeschnitten.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -77,11 +73,10 @@ Blendet eine Graphic über der Spielwelt aber hinter dem Interface ein.
 
 
 ### API.ActivateNormalInterface (_PlayerID)
-
 Zeigt das normale Interface an.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -91,11 +86,10 @@ Zeigt das normale Interface an.
 
 
 ### API.DeactivateBorderScroll (_PlayerID, _Position)
-
 Deaktiviert Randscrollen und setzt die Kamera optional auf das Ziel
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -106,11 +100,10 @@ Deaktiviert Randscrollen und setzt die Kamera optional auf das Ziel
 
 
 ### API.DeactivateImageScreen (_PlayerID)
-
 Deaktiviert ein angezeigtes Bild, wenn dieses angezeigt wird.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -120,11 +113,10 @@ Deaktiviert ein angezeigtes Bild, wenn dieses angezeigt wird.
 
 
 ### API.DeactivateNormalInterface (_PlayerID)
-
 Blendet das normale Interface aus.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -134,11 +126,10 @@ Blendet das normale Interface aus.
 
 
 ### API.FinishCinematicEvent (_Name, _PlayerID)
-
 Propagiert das Ende des Kinoevent.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -149,11 +140,10 @@ Propagiert das Ende des Kinoevent.
 
 
 ### API.GetCinematicEvent (_Identifier, _PlayerID)
-
 Gibt den Zustand des Kinoevent zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -170,11 +160,10 @@ Gibt den Zustand des Kinoevent zurück.
 
 
 ### API.IsCinematicEventActive (_PlayerID)
-
 Prüft ob gerade ein Kinoevent für den Spieler aktiv ist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -190,14 +179,13 @@ Prüft ob gerade ein Kinoevent für den Spieler aktiv ist.
 
 
 ### API.StartCinematicEvent (_Name, _PlayerID)
-
 Propagiert den Beginn des Kinoevent und bindet es an den Spieler.
 
  <b>Hinweis:</b>Während des aktiven Kinoevent kann nicht gespeichert werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -208,7 +196,6 @@ Propagiert den Beginn des Kinoevent und bindet es an den Spieler.
 
 
 ### API.StartTypewriter (_Data)
-
 Blendet einen Text Zeichen für Zeichen ein.
 
  Der Effekt startet erst, nachdem die Map geladen ist. Wenn ein anderes
@@ -277,7 +264,7 @@ Blendet einen Text Zeichen für Zeichen ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

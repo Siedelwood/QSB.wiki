@@ -12,9 +12,7 @@ Ermöglicht, Entities suchen und auf bestimmte Ereignisse reagieren.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -36,7 +34,6 @@ Events, auf die reagiert werden kann.
 
 
 ### API.CommenceEntitySearch (_Filter)
-
 Führt eine benutzerdefinierte Suche nach Entities aus.
 
  <b>Achtung</b>: Die Reihenfolge der Abfragen im Filter hat direkten
@@ -46,7 +43,7 @@ Führt eine benutzerdefinierte Suche nach Entities aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -88,11 +85,10 @@ Führt eine benutzerdefinierte Suche nach Entities aus.
 
 
 ### API.SearchEntities (_PlayerID, _WithoutDefeatResistant)
-
 Findet <u>alle</u> Entities.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -132,11 +128,10 @@ Findet <u>alle</u> Entities.
 
 
 ### API.SearchEntitiesByScriptname (_Pattern)
-
 Findet alle Entities deren Skriptname das Suchwort enthält.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -173,11 +168,10 @@ Findet alle Entities deren Skriptname das Suchwort enthält.
 
 
 ### API.SearchEntitiesOfCategoryInArea (_Area, _Position, _Category, _PlayerID)
-
 Findet alle Entities der Kategorie in einem Gebiet.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -216,11 +210,10 @@ Findet alle Entities der Kategorie in einem Gebiet.
 
 
 ### API.SearchEntitiesOfCategoryInTerritory (_Territory, _Category, _PlayerID)
-
 Findet alle Entities der Kategorie in einem Territorium.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -258,11 +251,10 @@ Findet alle Entities der Kategorie in einem Territorium.
 
 
 ### API.SearchEntitiesOfTypeInArea (_Area, _Position, _Type, _PlayerID)
-
 Findet alle Entities des Typs in einem Gebiet.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -301,11 +293,10 @@ Findet alle Entities des Typs in einem Gebiet.
 
 
 ### API.SearchEntitiesOfTypeInTerritory (_Territory, _Type, _PlayerID)
-
 Findet alle Entities des Typs in einem Territorium.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -343,7 +334,6 @@ Findet alle Entities des Typs in einem Territorium.
 
 
 ### API.ThiefDisableCathedralEffect (_Flag)
-
 Deaktiviert die Standardaktion wenn ein Dieb in eine Kirche eindringt.
 
  <b>Hinweis</b>: Wird die Standardaktion deaktiviert, stielt der Dieb
@@ -351,7 +341,7 @@ Deaktiviert die Standardaktion wenn ein Dieb in eine Kirche eindringt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -374,14 +364,13 @@ Deaktiviert die Standardaktion wenn ein Dieb in eine Kirche eindringt.
 
 
 ### API.ThiefDisableCisternEffect (_Flag)
-
 Deaktiviert die Standardaktion wenn ein Dieb einen Brunnen sabotiert.
 
  <b>Hinweis</b>: Brunnen können nur im Addon gebaut und sabotiert werden.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -404,7 +393,6 @@ Deaktiviert die Standardaktion wenn ein Dieb einen Brunnen sabotiert.
 
 
 ### API.ThiefDisableStorehouseEffect (_Flag)
-
 Deaktiviert die Standardaktion wenn ein Dieb in ein Lagerhaus eindringt.
 
  <b>Hinweis</b>: Wird die Standardaktion deaktiviert, stielt der Dieb
@@ -412,7 +400,7 @@ Deaktiviert die Standardaktion wenn ein Dieb in ein Lagerhaus eindringt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

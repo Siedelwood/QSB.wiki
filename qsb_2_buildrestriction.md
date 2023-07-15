@@ -29,16 +29,14 @@ Ermöglicht Abriss und Bau für den Spieler einzuschränken.
  <ul>
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  </ul>
-
 ### API.DeleteRestriction (_ID)
-
 Löscht eine Baueinschränkung mit der angegebenen ID.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -58,14 +56,13 @@ Löscht eine Baueinschränkung mit der angegebenen ID.
 
 
 ### API.RestrictBuildingCategoryInArea (_PlayerID, _Category, _Position, _Area)
-
 Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -94,14 +91,13 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 
 
 ### API.RestrictBuildingCategoryInTerritory (_PlayerID, _Category, _Territory)
-
 Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -129,7 +125,6 @@ Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 
 
 ### API.RestrictBuildingCustomFunction (_PlayerID, _Function, _Message)
-
 Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
@@ -145,7 +140,7 @@ Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -178,14 +173,13 @@ MyRestrictionID = API.RestrictBuildingCustomFunction(<span class="number">1</spa
 
 
 ### API.RestrictBuildingTypeInArea (_PlayerID, _Type, _Position, _Area)
-
 Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -214,14 +208,13 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 
 
 ### API.RestrictBuildingTypeInTerritory (_PlayerID, _Type, _Territory)
-
 Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -249,7 +242,6 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 
 
 ### API.RestrictRoadCustomFunction (_PlayerID, _Function, _Message)
-
 Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
@@ -265,7 +257,7 @@ Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -298,14 +290,13 @@ MyRestrictionID = API.RestrictRoadCustomFunction(<span class="number">1</span>, 
 
 
 ### API.RestrictStreetInArea (_PlayerID, _Position, _Area)
-
 Verhindert den Bau von Straßen innerhalb des Gebiets.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -333,14 +324,13 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
 
 
 ### API.RestrictStreetInTerritory (_PlayerID, _Territory)
-
 Verhindert den Bau von Straßen in dem Territorium.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -367,14 +357,13 @@ Verhindert den Bau von Straßen in dem Territorium.
 
 
 ### API.RestrictTrailInArea (_PlayerID, _Position, _Area)
-
 Verhindert den Bau von Pfaden innerhalb des Gebiets.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -402,14 +391,13 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
 
 
 ### API.RestrictTrailInTerritory (_PlayerID, _Territory)
-
 Verhindert den Bau von Pfaden in dem Territorium.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -436,14 +424,13 @@ Verhindert den Bau von Pfaden in dem Territorium.
 
 
 ### API.DeleteProtection (_ID)
-
 Löscht einen Abrissschutz mit der angegebenen ID.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -463,14 +450,13 @@ Löscht einen Abrissschutz mit der angegebenen ID.
 
 
 ### API.ProtectBuildingCategoryInArea (_PlayerID, _Category, _Position, _Area)
-
 Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -499,14 +485,13 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 
 
 ### API.ProtectBuildingCategoryInTerritory (_PlayerID, _Category, _Territory)
-
 Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -534,7 +519,6 @@ Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 
 
 ### API.ProtectBuildingCustomFunction (_PlayerID, _Function, _Message)
-
 Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
@@ -550,7 +534,7 @@ Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -583,14 +567,13 @@ MyProtectionID = API.ProtectBuildingCustomFunction(<span class="number">1</span>
 
 
 ### API.ProtectBuildingTypeInArea (_PlayerID, _Type, _Position, _Area)
-
 Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -619,14 +602,13 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 
 
 ### API.ProtectBuildingTypeInTerritory (_PlayerID, _Type, _Territory)
-
 Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -654,14 +636,13 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 
 
 ### API.ProtectNamedBuilding (_PlayerID, _ScriptName)
-
 Verhindert den Abriss eines benannten Gebäudes.
 
  <b>Hinweis:</b> Die Funktion kann nur im lokalen Skript verwendet werden!
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

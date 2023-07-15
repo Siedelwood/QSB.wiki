@@ -4,9 +4,7 @@ Ermöglicht die Steuerung der Laufstärke und Ausgabe von Sounds.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
-
 ### API.Play2DSound (_Sound, _PlayerID)
-
 Spielt einen 2D-Sound aus dem Spiel ab.
 
  Ein 2D-Sound ist nicht positionsgebunden und ist immer zu hören, egal an
@@ -25,7 +23,7 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -46,7 +44,6 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 
 ### API.Play3DSound (_Sound, _X, _Y, _Z, _PlayerID)
-
 Spielt einen 3D-Sound aus dem Spiel ab.
 
  Ein 3D-Sound wird an einer bestimmten Position abgespielt und ist nur in
@@ -65,7 +62,7 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -89,13 +86,12 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 
 ### API.PlayVoice (_File)
-
 Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
  werden um Geräusche abzuspielen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -115,7 +111,6 @@ Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
 
 
 ### API.SoundRestore ()
-
 Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
 
@@ -133,7 +128,6 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
 
 ### API.SoundSave ()
-
 Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
 
 
@@ -151,7 +145,6 @@ Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
 
 
 ### API.SoundSetAtmoVolume (_Volume)
-
 Setzt die Lautstärke der Umgebung.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -159,7 +152,7 @@ Setzt die Lautstärke der Umgebung.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -179,7 +172,6 @@ Setzt die Lautstärke der Umgebung.
 
 
 ### API.SoundSetMusicVolume (_Volume)
-
 Setzt die Lautstärke der Musik.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -187,7 +179,7 @@ Setzt die Lautstärke der Musik.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -207,7 +199,6 @@ Setzt die Lautstärke der Musik.
 
 
 ### API.SoundSetUIVolume (_Volume)
-
 Setzt die Lautstärke des Interface.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -215,7 +206,7 @@ Setzt die Lautstärke des Interface.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -235,7 +226,6 @@ Setzt die Lautstärke des Interface.
 
 
 ### API.SoundSetVoiceVolume (_Volume)
-
 Setzt die Lautstärke der Stimmen.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -243,7 +233,7 @@ Setzt die Lautstärke der Stimmen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -263,7 +253,6 @@ Setzt die Lautstärke der Stimmen.
 
 
 ### API.SoundSetVolume (_Volume)
-
 Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
  anderen Laufstärkeregler.
 
@@ -272,7 +261,7 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -292,7 +281,6 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 
 ### API.StartEventPlaylist (_Playlist, _PlayerID)
-
 Startet eine Playlist, welche als XML angegeben ist.
 
  Eine als XML definierte Playlist wird nicht als Voice abgespielt sondern
@@ -335,7 +323,7 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -356,11 +344,10 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 
 ### API.StopEventPlaylist (_Playlist, _PlayerID)
-
 Beendet eine Event Playlist.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -381,7 +368,6 @@ Beendet eine Event Playlist.
 
 
 ### API.StopVoice ()
-
 Stoppt alle als Stimme abgespielten aktiven Sounds.
 
 

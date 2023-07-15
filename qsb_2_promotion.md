@@ -7,9 +7,7 @@ Diese Funktion muss entweder in der QSB modifiziert oder sowohl im globalen
 
 <p> <b>Hinweis</b>: Diese Funktion wird <b>automatisch</b> vom Code ausgeführt.
  Du rufst sie <b>niemals</b> selbst auf!
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -21,11 +19,10 @@ Events, auf die reagiert werden kann.
 
 
 ### API.CanKnightBePromoted (_PlayerID, _KnightTitle)
-
 Prüft, ob der Spieler befördert werden kann.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

@@ -16,9 +16,7 @@ Schafe und Kühe können vom Spieler gezüchtet werden.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Ankeigekontrolle</a></li>
  <li><a href="modules.QSB_2_BuildingUI.QSB_2_BuildingUI.html">(2) Gebäudeschalter</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -29,14 +27,13 @@ Events, auf die reagiert werden kann.
 
 
 ### API.ActivateCattleBreeding (_Flag)
-
 Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
  Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -57,14 +54,13 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
 
 ### API.ActivateSheepBreeding (_Flag)
-
 Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
  Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -85,7 +81,6 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
 
 ### API.ConfigureCattleBreeding (_Data)
-
 Konfiguriert die Zucht von Kühen.
 
  Die Konfiguration erfolgt immer synchron für alle Spieler.
@@ -151,7 +146,7 @@ Konfiguriert die Zucht von Kühen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -176,7 +171,6 @@ Konfiguriert die Zucht von Kühen.
 
 
 ### API.ConfigureSheepBreeding (_Data)
-
 Konfiguriert die Zucht von Schafen.
 
  Die Konfiguration erfolgt immer synchron für alle Spieler.
@@ -242,7 +236,7 @@ Konfiguriert die Zucht von Schafen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

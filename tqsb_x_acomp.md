@@ -3,16 +3,14 @@ Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
  Ist der Hotkey bereits vorhanden, wird -1 zurückgegeben.</p>
 
 <p> <b>QSB:</b> API.AddShortcutEntry(_Key, _Description)
-
 ### API.RemoveHotKey (_ID)
-
 Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
  <b>QSB:</b> API.RemoveShortcutEntry(_ID)
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -22,14 +20,13 @@ Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
 
 ### API.AddSaveGameAction (_Function)
-
 Registriert eine Funktion, die nach dem laden ausgeführt wird.
 
  <b>Alias</b>: AddOnSaveGameLoadedAction
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -52,7 +49,6 @@ API.AddSaveGameAction(SaveGame)</pre>
 
 
 ### API.InstanceTable (_Source, _Dest)
-
 Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
  nicht durch Zuweisungen kopiert werden. Verwende diese Funktion. Wenn ein
  Ziel angegeben wird, ist die zurückgegebene Table eine Vereinigung der 2
@@ -64,7 +60,7 @@ Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -92,7 +88,6 @@ Copy = API.InstanceTable(Table)</pre>
 
 
 ### API.TraverseTable (_Data, _Table)
-
 Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des Suchwerts wird als Erfolg gewertet. Es können praktisch alle Lua-Werte gesucht werden.
 
  <b>QSB:</b> table.contains(_Data, _Table)
@@ -100,7 +95,7 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -128,7 +123,6 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 
 
 ### API.EnsureScriptName (_EntityID)
-
 Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
  Hat das Entity einen Namen, bleibt dieser unverändert und wird
  zurückgegeben.
@@ -138,7 +132,7 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -164,11 +158,10 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
 
 
 ### API.Confront (_entity, _entityToLookAt)
-
 Lässt zwei Entities sich gegenseitig anschauen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -189,7 +182,6 @@ Lässt zwei Entities sich gegenseitig anschauen.
 
 
 ### API.LocateEntity (_Entity)
-
 Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
  IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
  Tabelle mit XYZ = 0 zurückgegeben.
@@ -199,7 +191,7 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -225,7 +217,6 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 ### API.RealTimeWait (_Waittime, _Action, ...)
-
 Wartet die angebene Zeit in realen Sekunden und führt anschließend das
  Callback aus.  Die Ausführung erfolgt asynchron. Das bedeutet, dass das
  Skript weiterläuft.
@@ -236,7 +227,7 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend das
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -254,7 +245,6 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend das
 
 
 ### API.Round (_Value, _DecimalDigits)
-
 Rundet eine Dezimalzahl kaufmännisch ab.
 
  <b>Hinweis</b>: Es wird manuell gerundet um den Rundungsfehler in der
@@ -264,7 +254,7 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -281,7 +271,6 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 
 ### API.ValidatePosition (_Pos)
-
 Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
  Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
@@ -293,7 +282,7 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -309,7 +298,6 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 ### API.StartEventJob (_EventType, _Function, ...)
-
 Erzeugt einen neuen Event-Job.
 
  <b>Hinweis</b>: Nur wenn ein Event Job mit dieser Funktion gestartet wird,
@@ -325,7 +313,7 @@ Erzeugt einen neuen Event-Job.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -343,7 +331,6 @@ Erzeugt einen neuen Event-Job.
 
 
 ### API.ActivateIO (_ScriptName, _State)
-
 Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 
  Der State bestimmt, ob es immer aktiviert werden kann, oder ob der Spieler
@@ -354,7 +341,7 @@ Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -376,7 +363,6 @@ API.ActivateIO(<span class="string">"Hut1"</span>)</pre>
 
 
 ### API.DeactivateIO (_ScriptName)
-
 Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
  aktiviert werden kann.
 
@@ -384,7 +370,7 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -404,7 +390,6 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 
 
 ### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
-
 Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
  sie als Liste zurück.
 
@@ -413,7 +398,7 @@ Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -435,7 +420,6 @@ Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
 
 
 ### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
-
 Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
  der beiden möglichen Buttons verwendet wird.
 
@@ -461,7 +445,7 @@ Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -499,14 +483,13 @@ Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
 
 
 ### API.RemoveCustomBuildingButton (_Index)
-
 Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
 
  <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

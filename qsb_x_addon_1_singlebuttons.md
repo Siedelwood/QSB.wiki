@@ -5,13 +5,11 @@ Dieses Addon erlaubt es Gebäuden einen Button für Single Reserve und Single Kn
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.qsb_2_buildingui.qsb_2_buildingui.html">(2) Gebäudeschalter</a></li>
  </ul>
-
 ### API.SetDowngradeCosts (_Amount)
-
 Setze die Kosten für den Rückbau von Gebäuden
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -41,7 +39,6 @@ Setze die Kosten für den Rückbau von Gebäuden
 
 
 ### API.UseDowngrade (_Flag)
-
 Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
  Rückbaufunktion erlaubt es dem Spieler bei Stadt- und Rohstoffgebäude
  der Stufe 2 und 3 jeweils eine Stufe zu zerstören. Der überflüssige
@@ -49,7 +46,7 @@ Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -79,13 +76,12 @@ Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
 
 
 ### API.UseSingleReserve (_Flag)
-
 Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglicht
  das Anhalten des Verbrauchs eines Gebäudetyps.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -115,14 +111,13 @@ Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglic
 
 
 ### API.UseSingleStop (_Flag)
-
 Aktiviert oder deaktiviert die Single Stop Buttons.  Single Stop ermöglicht
  das Anhalten eines einzelnen Betriebes, anstelle des Anhaltens aller
  Betriebe des gleichen Typs.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

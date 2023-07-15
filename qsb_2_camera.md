@@ -6,9 +6,7 @@ Stellt Funktionen für die RTS-Camera bereit.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
  </ul>
-
 ### API.AllowExtendedZoom (_Flag)
-
 Aktiviert oder deaktiviert den erweiterten Zoom.
 
  Der maximale Zoom wird erweitert. Dabei entsteht eine fast völlige
@@ -17,7 +15,7 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -40,11 +38,10 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 
 
 ### API.FocusCameraOnEntity (_Entity, _Rotation, _ZoomFactor)
-
 Fokusiert die Kamera auf dem Entity.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -67,11 +64,10 @@ Fokusiert die Kamera auf dem Entity.
 
 
 ### API.FocusCameraOnKnight (_Player, _Rotation, _ZoomFactor)
-
 Fokusiert die Kamera auf dem Primärritter des Spielers.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

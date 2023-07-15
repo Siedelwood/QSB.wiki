@@ -26,9 +26,7 @@ Ermöglicht, die Anzeige von Menüoptionen zu steuern.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -39,7 +37,6 @@ Events, auf die reagiert werden kann.
 
 
 ### API.AddShortcutEntry (_Key, _Description)
-
 Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
  Ist der Hotkey bereits vorhanden, wird -1 zurückgegeben.
@@ -49,7 +46,7 @@ Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -66,11 +63,10 @@ Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
 
 ### API.GetPlayerName (_PlayerID)
-
 Gibt den Namen des Spielers zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -86,11 +82,10 @@ Gibt den Namen des Spielers zurück.
 
 
 ### API.GetTerritoryName (_TerritoryID)
-
 Gibt den Namen des Territoriums zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -106,7 +101,6 @@ Gibt den Namen des Territoriums zurück.
 
 
 ### API.HideBuildMenu (_Flag)
-
 Versteckt das Baumenü oder blendet es ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -114,7 +108,7 @@ Versteckt das Baumenü oder blendet es ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -124,7 +118,6 @@ Versteckt das Baumenü oder blendet es ein.
 
 
 ### API.HideBuyTerritory (_Flag)
-
 Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -132,7 +125,7 @@ Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -142,7 +135,6 @@ Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 
 
 ### API.HideDiplomacyMenu (_Flag)
-
 Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -150,7 +142,7 @@ Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -160,7 +152,6 @@ Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
 
 
 ### API.HideKnightAbility (_Flag)
-
 Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -168,7 +159,7 @@ Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -178,7 +169,6 @@ Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 
 
 ### API.HideKnightButton (_Flag)
-
 Versteckt den Button zur Heldenselektion oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -186,7 +176,7 @@ Versteckt den Button zur Heldenselektion oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -196,7 +186,6 @@ Versteckt den Button zur Heldenselektion oder blendet ihn ein.
 
 
 ### API.HideMinimap (_Flag)
-
 Graut die Minimap aus oder macht sie wieder verwendbar.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -204,7 +193,7 @@ Graut die Minimap aus oder macht sie wieder verwendbar.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -214,7 +203,6 @@ Graut die Minimap aus oder macht sie wieder verwendbar.
 
 
 ### API.HideProductionMenu (_Flag)
-
 Versteckt den Button des Produktionsmenü oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -222,7 +210,7 @@ Versteckt den Button des Produktionsmenü oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -232,7 +220,6 @@ Versteckt den Button des Produktionsmenü oder blendet ihn ein.
 
 
 ### API.HideSelectionButton (_Flag)
-
 Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -240,7 +227,7 @@ Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -250,7 +237,6 @@ Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 
 
 ### API.HideToggleMinimap (_Flag)
-
 Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -258,7 +244,7 @@ Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -268,7 +254,6 @@ Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
 
 
 ### API.HideWeatherMenu (_Flag)
-
 Versteckt den Button des Wettermenüs oder blendet ihn ein.
 
  <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
@@ -276,7 +261,7 @@ Versteckt den Button des Wettermenüs oder blendet ihn ein.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -286,11 +271,10 @@ Versteckt den Button des Wettermenüs oder blendet ihn ein.
 
 
 ### API.RemoveShortcutEntry (_ID)
-
 Entfernt eine Beschreibung eines benutzerdefinierten Hotkeys.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -300,7 +284,6 @@ Entfernt eine Beschreibung eines benutzerdefinierten Hotkeys.
 
 
 ### API.SetIcon (_WidgetID, _Coordinates, _Size, _Name)
-
 Setzt einen Icon aus einer Icon Matrix.
 
  Es ist möglich, eine benutzerdefinierte Icon Matrix zu verwenden.
@@ -325,7 +308,7 @@ Setzt einen Icon aus einer Icon Matrix.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -357,11 +340,10 @@ Setzt einen Icon aus einer Icon Matrix.
 
 
 ### API.SetPlayerColor (_PlayerID, _Color, _Logo, _Pattern)
-
 Setzt eine andere Spielerfarbe.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -374,7 +356,6 @@ Setzt eine andere Spielerfarbe.
 
 
 ### API.SetPlayerName (_PlayerID, _Name)
-
 Gibt dem Spieler einen neuen Namen.
 
  <b>hinweis</b>: Die Änderung des Spielernamens betrifft sowohl die Anzeige
@@ -382,7 +363,7 @@ Gibt dem Spieler einen neuen Namen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -393,7 +374,6 @@ Gibt dem Spieler einen neuen Namen.
 
 
 ### API.SetPlayerPortrait (_PlayerID, _Portrait)
-
 Setzt das Portrait eines Spielers.
 
  Dabei gibt es 3 verschiedene Varianten:
@@ -413,7 +393,7 @@ Setzt das Portrait eines Spielers.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -439,7 +419,6 @@ Setzt das Portrait eines Spielers.
 
 
 ### API.SetTooltipCosts (_Title, _Text, _DisabledText, _Costs, _InSettlement)
-
 Ändert den Beschreibungstext und die Kosten eines Button.
 
  Wichtig ist zu beachten, dass diese Funktion in der Tooltip-Funktion des
@@ -447,7 +426,7 @@ Setzt das Portrait eines Spielers.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -471,7 +450,6 @@ Setzt das Portrait eines Spielers.
 
 
 ### API.SetTooltipNormal (_Title, _Text, _DisabledText)
-
 Ändert den Beschreibungstext eines Button oder eines Icon.
 
  Wichtig ist zu beachten, dass diese Funktion in der Tooltip-Funktion des
@@ -484,7 +462,7 @@ Setzt das Portrait eines Spielers.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -496,7 +474,6 @@ Setzt das Portrait eines Spielers.
 
 
 ### API.SpeedLimitActivate (_Flag)
-
 Setzt die Spielgeschwindigkeit auf Stufe 1 fest oder gibt sie wieder frei.
 
  <b>Hinweis</b>: Die Geschwindigkeitsbeschränkung wirkt sich ebenfalls auf
@@ -505,7 +482,7 @@ Setzt die Spielgeschwindigkeit auf Stufe 1 fest oder gibt sie wieder frei.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

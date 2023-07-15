@@ -4,9 +4,7 @@ Ermoglicht die Bewegung von Entities und Berechnung von Pfaden.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
-
 ### QSB.ScriptEvents
-
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -21,7 +19,6 @@ Events, auf die reagiert werden kann.
 
 
 ### API.MoveEntity (_Entity, _Target, _IgnoreBlocking)
-
 Bewegt ein Entity zum Zielpunkt.
 
  Wenn das Ziel zu irgend einem Zeitpunkt nicht erreicht werden kann, wird die
@@ -32,7 +29,7 @@ Bewegt ein Entity zum Zielpunkt.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -59,7 +56,6 @@ Bewegt ein Entity zum Zielpunkt.
 
 
 ### API.MoveEntityAndExecute (_Entity, _Target, _Action, _IgnoreBlocking)
-
 Bewegt ein Entity zum Zielpunkt und führt die Funktion aus.
 
  Wenn das Ziel zu irgend einem Zeitpunkt nicht erreicht werden kann, wird die
@@ -70,7 +66,7 @@ Bewegt ein Entity zum Zielpunkt und führt die Funktion aus.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -95,7 +91,6 @@ Bewegt ein Entity zum Zielpunkt und führt die Funktion aus.
 
 
 ### API.MoveEntityAndLookAt (_Entity, _Target, _LookAt, _IgnoreBlocking)
-
 Bewegt ein Entity zum Zielpunkt und lässt es das Ziel anschauen.
 
  Wenn das Ziel zu irgend einem Zeitpunkt nicht erreicht werden kann, wird die
@@ -106,7 +101,7 @@ Bewegt ein Entity zum Zielpunkt und lässt es das Ziel anschauen.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -129,7 +124,6 @@ Bewegt ein Entity zum Zielpunkt und lässt es das Ziel anschauen.
 
 
 ### API.MoveEntityOnCheckpoints (_Entity, _WaypointList, _IgnoreBlocking)
-
 Bewegt ein Entity über den angegebenen Pfad.
 
  Wenn das Ziel zu irgend einem Zeitpunkt nicht erreicht werden kann, wird die
@@ -143,7 +137,7 @@ Bewegt ein Entity über den angegebenen Pfad.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -165,7 +159,6 @@ Bewegt ein Entity über den angegebenen Pfad.
 
 
 ### API.MoveEntityToPosition (_Entity, _Target, _Distance, _Angle, _IgnoreBlocking)
-
 Bewegt ein Entity relativ zu einer Position.
 
  Wenn das Ziel zu irgend einem Zeitpunkt nicht erreicht werden kann, wird die
@@ -176,7 +169,7 @@ Bewegt ein Entity relativ zu einer Position.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -200,11 +193,10 @@ Bewegt ein Entity relativ zu einer Position.
 
 
 ### API.PlaceEntityAndLookAt (_Entity, _Target, _LookAt)
-
 Positioniert ein Entity und lässt es einen Ort ansehen.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -226,11 +218,10 @@ Positioniert ein Entity und lässt es einen Ort ansehen.
 
 
 ### API.PlaceEntityToPosition (_Entity, _Target, _Distance, _Angle)
-
 Positioniert ein Entity relativ zu einer Position.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -253,11 +244,10 @@ Positioniert ein Entity relativ zu einer Position.
 
 
 ### API.IsPathBeingCalculated (_ID)
-
 Prüft ob ein Pfad mit der ID noch gesucht wird.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -285,11 +275,10 @@ Prüft ob ein Pfad mit der ID noch gesucht wird.
 
 
 ### API.IsPathExisting (_ID)
-
 Prüft ob ein Pfad mit der ID existiert.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -317,11 +306,10 @@ Prüft ob ein Pfad mit der ID existiert.
 
 
 ### API.RetrievePath (_ID)
-
 Gibt den Pfad mit der ID als Liste von Entity-IDs zurück.
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -347,7 +335,6 @@ Gibt den Pfad mit der ID als Liste von Entity-IDs zurück.
 
 
 ### API.StartPathfinding (_StartPosition, _EndPosition, _NodeFilter)
-
 Beginnt die Wegsuche zwischen zwei Punkten.
 
  Der Pfad wird nicht sofort zurückgegeben. Stattdessen eine ID. Der Pfad wird
@@ -366,7 +353,7 @@ Beginnt die Wegsuche zwischen zwei Punkten.
 
 
 
-**Parameters:**
+**Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
