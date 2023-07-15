@@ -38,7 +38,7 @@ Bewegt ein Entity zum Zielpunkt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -82,7 +82,7 @@ Bewegt ein Entity zum Zielpunkt und führt die Funktion aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -127,7 +127,7 @@ Bewegt ein Entity zum Zielpunkt und lässt es das Ziel anschauen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -173,7 +173,7 @@ Bewegt ein Entity über den angegebenen Pfad.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -209,7 +209,7 @@ Bewegt ein Entity relativ zu einer Position.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -249,7 +249,7 @@ Bewegt ein Entity relativ zu einer Position.
 Positioniert ein Entity und lässt es einen Ort ansehen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -275,7 +275,7 @@ Positioniert ein Entity und lässt es einen Ort ansehen.
 Positioniert ein Entity relativ zu einer Position.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -305,20 +305,18 @@ Positioniert ein Entity relativ zu einer Position.
 Prüft ob ein Pfad mit der ID noch gesucht wird.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _ID | <span class="type">number</span> |  ID des Pfad |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Der Pfad wird gesucht
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Der Pfad wird gesucht |
 
 
 
@@ -339,20 +337,18 @@ Der Pfad wird gesucht
 Prüft ob ein Pfad mit der ID existiert.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _ID | <span class="type">number</span> |  ID des Pfad |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Der Pfad existiert
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Der Pfad existiert |
 
 
 
@@ -373,20 +369,18 @@ Der Pfad existiert
 Gibt den Pfad mit der ID als Liste von Entity-IDs zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _ID | <span class="type">number</span> |  ID des Pfad |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit IDs
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit IDs |
 
 
 
@@ -420,7 +414,7 @@ Beginnt die Wegsuche zwischen zwei Punkten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -432,13 +426,11 @@ Beginnt die Wegsuche zwischen zwei Punkten.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Pfad
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Pfad |
 
 
 

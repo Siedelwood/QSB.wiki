@@ -34,7 +34,7 @@ Events, auf die reagiert werden kann.
 Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -58,7 +58,7 @@ Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -82,7 +82,7 @@ Deaktiviert oder aktiviert das Entlassen von Soldaten.
 Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -106,20 +106,18 @@ Deaktiviert oder aktiviert das Entlassen von Dieben.
 Gibt alle selektierten Entities zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-ID des selektierten Entities
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | ID des selektierten Entities |
 
 
 
@@ -142,20 +140,18 @@ Gibt die ID des selektierten Entity zurück.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des selektierten Entities
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des selektierten Entities |
 
 
 
@@ -174,7 +170,7 @@ ID des selektierten Entities
 Prüft ob das Entity selektiert ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -185,13 +181,11 @@ Prüft ob das Entity selektiert ist.
 | _PlayerID | <span class="type">number</span> |  ID des selektierenden Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Entity ist selektiert
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Entity ist selektiert |
 
 
 

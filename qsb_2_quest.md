@@ -110,20 +110,18 @@ Erstellt einen verschachtelten Auftrag.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Daten des Quest |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
-Name des Nested Quest oder nil bei Fehler
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des Nested Quest oder nil bei Fehler |
 
 
 ### Verwandte Themen:
@@ -215,23 +213,19 @@ Erstellt einen Quest.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Questdefinition |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-<li>
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
-Name des Quests</li>
-<li>
-<span><span class="type">number</span></span>
-Gesamtzahl Quests</li>
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des Quests</li> |
+| <span class="type">number</span> | Gesamtzahl Quests</li> |
 
 
 ### Verwandte Themen:

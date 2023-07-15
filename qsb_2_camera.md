@@ -17,7 +17,7 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -44,7 +44,7 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 Fokusiert die Kamera auf dem Entity.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -71,7 +71,7 @@ Fokusiert die Kamera auf dem Entity.
 Fokusiert die Kamera auf dem Primärritter des Spielers.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

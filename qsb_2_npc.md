@@ -69,20 +69,18 @@ Erstellt einen neuen NPC für den angegebenen Siedler.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des NPC |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-NPC Table
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | NPC Table |
 
 
 
@@ -141,7 +139,7 @@ Entfernt den NPC komplett vom Entity.  Das Entity bleibt dabei erhalten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -165,20 +163,18 @@ Entfernt den NPC komplett vom Entity.  Das Entity bleibt dabei erhalten.
 Prüft, ob der NPC gerade aktiv ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  NPC Table |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-NPC ist aktiv
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | NPC ist aktiv |
 
 
 
@@ -197,7 +193,7 @@ NPC ist aktiv
 Prüft, ob ein NPC schon gesprochen hat und optional auch mit wem.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -284,7 +280,7 @@ Aktualisiert die Daten des NPC.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -324,7 +320,7 @@ Der Held muss einen Nichtspielercharakter ansprechen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

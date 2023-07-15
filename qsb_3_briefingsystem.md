@@ -53,23 +53,19 @@ Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Briefing | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Briefing Definition |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-<li>
-<span><span class="type">function</span></span>
-<a href="#AP">AP</a></li>
-<li>
-<span><span class="type">function</span></span>
-<a href="#ASP">ASP</a></li>
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">function</span> | <a href="#AP">AP</a></li> |
+| <span class="type">function</span> | <a href="#ASP">ASP</a></li> |
 
 
 ### Verwandte Themen:
@@ -101,20 +97,18 @@ Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
 Prüft ob für den Spieler gerade ein Briefing aktiv ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Briefing ist aktiv
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Briefing ist aktiv |
 
 
 
@@ -238,7 +232,7 @@ Startet ein Briefing.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -536,20 +530,18 @@ Erzeugt eine neue Seite für das Briefing.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Daten der Seite |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Erzeugte Seite
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Erzeugte Seite |
 
 
 
@@ -680,20 +672,18 @@ Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | ... |  |  Daten der Seite |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Erzeugte Seite
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Erzeugte Seite |
 
 
 
@@ -728,7 +718,7 @@ Ruft die Funktion auf und startet das enthaltene Briefing.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -746,7 +736,7 @@ Ruft die Funktion auf und startet das enthaltene Briefing.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -761,7 +751,7 @@ Ruft die Funktion auf und startet das enthaltene Briefing.
 Prüft, ob ein Briefing beendet ist und startet dann den Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

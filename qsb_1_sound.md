@@ -25,7 +25,7 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -68,7 +68,7 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -110,7 +110,7 @@ Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -174,7 +174,7 @@ Setzt die Lautstärke der Umgebung.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -202,7 +202,7 @@ Setzt die Lautstärke der Musik.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -230,7 +230,7 @@ Setzt die Lautstärke des Interface.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -258,7 +258,7 @@ Setzt die Lautstärke der Stimmen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -287,7 +287,7 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -350,7 +350,7 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -375,7 +375,7 @@ Startet eine Playlist, welche als XML angegeben ist.
 Beendet eine Event Playlist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

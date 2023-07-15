@@ -34,7 +34,7 @@ Events, auf die reagiert werden kann.
 Fügt einen Tagebucheintrag zu einem Quest hinzu.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -65,7 +65,7 @@ Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -100,7 +100,7 @@ Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -135,20 +135,18 @@ Fugt eine Zusatzinformation für diesen Quests hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Text der Zusatzinfo |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des neuen Eintrags
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des neuen Eintrags |
 
 
 
@@ -171,7 +169,7 @@ Entfernt einen Eintrag aus den Zusatzinformationen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -201,7 +199,7 @@ Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -229,7 +227,7 @@ Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
 Entfernt einen Tagebucheintrag von einem Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -257,7 +255,7 @@ Entfernt einen Tagebucheintrag von einem Quest.
 Stellt einen gelöschten Eintrag in den Zusatzinformationen wieder her.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -289,7 +287,7 @@ Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -317,7 +315,7 @@ Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
 Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -333,7 +331,7 @@ Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -351,7 +349,7 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 Entfernt einen Tagebucheintrag von einem Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -366,7 +364,7 @@ Entfernt einen Tagebucheintrag von einem Quest.
 Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -382,7 +380,7 @@ Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -398,7 +396,7 @@ Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -416,7 +414,7 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 Entfernt einen Tagebucheintrag von einem Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -431,7 +429,7 @@ Entfernt einen Tagebucheintrag von einem Quest.
 Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

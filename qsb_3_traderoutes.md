@@ -98,7 +98,7 @@ Fügt eine Handelsroute zu einem Hafen hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -167,7 +167,7 @@ Andert das Warenangebot einer Handelsroute.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -226,7 +226,7 @@ Entfernt den Schiffshändler vom Lagerhaus des Spielers.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -253,7 +253,7 @@ Fügt einen Schiffshändler im Lagerhaus des Spielers hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -295,7 +295,7 @@ Löscht eine Handelsroute, wenn ihr Zyklus beendet ist.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -303,13 +303,11 @@ Löscht eine Handelsroute, wenn ihr Zyklus beendet ist.
 | _RouteName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name der Route |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Job ID
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Job ID |
 
 
 ### Verwandte Themen:

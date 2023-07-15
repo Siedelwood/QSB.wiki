@@ -93,7 +93,7 @@ Erstelle eine verschüttete Eisenmine.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -214,7 +214,7 @@ Erstelle eine verschüttete Steinmine.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

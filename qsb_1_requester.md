@@ -10,7 +10,7 @@ Stellt verschiedene Dialog- oder Textfenster zur Verfügung.
 Fügt eine neue Sprache zur Auswahl hinzu.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -45,7 +45,7 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -80,7 +80,7 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -115,7 +115,7 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -160,7 +160,7 @@ API.DialogRequestBox(<span class="string">"Frage"</span>, <span class="string">"
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -200,7 +200,7 @@ API.DialogSelectBox(<span class="string">"Auswahl"</span>, <span class="string">
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

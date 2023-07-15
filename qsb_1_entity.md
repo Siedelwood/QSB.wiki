@@ -46,20 +46,18 @@ Führt eine benutzerdefinierte Suche nach Entities aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Filter | <span class="type">function</span> |  Funktion zur Filterung |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit Ergebnissen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit Ergebnissen |
 
 
 
@@ -94,7 +92,7 @@ Liste mit Ergebnissen
 Findet <u>alle</u> Entities.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -105,13 +103,11 @@ Findet <u>alle</u> Entities.
 | _WithoutDefeatResistant | <span class="type">boolean</span> |  (Optional) Niederlageresistente Entities filtern |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit Ergebnissen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit Ergebnissen |
 
 
 ### Verwandte Themen:
@@ -143,20 +139,18 @@ Liste mit Ergebnissen
 Findet alle Entities deren Skriptname das Suchwort enthält.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Pattern | <span class="type">number</span> |  Suchwort |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit Ergebnissen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit Ergebnissen |
 
 
 ### Verwandte Themen:
@@ -186,7 +180,7 @@ Liste mit Ergebnissen
 Findet alle Entities der Kategorie in einem Gebiet.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -199,13 +193,11 @@ Findet alle Entities der Kategorie in einem Gebiet.
 | _PlayerID | <span class="type">number</span> |  (Optional) ID des Besitzers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit Ergebnissen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit Ergebnissen |
 
 
 ### Verwandte Themen:
@@ -234,7 +226,7 @@ Liste mit Ergebnissen
 Findet alle Entities der Kategorie in einem Territorium.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -243,13 +235,11 @@ Findet alle Entities der Kategorie in einem Territorium.
 | _PlayerID | <span class="type">number</span> |   (Optional) ID des Besitzers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit Ergebnissen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit Ergebnissen |
 
 
 ### Verwandte Themen:
@@ -278,7 +268,7 @@ Liste mit Ergebnissen
 Findet alle Entities des Typs in einem Gebiet.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -294,13 +284,11 @@ Findet alle Entities des Typs in einem Gebiet.
 | _PlayerID | <span class="type">number</span> |  (Optional) ID des Besitzers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit Ergebnissen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit Ergebnissen |
 
 
 ### Verwandte Themen:
@@ -329,7 +317,7 @@ Liste mit Ergebnissen
 Findet alle Entities des Typs in einem Territorium.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -341,13 +329,11 @@ Findet alle Entities des Typs in einem Territorium.
 | _PlayerID | <span class="type">number</span> |   (Optional) ID des Besitzers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste mit Ergebnissen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste mit Ergebnissen |
 
 
 ### Verwandte Themen:
@@ -380,7 +366,7 @@ Deaktiviert die Standardaktion wenn ein Dieb in eine Kirche eindringt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -410,7 +396,7 @@ Deaktiviert die Standardaktion wenn ein Dieb einen Brunnen sabotiert.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -441,7 +427,7 @@ Deaktiviert die Standardaktion wenn ein Dieb in ein Lagerhaus eindringt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

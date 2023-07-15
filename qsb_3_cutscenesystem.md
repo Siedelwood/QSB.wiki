@@ -48,20 +48,18 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene Definition |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">function</span></span>
-<a href="#AP">AP</a>
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">function</span> | <a href="#AP">AP</a> |
 
 
 
@@ -80,20 +78,18 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Cutscene ist aktiv
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Cutscene ist aktiv |
 
 
 
@@ -155,7 +151,7 @@ Startet eine Cutscene.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -274,7 +270,7 @@ Erzeugt einen neuen Flight für die Cutscene.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -312,7 +308,7 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -330,7 +326,7 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -345,7 +341,7 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 Prüft, ob ein Cutscene beendet ist und startet dann den Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

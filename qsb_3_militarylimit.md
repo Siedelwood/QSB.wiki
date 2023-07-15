@@ -29,20 +29,18 @@ Events, auf die reagiert werden kann.
 Gibt das aktuelle Soldatenlimit des Spielers zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Aktuelles Soldatenlimit
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Aktuelles Soldatenlimit |
 
 
 
@@ -65,7 +63,7 @@ Setzt die Funktion zur Berechnung des Soldatenlimit.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

@@ -52,7 +52,7 @@ Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -63,13 +63,11 @@ Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 | _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Beschreibung des Hotkey |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Index oder Fehlercode
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Index oder Fehlercode |
 
 
 
@@ -78,20 +76,18 @@ Index oder Fehlercode
 Gibt den Namen des Spielers zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
-Name des Spielers
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des Spielers |
 
 
 
@@ -100,20 +96,18 @@ Name des Spielers
 Gibt den Namen des Territoriums zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _TerritoryID | <span class="type">number</span> |  ID des Territoriums |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
-Name des Territorium
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des Territorium |
 
 
 
@@ -126,7 +120,7 @@ Versteckt das Baumenü oder blendet es ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -144,7 +138,7 @@ Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -162,7 +156,7 @@ Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -180,7 +174,7 @@ Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -198,7 +192,7 @@ Versteckt den Button zur Heldenselektion oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -216,7 +210,7 @@ Graut die Minimap aus oder macht sie wieder verwendbar.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -234,7 +228,7 @@ Versteckt den Button des Produktionsmenü oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -252,7 +246,7 @@ Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -270,7 +264,7 @@ Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -288,7 +282,7 @@ Versteckt den Button des Wettermenüs oder blendet ihn ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -302,7 +296,7 @@ Versteckt den Button des Wettermenüs oder blendet ihn ein.
 Entfernt eine Beschreibung eines benutzerdefinierten Hotkeys.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -337,7 +331,7 @@ Setzt einen Icon aus einer Icon Matrix.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -373,7 +367,7 @@ Setzt einen Icon aus einer Icon Matrix.
 Setzt eine andere Spielerfarbe.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -394,7 +388,7 @@ Gibt dem Spieler einen neuen Namen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -425,7 +419,7 @@ Setzt das Portrait eines Spielers.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -459,7 +453,7 @@ Setzt das Portrait eines Spielers.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -505,7 +499,7 @@ Setzt das Portrait eines Spielers.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -532,7 +526,7 @@ Setzt die Spielgeschwindigkeit auf Stufe 1 fest oder gibt sie wieder frei.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

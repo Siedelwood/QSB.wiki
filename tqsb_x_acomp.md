@@ -12,7 +12,7 @@ Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -29,7 +29,7 @@ Registriert eine Funktion, die nach dem laden ausgeführt wird.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -64,7 +64,7 @@ Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -72,13 +72,11 @@ Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
 | _Dest | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    (optional) Zieltabelle |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Kopie der Tabelle
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Kopie der Tabelle |
 
 
 
@@ -102,7 +100,7 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -110,13 +108,11 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 | _Table | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Tabelle, die durchquert wird |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Wert gefunden
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Wert gefunden |
 
 
 
@@ -142,20 +138,18 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _EntityID | <span class="type">number</span> |  Entity ID |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
-Skriptname
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Skriptname |
 
 
 
@@ -174,7 +168,7 @@ Skriptname
 Lässt zwei Entities sich gegenseitig anschauen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -208,20 +202,18 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Entity |  |  Entity (Skriptname oder ID) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Positionstabelle {X= x, Y= y, Z= z}
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionstabelle {X= x, Y= y, Z= z} |
 
 
 
@@ -247,7 +239,7 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend das
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -256,13 +248,11 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend das
 | ... |  |  Liste der Argumente |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Vergangene reale Zeit
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Vergangene reale Zeit |
 
 
 
@@ -277,7 +267,7 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -288,13 +278,11 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 | _DecimalDigits | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Maximale Dezimalstellen |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Abgerundete Zahl
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Abgerundete Zahl |
 
 
 
@@ -311,20 +299,18 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Pos | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Positionstable {X= x, Y= y} |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Position ist valide
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Position ist valide |
 
 
 
@@ -345,7 +331,7 @@ Erzeugt einen neuen Event-Job.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -357,13 +343,11 @@ Erzeugt einen neuen Event-Job.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Jobs
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Jobs |
 
 
 
@@ -379,7 +363,7 @@ Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -412,7 +396,7 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -441,7 +425,7 @@ Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -492,7 +476,7 @@ Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -537,7 +521,7 @@ Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

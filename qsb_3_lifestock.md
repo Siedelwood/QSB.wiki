@@ -36,7 +36,7 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -64,7 +64,7 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -151,7 +151,7 @@ Konfiguriert die Zucht von Kühen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -242,7 +242,7 @@ Konfiguriert die Zucht von Schafen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

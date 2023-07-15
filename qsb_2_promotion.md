@@ -28,7 +28,7 @@ Events, auf die reagiert werden kann.
 Prüft, ob der Spieler befördert werden kann.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

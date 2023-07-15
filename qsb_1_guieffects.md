@@ -51,7 +51,7 @@ Events, auf die reagiert werden kann.
 Akliviert border Scroll wieder und löst die Fixierung auf ein Entity auf.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -68,7 +68,7 @@ Blendet eine Graphic über der Spielwelt aber hinter dem Interface ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -87,7 +87,7 @@ Blendet eine Graphic über der Spielwelt aber hinter dem Interface ein.
 Zeigt das normale Interface an.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -101,7 +101,7 @@ Zeigt das normale Interface an.
 Deaktiviert Randscrollen und setzt die Kamera optional auf das Ziel
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -116,7 +116,7 @@ Deaktiviert Randscrollen und setzt die Kamera optional auf das Ziel
 Deaktiviert ein angezeigtes Bild, wenn dieses angezeigt wird.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -130,7 +130,7 @@ Deaktiviert ein angezeigtes Bild, wenn dieses angezeigt wird.
 Blendet das normale Interface aus.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -144,7 +144,7 @@ Blendet das normale Interface aus.
 Propagiert das Ende des Kinoevent.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -162,7 +162,7 @@ Propagiert das Ende des Kinoevent.
 Gibt den Zustand des Kinoevent zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -173,13 +173,11 @@ Gibt den Zustand des Kinoevent zurück.
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Zustand des Kinoevent
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Zustand des Kinoevent |
 
 
 
@@ -188,20 +186,18 @@ Zustand des Kinoevent
 Prüft ob gerade ein Kinoevent für den Spieler aktiv ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Kinoevent ist aktiv
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Kinoevent ist aktiv |
 
 
 
@@ -213,7 +209,7 @@ Propagiert den Beginn des Kinoevent und bindet es an den Spieler.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -296,20 +292,18 @@ Blendet einen Text Zeichen für Zeichen ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Data | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Konfiguration |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
-Name des zugeordneten Event
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des zugeordneten Event |
 
 
 

@@ -45,7 +45,7 @@ Typen der Händler
 Lässt einen NPC-Spieler einen Entertainer anbieten.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -74,7 +74,7 @@ Lässt einen NPC-Spieler einen Entertainer anbieten.
 Lässt einen NPC-Spieler Waren anbieten.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -108,7 +108,7 @@ Lässt einen NPC-Spieler Söldner anbieten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -141,20 +141,18 @@ Gibt die Menge an Angeboten im Lagerhaus des Spielers zurück.  Wenn
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  Player ID |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Anzahl angebote
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Anzahl angebote |
 
 
 
@@ -177,20 +175,18 @@ Gibt die Angebotsinformationen des Spielers aus.  In dem Table stehen
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  Player ID |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Angebotsinformationen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Angebotsinformationen |
 
 
 
@@ -221,7 +217,7 @@ Angebotsinformationen
 Gibt die aktuelle Anzahl an Angeboten des Typs zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -229,13 +225,11 @@ Gibt die aktuelle Anzahl an Angeboten des Typs zurück.
 | _GoodOrEntityType | <span class="type">number</span> |  Warentyp oder Entitytyp |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Menge an Angeboten
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Menge an Angeboten |
 
 
 
@@ -256,7 +250,7 @@ Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
  Verkauf angeboten wird.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -264,13 +258,11 @@ Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
 | _GoodOrEntityType | <span class="type">number</span> |  Warentyp oder Entitytyp |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Ware wird angeboten
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Ware wird angeboten |
 
 
 
@@ -300,7 +292,7 @@ Ware wird angeboten
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -348,7 +340,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -391,7 +383,7 @@ Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -429,7 +421,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -467,7 +459,7 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -506,7 +498,7 @@ Setzt die Funktion zur Berechnung der Preisinflation.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -544,7 +536,7 @@ Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -587,7 +579,7 @@ Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -630,7 +622,7 @@ Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -657,7 +649,7 @@ Entfernt das Angebot vom Lagerhaus des Spielers, wenn es vorhanden
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -700,7 +692,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -743,7 +735,7 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -781,7 +773,7 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -819,7 +811,7 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -858,7 +850,7 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -896,7 +888,7 @@ Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -939,7 +931,7 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -982,7 +974,7 @@ Setzt die Funktion zur Kalkulation des Verkreisfaktors des Helden.  Die
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

@@ -43,7 +43,7 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -52,13 +52,11 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 | _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Bindung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Bindung |
 
 
 
@@ -107,7 +105,7 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -124,13 +122,11 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 | _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Bindung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Bindung |
 
 
 
@@ -180,7 +176,7 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -199,13 +195,11 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Bindung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Bindung |
 
 
 ### Verwandte Themen:
@@ -230,7 +224,7 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -257,13 +251,11 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Bindung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Bindung |
 
 
 ### Verwandte Themen:
@@ -288,7 +280,7 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -301,13 +293,11 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 | _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Bindung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Bindung |
 
 
 ### Verwandte Themen:
@@ -332,7 +322,7 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -353,13 +343,11 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 | _Update | <span class="type">function</span> |   Funktion für Anzeige und Verfügbarkeit |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Bindung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Bindung |
 
 
 ### Verwandte Themen:
@@ -378,7 +366,7 @@ ID des Bindung
 Entfernt einen allgemeinen Gebäudeschalter.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -402,7 +390,7 @@ Entfernt einen allgemeinen Gebäudeschalter.
 Entfernt einen Gebäudeschalter vom benannten Gebäude.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -430,7 +418,7 @@ Entfernt einen Gebäudeschalter vom benannten Gebäude.
 Entfernt einen Gebäudeschalter vom Gebäudetypen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

@@ -38,7 +38,7 @@ Löscht eine Baueinschränkung mit der angegebenen ID.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -65,7 +65,7 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -78,13 +78,11 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -106,7 +104,7 @@ Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -115,13 +113,11 @@ Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 | _Territory |  |  ID oder Name des Territorium |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -152,7 +148,7 @@ Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -161,13 +157,11 @@ Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 | _Message |  |   (Optional) Nachricht für Bau gesperrt (String, Table) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -194,7 +188,7 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -210,13 +204,11 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -238,7 +230,7 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -250,13 +242,11 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 | _Territory |  |  ID oder Name des Territorium |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -287,7 +277,7 @@ Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -296,13 +286,11 @@ Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 | _Message |  |   (Optional) Nachricht für Bau gesperrt (String, Table) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -329,7 +317,7 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -341,13 +329,11 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -369,7 +355,7 @@ Verhindert den Bau von Straßen in dem Territorium.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -377,13 +363,11 @@ Verhindert den Bau von Straßen in dem Territorium.
 | _Territory |  |  ID oder Name des Territorium |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -405,7 +389,7 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -417,13 +401,11 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -445,7 +427,7 @@ Verhindert den Bau von Pfaden in dem Territorium.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -453,13 +435,11 @@ Verhindert den Bau von Pfaden in dem Territorium.
 | _Territory |  |  ID oder Name des Territorium |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Einschränkung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Einschränkung |
 
 
 
@@ -481,7 +461,7 @@ Löscht einen Abrissschutz mit der angegebenen ID.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -508,7 +488,7 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -521,13 +501,11 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Protektion
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Protektion |
 
 
 
@@ -549,7 +527,7 @@ Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -558,13 +536,11 @@ Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 | _Territory |  |  ID oder Name des Territorium |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Protektion
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Protektion |
 
 
 
@@ -595,7 +571,7 @@ Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -604,13 +580,11 @@ Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 | _Message |  |   (Optional) Nachricht für Abriss gesperrt (String, Table) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Protektion
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Protektion |
 
 
 
@@ -637,7 +611,7 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -653,13 +627,11 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Protektion
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Protektion |
 
 
 
@@ -681,7 +653,7 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -693,13 +665,11 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 | _Territory |  |  ID oder Name des Territorium |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Protektion
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Protektion |
 
 
 
@@ -721,7 +691,7 @@ Verhindert den Abriss eines benannten Gebäudes.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -729,13 +699,11 @@ Verhindert den Abriss eines benannten Gebäudes.
 | _ScriptName | <span class="type">String</span> |  Skriptname des Entity |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Protektion
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Protektion |
 
 
 

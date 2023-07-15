@@ -19,7 +19,7 @@ Es muss eine Menge an Munition in der Kriegsmaschine erreicht werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -43,7 +43,7 @@ Der Spieler muss mindestens den angegebenen Ruf erreichen.  Der Ruf muss
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -62,7 +62,7 @@ Ein beliebiger Spieler muss Soldaten eines anderen Spielers zerstören.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -89,7 +89,7 @@ Eine Menge an Entities des angegebenen Spawnpoint muss zerstört werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -109,7 +109,7 @@ Der Spieler muss eine Anzahl an Gegenständen finden, die bei den angegebenen
  Positionen platziert werden.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -131,7 +131,7 @@ Ein Entity muss sich zu einem Ziel bewegen und eine Distanz unterschreiten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -162,7 +162,7 @@ Der Spieler muss ein Gebäude mit einem Dieb ausspoinieren.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -185,7 +185,7 @@ Der Spieler muss ein bestimmtes Stadtgebäude bestehlen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -207,7 +207,7 @@ Der Spieler muss eine bestimmte Menge Gold mit Dieben stehlen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -227,7 +227,7 @@ Der Spieler muss eine bestimmte Menge Gold mit Dieben stehlen.
 Der Spieler muss einen bestimmten Quest abschließen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -241,7 +241,7 @@ Der Spieler muss einen bestimmten Quest abschließen.
 Ändert den Eigentümer des Entity oder des Battalions.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -261,7 +261,7 @@ Der Spieler muss einen bestimmten Quest abschließen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -283,7 +283,7 @@ Der Spieler muss einen bestimmten Quest abschließen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -306,7 +306,7 @@ Der Spieler muss einen bestimmten Quest abschließen.
 Ändert die Sichtbarkeit eines Entity.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -329,7 +329,7 @@ Macht das Entity verwundbar oder unverwundbar.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -344,7 +344,7 @@ Macht das Entity verwundbar oder unverwundbar.
 Ändert die Sichtbarkeit eines Entity.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -362,7 +362,7 @@ Macht das Entity verwundbar oder unverwundbar.
 Gibt oder entzieht einem KI-Spieler die Kontrolle über ein Entity.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -377,7 +377,7 @@ Gibt oder entzieht einem KI-Spieler die Kontrolle über ein Entity.
 Ändert den Eigentümer des Entity oder des Battalions.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -399,7 +399,7 @@ Bewegt einen Siedler relativ zu einem Zielpunkt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -427,7 +427,7 @@ Bewegt einen Siedler relativ zu einem Zielpunkt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -450,7 +450,7 @@ Bewegt einen Siedler relativ zu einem Zielpunkt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -478,7 +478,7 @@ Macht das Entity verwundbar oder unverwundbar.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -509,7 +509,7 @@ Aktiviert/Deaktiviert optionale Communityfeatures wie Rückbau, Viehzucht, etc.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -525,7 +525,7 @@ Aktiviert/Deaktiviert optionale Communityfeatures wie Rückbau, Viehzucht, etc.
 Startet den Quest, sobald die Munition in der Kriegsmaschine erschöpft ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -539,7 +539,7 @@ Startet den Quest, sobald die Munition in der Kriegsmaschine erschöpft ist.
 Startet den Quest, sobald mindestens X von Y Quests fehlgeschlagen sind.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -574,7 +574,7 @@ Startet den Quest, sobald mindestens X von Y Quests fehlgeschlagen sind.
 Startet den Quest, wenn exakt einer von beiden Quests fehlgeschlagen ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -589,7 +589,7 @@ Startet den Quest, wenn exakt einer von beiden Quests fehlgeschlagen ist.
 Startet den Quest, wenn exakt einer von beiden Quests erfolgreich ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

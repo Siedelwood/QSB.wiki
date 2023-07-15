@@ -9,7 +9,7 @@ Offnet das Chatfenster für eine Eingabe.
 Deaktiviert das automatische Speichern der History Edition.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -23,7 +23,7 @@ Deaktiviert das automatische Speichern der History Edition.
 Deaktiviert das Speichern des Spiels.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -37,7 +37,7 @@ Deaktiviert das Speichern des Spiels.
 Deaktiviert das Laden von Spielständen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -58,19 +58,18 @@ Ermittelt den lokalisierten Text anhand der eingestellten Sprache der QSB.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Table mit Übersetzungen |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-Übersetzten Text oder Table mit Texten
-</ol>
+| Typ | Beschreibung |
+|---|---|
+|  | Übersetzten Text oder Table mit Texten |
 
 
 
@@ -104,7 +103,7 @@ Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -135,7 +134,7 @@ Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -166,7 +165,7 @@ Schreibt eine Nachricht unten in das Nachrichtenfenster.  Die Nachricht
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -251,19 +250,18 @@ Ersetzt alle Platzhalter im Text oder in der Table.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Message | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Text |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-Ersetzter Text
-</ol>
+| Typ | Beschreibung |
+|---|---|
+|  | Ersetzter Text |
 
 
 
@@ -300,7 +298,7 @@ Fügt einen Platzhalter für den angegebenen Namen hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -335,7 +333,7 @@ Fügt einen Platzhalter für einen Entity-Typ hinzu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -364,7 +362,7 @@ API.AddNamePlaceholder(<span class="string">"B_Castle_SE"</span>, {de = <span cl
 Legt ein neues Script Event an.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -374,13 +372,11 @@ Legt ein neues Script Event an.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des neuen Script Event
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des neuen Script Event |
 
 
 
@@ -405,7 +401,7 @@ Sendet das Script Event mit der übergebenen ID und überträgt optional
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -433,7 +429,7 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -461,7 +457,7 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -492,20 +488,18 @@ Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Value |  |  Wahrheitswert |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Wahrheitswert
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Wahrheitswert |
 
 
 
@@ -529,7 +523,7 @@ Schreibt ein genaues Abbild der Table ins Log.  Funktionen, Threads und
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -560,7 +554,7 @@ Speichert den Wert der Custom Variable im globalen und lokalen Skript.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -585,7 +579,7 @@ Speichert den Wert der Custom Variable im globalen und lokalen Skript.
 Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -596,12 +590,11 @@ Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
 | _Default |  |  (Optional) Defaultwert falls leer |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-Wert
-</ol>
+| Typ | Beschreibung |
+|---|---|
+|  | Wert |
 
 
 
@@ -627,7 +620,7 @@ Erstellt einen neuen Listener für das Event.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -635,13 +628,11 @@ Erstellt einen neuen Listener für das Event.
 | _Function | <span class="type">function</span> |  Listener Funktion |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Listener
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Listener |
 
 
 ### Verwandte Themen:
@@ -672,7 +663,7 @@ ID des Listener
 Entfernt einen Listener von dem Event.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -786,7 +777,7 @@ Liste der unterstützten Scripting Values.
 Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -797,13 +788,11 @@ Gibt den Wert auf dem übergebenen Index für das Entity zurück.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Ermittelter Wert
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Ermittelter Wert |
 
 
 
@@ -822,7 +811,7 @@ Ermittelter Wert
 Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -833,13 +822,11 @@ Gibt den Wert auf dem übergebenen Index für das Entity zurück.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Ermittelter Wert
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Ermittelter Wert |
 
 
 
@@ -859,7 +846,7 @@ Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -888,7 +875,7 @@ Setzt den Wert auf dem übergebenen Index für das Entity.
 Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -917,20 +904,18 @@ Setzt den Wert auf dem übergebenen Index für das Entity.
 Konvertirert den Wert in eine Ganzzahl.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Value | <span class="type">number</span> |  Gleitkommazahl |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Konvertierte Ganzzahl
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Konvertierte Ganzzahl |
 
 
 
@@ -949,20 +934,18 @@ Konvertierte Ganzzahl
 Konvertirert den Wert in eine Gleitkommazahl.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Value | <span class="type">number</span> |  Gleitkommazahl |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Konvertierte Ganzzahl
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Konvertierte Ganzzahl |
 
 
 
@@ -981,7 +964,7 @@ Konvertierte Ganzzahl
 Aktiviert den Debug.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1008,7 +991,7 @@ Aktiviert den Debug.
 Deaktiviert ein interaktives Objekt
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1030,7 +1013,7 @@ Aktiviert ein interaktives Objekt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1050,7 +1033,7 @@ Initialisiert ein interaktives Objekt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1091,7 +1074,7 @@ Initialisiert ein interaktives Objekt.
 Änder den Diplomatiestatus zwischen zwei Spielern.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1124,7 +1107,7 @@ Erzeugt Handelsangebote im Lagerhaus des angegebenen Spielers.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1162,7 +1145,7 @@ Ein benanntes Entity wird entfernt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1176,7 +1159,7 @@ Ein benanntes Entity wird entfernt.
 Zerstört einen über ein Behavior erzeugten Effekt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1196,7 +1179,7 @@ Ersetzt ein Entity mit einem Batallion.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1230,7 +1213,7 @@ Erzeugt eine Menga von Battalionen an der Position.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1272,7 +1255,7 @@ Erzeugt einen Effekt an der angegebenen Position.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1305,7 +1288,7 @@ Ersetzt ein Entity mit dem Skriptnamen durch ein neues Entity.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1332,7 +1315,7 @@ Erzeugt mehrere Entities an der angegebenen Position.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1361,7 +1344,7 @@ Bewegt einen Siedler, einen Helden oder ein Battalion zum angegebenen
  Zielort.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1415,7 +1398,7 @@ Erzeugt eine Armee, die das angegebene Territorium angreift.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1468,7 +1451,7 @@ Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1507,7 +1490,7 @@ Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
 Erstellt eine Armee, die das Zielgebiet verteidigt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1571,7 +1554,7 @@ Erstellt eine Armee, die das Zielgebiet verteidigt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1593,7 +1576,7 @@ Erstellt eine Armee, die das Zielgebiet verteidigt.
 Stellt den Aggressivitätswert des KI-Spielers nachträglich ein.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1615,7 +1598,7 @@ Stellt den Feind des Skirmish-KI ein.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1637,7 +1620,7 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1657,7 +1640,7 @@ Setzt die Menge von Rohstoffen in einer Mine.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1677,7 +1660,7 @@ Fügt dem Lagerhaus des Auftragnehmers eine Menge an Rohstoffen hinzu.  Die
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1697,7 +1680,7 @@ Entsendet einen Karren zum angegebenen Spieler.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1740,7 +1723,7 @@ Gibt dem Auftragnehmer eine Menge an Einheiten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1755,7 +1738,7 @@ Gibt dem Auftragnehmer eine Menge an Einheiten.
 Startet einen Quest neu.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1769,7 +1752,7 @@ Startet einen Quest neu.
 Lässt einen Quest fehlschlagen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1783,7 +1766,7 @@ Lässt einen Quest fehlschlagen.
 Wertet einen Quest als erfolgreich.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1797,7 +1780,7 @@ Wertet einen Quest als erfolgreich.
 Triggert einen Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1811,7 +1794,7 @@ Triggert einen Quest.
 Unterbricht einen Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1825,7 +1808,7 @@ Unterbricht einen Quest.
 Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1855,7 +1838,7 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1888,7 +1871,7 @@ Führt eine Funktion im Skript als Reward aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1902,7 +1885,7 @@ Führt eine Funktion im Skript als Reward aus.
 Erlaubt oder verbietet einem Spieler ein Recht.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1925,7 +1908,7 @@ Gibt dem Auftragnehmer eine Anzahl an Prestigepunkten.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1939,7 +1922,7 @@ Gibt dem Auftragnehmer eine Anzahl an Prestigepunkten.
 Besetzt einen Außenposten mit Soldaten.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1957,7 +1940,7 @@ Besetzt einen Außenposten mit Soldaten.
 Startet einen Quest neu und lößt ihn sofort aus.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1977,7 +1960,7 @@ Baut das angegebene Gabäude um eine Stufe aus.  Das Gebäude wird durch einen
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -1995,7 +1978,7 @@ Setzt das Upgrade Level des angegebenen Gebäudes.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2010,7 +1993,7 @@ Setzt das Upgrade Level des angegebenen Gebäudes.
 Ein Interaktives Objekt muss benutzt werden.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2030,7 +2013,7 @@ Einem Spieler müssen Rohstoffe oder Waren gesendet werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2060,7 +2043,7 @@ Es muss ein bestimmter Diplomatiestatus zu einer anderen Patei erreicht
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2083,7 +2066,7 @@ Das Heimatterritorium des Spielers muss entdeckt werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2101,7 +2084,7 @@ Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2123,7 +2106,7 @@ Eine andere Partei muss besiegt werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2143,7 +2126,7 @@ Es sollen Informationen aus der Burg gestohlen werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2161,7 +2144,7 @@ Alle Einheiten des Spielers müssen zerstört werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2182,7 +2165,7 @@ Ein benanntes Entity muss zerstört werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2200,7 +2183,7 @@ Eine Menge an Entities eines Typs müssen zerstört werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2223,7 +2206,7 @@ Eine Entfernung zwischen zwei Entities muss erreicht werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2250,7 +2233,7 @@ Der Primary Knight des angegebenen Spielers muss sich dem Ziel nähern.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2271,7 +2254,7 @@ Eine bestimmte Anzahl an Einheiten einer Kategorie muss sich auf dem
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2313,7 +2296,7 @@ Der angegebene Spieler muss einen Buff aktivieren.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2331,7 +2314,7 @@ Der angegebene Spieler muss einen Buff aktivieren.
 Zwei Punkte auf der Spielwelt müssen mit einer Straße verbunden werden.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2359,7 +2342,7 @@ Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2375,7 +2358,7 @@ Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
 Ein bestimmtes Territorium muss vom Auftragnehmer eingenommen werden.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2391,7 +2374,7 @@ Der Auftragnehmer muss eine Menge an Territorien besitzen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2409,7 +2392,7 @@ Der Auftragnehmer muss auf dem Territorium einen Entitytyp erstellen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2431,7 +2414,7 @@ Der Auftragnehmer muss auf dem Territorium einen Entitytyp erstellen.
 Der Auftragnehmer muss eine Menge von Rohstoffen produzieren.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2446,7 +2429,7 @@ Der Auftragnehmer muss eine Menge von Rohstoffen produzieren.
 Der Spieler muss eine bestimmte Menge einer Ware erreichen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2475,7 +2458,7 @@ Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2493,7 +2476,7 @@ Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
 Der angegebene Spieler muss eine Menge an Siedlern in der Stadt haben.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2508,7 +2491,7 @@ Der angegebene Spieler muss eine Menge an Siedlern in der Stadt haben.
 Der Auftragnehmer muss eine Menge von Ehefrauen in der Stadt haben.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2532,7 +2515,7 @@ Ein Spieler muss eine Menge an Soldaten haben.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2586,7 +2569,7 @@ Der Auftragnehmer muss wenigstens einen bestimmten Titel erreichen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2607,7 +2590,7 @@ Der angegebene Spieler muss mindestens die Menge an Festen feiern.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2622,7 +2605,7 @@ Der angegebene Spieler muss mindestens die Menge an Festen feiern.
 Der Auftragnehmer muss eine Einheit gefangen nehmen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2637,7 +2620,7 @@ Der Auftragnehmer muss eine Menge von Einheiten eines Typs von einem
  Spieler gefangen nehmen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2660,7 +2643,7 @@ Der Auftragnehmer muss das angegebene Entity beschützen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2677,7 +2660,7 @@ Der Auftragnehmer muss eine Mine mit einem Geologen wieder auffüllen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2701,7 +2684,7 @@ Eine bestimmte Menge an Rohstoffen in einer Mine muss erreicht werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2758,7 +2741,7 @@ Führt eine Funktion im Skript als Goal aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2788,7 +2771,7 @@ Eine benutzerdefinierte Variable muss einen bestimmten Wert haben.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2818,7 +2801,7 @@ Der Spieler kann durch regelmäßiges Begleichen eines Tributes bessere
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2858,7 +2841,7 @@ Erlaubt es dem Spieler ein Territorium zu "mieten".
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2897,7 +2880,7 @@ Erlaubt es dem Spieler ein Territorium zu "mieten".
 Deaktiviert ein interaktives Objekt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2919,7 +2902,7 @@ Aktiviert ein interaktives Objekt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2946,7 +2929,7 @@ Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
 Änder den Diplomatiestatus zwischen zwei Spielern.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2969,7 +2952,7 @@ Ein benanntes Entity wird entfernt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -2983,7 +2966,7 @@ Ein benanntes Entity wird entfernt.
 Zerstört einen über ein Behavior erzeugten Effekt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3020,7 +3003,7 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3036,7 +3019,7 @@ Ein Entity wird durch ein neues anderen Typs ersetzt.
 Startet einen Quest neu.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3050,7 +3033,7 @@ Startet einen Quest neu.
 Lässt einen Quest fehlschlagen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3064,7 +3047,7 @@ Lässt einen Quest fehlschlagen.
 Wertet einen Quest als erfolgreich.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3078,7 +3061,7 @@ Wertet einen Quest als erfolgreich.
 Triggert einen Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3092,7 +3075,7 @@ Triggert einen Quest.
 Unterbricht einen Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3106,7 +3089,7 @@ Unterbricht einen Quest.
 Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3136,7 +3119,7 @@ Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3169,7 +3152,7 @@ Führt eine Funktion im Skript als Reprisal aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3183,7 +3166,7 @@ Führt eine Funktion im Skript als Reprisal aus.
 Erlaubt oder verbietet einem Spieler ein Recht.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3202,7 +3185,7 @@ Erlaubt oder verbietet einem Spieler ein Recht.
 Erlaubt oder verbietet einem Spieler ein Recht.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3224,7 +3207,7 @@ Starte den Quest, wenn ein anderer Spieler entdeckt wurde.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3239,7 +3222,7 @@ Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
  der geforderte Diplomatiestatus herrscht.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3257,7 +3240,7 @@ Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
 Starte den Quest, sobald ein Bedürfnis nicht erfüllt wird.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3276,7 +3259,7 @@ Starte den Quest, sobald ein Bedürfnis nicht erfüllt wird.
 Startet den Quest, wenn die angegebene Mine erschöpft ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3291,7 +3274,7 @@ Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
  im Lagerhaus hat.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3313,7 +3296,7 @@ Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
 Startet den Quest, sobald ein anderer aktiv ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3332,7 +3315,7 @@ Startet den Quest, sobald ein anderer aktiv ist.
 Startet einen Quest, sobald ein anderer fehlschlägt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3351,7 +3334,7 @@ Startet einen Quest, sobald ein anderer fehlschlägt.
 Startet einen Quest, wenn ein anderer noch nicht ausgelöst wurde.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3366,7 +3349,7 @@ Startet einen Quest, wenn ein anderer noch nicht ausgelöst wurde.
 Startet den Quest, sobald ein anderer unterbrochen wurde.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3389,7 +3372,7 @@ Startet den Quest, sobald ein anderer bendet wurde.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3408,7 +3391,7 @@ Startet den Quest, sobald ein anderer bendet wurde.
 Startet den Quest, sobald ein anderer Quest erfolgreich abgeschlossen wurde.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3434,7 +3417,7 @@ Startet den Quest, wenn eine benutzerdefinierte Variable einen bestimmten
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3464,7 +3447,7 @@ Startet den Quest sofort.
 Startet den Quest im angegebenen Monat.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3492,7 +3475,7 @@ Startet den Quest sobald der Timer abgelaufen ist.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3526,7 +3509,7 @@ Startet den Quest niemals.
 Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3541,7 +3524,7 @@ Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
 Startet den Quest, sobald wenigstens einer von zwei Quests erfolgreich ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3556,7 +3539,7 @@ Startet den Quest, sobald wenigstens einer von zwei Quests erfolgreich ist.
 Startet den Quest, sobald mindestens X von Y Quests erfolgreich sind.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3597,7 +3580,7 @@ Führt eine Funktion im Skript als Trigger aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3615,7 +3598,7 @@ Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3664,7 +3647,7 @@ Setzt, ab wann Log-Nachrichten geschrieben werden.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3705,7 +3688,7 @@ Aktiviert oder deaktiviert Optionen des Debug Mode.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3735,13 +3718,11 @@ Gibt die Version des Spiels zurück.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Spiel ist History Edition
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
 
 
 ### Verwandte Themen:
@@ -3765,13 +3746,11 @@ Gibt die Variante des Spiels zurück.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Spiel ist History Edition
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
 
 
 ### Verwandte Themen:
@@ -3795,13 +3774,11 @@ Gibt die Skriptumgebung zurück.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Spiel ist History Edition
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
 
 
 ### Verwandte Themen:
@@ -3827,13 +3804,11 @@ Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Spiel ist History Edition
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Spiel ist History Edition |
 
 
 
@@ -3844,7 +3819,7 @@ Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3875,13 +3850,11 @@ Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Entity-ID des erzeugten Wagens
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Entity-ID des erzeugten Wagens |
 
 
 
@@ -3903,20 +3876,18 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
  zurückgegeben.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _EntityID | <span class="type">number</span> |  Entity ID |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a></span>
-Skriptname
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Skriptname |
 
 
 
@@ -3926,13 +3897,11 @@ Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Vergangene reale Zeit
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Vergangene reale Zeit |
 
 
 
@@ -3961,7 +3930,7 @@ Erzeugt einen neuen Event-Job.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -3976,13 +3945,11 @@ Erzeugt einen neuen Event-Job.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Jobs
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Jobs |
 
 
 
@@ -4008,7 +3975,7 @@ Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4019,13 +3986,11 @@ Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Job ID
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Job ID |
 
 
 
@@ -4058,7 +4023,7 @@ Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4069,13 +4034,11 @@ Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Job ID
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Job ID |
 
 
 ### Verwandte Themen:
@@ -4094,7 +4057,7 @@ Job ID
 Beendet den Job mit der übergebenen ID endgültig.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4118,20 +4081,18 @@ Beendet den Job mit der übergebenen ID endgültig.
 Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _JobID | <span class="type">number</span> |  ID des Jobs |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Job ist aktiv
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Job ist aktiv |
 
 
 
@@ -4152,7 +4113,7 @@ Job ist aktiv
 Aktiviert einen pausierten Job.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4176,7 +4137,7 @@ Aktiviert einen pausierten Job.
 Pausiert einen aktivien Job.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4206,7 +4167,7 @@ Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4215,13 +4176,11 @@ Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
 | ... |  |  Liste der Argumente |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Verzögerung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Verzögerung |
 
 
 
@@ -4251,7 +4210,7 @@ Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4260,13 +4219,11 @@ Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
 | ... |  |  Liste der Argumente |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Verzögerung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Verzögerung |
 
 
 
@@ -4297,7 +4254,7 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend die
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4306,13 +4263,11 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend die
 | ... |  |  Liste der Argumente |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID der Verzögerung
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Verzögerung |
 
 
 
@@ -4718,7 +4673,7 @@ Stellt wichtige Kernfunktionen bereit.
 Konstanten der Script Environments
 
 
-#### Fields:
+**Fields:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4733,7 +4688,7 @@ Konstanten der Script Environments
 Konstanten der Spielversionen
 
 
-#### Fields:
+**Fields:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4751,7 +4706,7 @@ Konstanten der Spielversionen
 Konstanten der Spielvarianten
 
 
-#### Fields:
+**Fields:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4771,7 +4726,7 @@ Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4780,16 +4735,12 @@ Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-<li>
-<span><span class="type">number</span></span>
-ID des Player</li>
-<li>
-<span><span class="type">number</span></span>
-Slot ID des Player</li>
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Player</li> |
+| <span class="type">number</span> | Slot ID des Player</li> |
 
 
 
@@ -4803,7 +4754,7 @@ Gibt den Spieler zurück, welcher den Slot okkupiert.  Hat der Slot keinen
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4812,16 +4763,12 @@ Gibt den Spieler zurück, welcher den Slot okkupiert.  Hat der Slot keinen
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-<li>
-<span><span class="type">number</span></span>
-Slot ID des Player</li>
-<li>
-<span><span class="type">number</span></span>
-ID des Player</li>
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Slot ID des Player</li> |
+| <span class="type">number</span> | ID des Player</li> |
 
 
 
@@ -4835,13 +4782,11 @@ Gibt eine Liste aller Spieler im Spiel zurück.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste der aktiven Spieler
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste der aktiven Spieler |
 
 
 
@@ -4855,13 +4800,11 @@ Gibt alle Spieler zurück, auf die gerade gewartet wird.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Liste der aktiven Spieler
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Liste der aktiven Spieler |
 
 
 
@@ -4875,13 +4818,11 @@ Gibt zurück, ob die Sitzung geladen wurde.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Sitzung ist geladen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Sitzung ist geladen |
 
 
 
@@ -4898,7 +4839,7 @@ Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4913,13 +4854,11 @@ Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
 | _NewOwner | <span class="type">number</span> |  (optional) Neuer Besitzer |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Entity-ID des Entity
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Entity-ID des Entity |
 
 
 
@@ -4938,7 +4877,7 @@ Entity-ID des Entity
 Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4957,20 +4896,18 @@ Gibt die relative Gesundheit des Entity zurück.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Entity |  |  Entity (Scriptname oder ID) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Aktuelle Gesundheit
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Aktuelle Gesundheit |
 
 
 
@@ -4981,7 +4918,7 @@ Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -4998,7 +4935,7 @@ Setzt die Menge an Rohstoffen und die durchschnittliche Auffüllmenge
  in einer Mine.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5031,13 +4968,11 @@ Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Zufälliger Typ
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Zufälliger Typ |
 
 
 
@@ -5049,13 +4984,11 @@ Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Zufälliger Typ
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Zufälliger Typ |
 
 
 
@@ -5067,13 +5000,11 @@ Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
 
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Zufälliger Typ
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Zufälliger Typ |
 
 
 
@@ -5082,20 +5013,18 @@ Zufälliger Typ
 Gibt den Leader des Soldaten zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Entity |  |  Entity (Skriptname oder ID) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Menge an Soldaten
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Menge an Soldaten |
 
 
 
@@ -5104,7 +5033,7 @@ Menge an Soldaten
 Heilt das Entity um die angegebene Menge an Gesundheit.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5122,7 +5051,7 @@ Verwundet ein Entity oder ein Battallion um die angegebene
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5138,7 +5067,7 @@ Verwundet ein Entity oder ein Battallion um die angegebene
 Aktiviert ein Interaktives Objekt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5156,7 +5085,7 @@ Aktiviert ein Interaktives Objekt.
 Deaktiviert ein interaktives Objekt.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5170,7 +5099,7 @@ Deaktiviert ein interaktives Objekt.
 Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5178,12 +5107,11 @@ Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
 | _List | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    Liste von Entities oder Positionen |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-Nähste Entity oder Position
-</ol>
+| Typ | Beschreibung |
+|---|---|
+|  | Nähste Entity oder Position |
 
 
 
@@ -5205,20 +5133,18 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Entity |  |  Entity (Skriptname oder ID) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Positionstabelle {X= x, Y= y, Z= z}
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionstabelle {X= x, Y= y, Z= z} |
 
 
 
@@ -5237,7 +5163,7 @@ Positionstabelle {X= x, Y= y, Z= z}
 Setzt ein Entity auf eine neue Position
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5267,20 +5193,18 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Pos | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Positionstable {X= x, Y= y} |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Position ist valide
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Position ist valide |
 
 
 
@@ -5293,7 +5217,7 @@ Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5301,13 +5225,11 @@ Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
 | _Pos2 |  |  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Entfernung zwischen den Punkten
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Entfernung zwischen den Punkten |
 
 
 
@@ -5326,7 +5248,7 @@ Entfernung zwischen den Punkten
 Rotiert ein Entity, sodass es zum Ziel schaut.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5360,7 +5282,7 @@ Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5368,13 +5290,11 @@ Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
 | _Pos2 |  |  Zweite Vergleichsposition (Skriptname, ID oder Positions-Table) |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-Winkel zwischen den Punkten
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Winkel zwischen den Punkten |
 
 
 
@@ -5393,20 +5313,18 @@ Winkel zwischen den Punkten
 Bestimmt die Durchschnittsposition mehrerer Entities.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | ... |  |  Positionen mit Komma getrennt |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Durchschnittsposition aller Positionen
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Durchschnittsposition aller Positionen |
 
 
 
@@ -5426,7 +5344,7 @@ Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
  zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5441,13 +5359,11 @@ Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
 | _Percentage | <span class="type">number</span> |  Entfernung zu Erster Position |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Position auf Linie
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Position auf Linie |
 
 
 
@@ -5466,7 +5382,7 @@ Position auf Linie
 Gib Positionen im gleichen Abstand auf der Linie zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5481,13 +5397,11 @@ Gib Positionen im gleichen Abstand auf der Linie zurück.
 | _Periode | <span class="type">number</span> |  Anzahl an Positionen |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Positionen auf Linie
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionen auf Linie |
 
 
 
@@ -5506,7 +5420,7 @@ Positionen auf Linie
 Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5524,13 +5438,11 @@ Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Position auf Kreisbahn
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Position auf Kreisbahn |
 
 
 
@@ -5549,7 +5461,7 @@ Position auf Kreisbahn
 Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5571,13 +5483,11 @@ Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Positionend auf Kreisbahn
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Positionend auf Kreisbahn |
 
 
 
@@ -5598,20 +5508,18 @@ Gibt die ID des Quests mit dem angegebenen Namen zurück.  Existiert der
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Quest |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">number</span></span>
-ID des Quest
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID des Quest |
 
 
 
@@ -5622,20 +5530,18 @@ Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _QuestID | <span class="type">number</span> |  ID oder Name des Quest |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Quest existiert
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Quest existiert |
 
 
 
@@ -5644,20 +5550,18 @@ Quest existiert
 Prüft den angegebenen Questnamen auf verbotene Zeichen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Name | <span class="type">number</span> |  Name des Quest |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Name ist gültig
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Name ist gültig |
 
 
 
@@ -5669,7 +5573,7 @@ Lässt den Quest fehlschlagen.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5689,7 +5593,7 @@ Startet den Quest neu.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5707,7 +5611,7 @@ Startet den Quest sofort, sofern er existiert.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5726,7 +5630,7 @@ Unterbricht den Quest.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -5744,7 +5648,7 @@ Gewinnt den Quest.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

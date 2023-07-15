@@ -46,23 +46,19 @@ Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Dialog Definition |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-<li>
-<span><span class="type">function</span></span>
-<a href="#AP">AP</a></li>
-<li>
-<span><span class="type">function</span></span>
-<a href="#ASP">ASP</a></li>
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">function</span> | <a href="#AP">AP</a></li> |
+| <span class="type">function</span> | <a href="#ASP">ASP</a></li> |
 
 
 
@@ -84,20 +80,18 @@ Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
 Prüft ob für den Spieler gerade ein Dialog aktiv ist.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _PlayerID | <span class="type">number</span> |  ID des Spielers |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><span class="type">boolean</span></span>
-Dialog ist aktiv
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Dialog ist aktiv |
 
 
 
@@ -161,7 +155,7 @@ Startet einen Dialog.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -334,20 +328,18 @@ Erstellt eine Seite für einen Dialog.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
 | _Page | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Spezifikation der Seite |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Refernez auf die angelegte Seite
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Refernez auf die angelegte Seite |
 
 
 
@@ -428,7 +420,7 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -459,13 +451,11 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
  |
 
 
-#### Rückgabe:
+**Rückgabe:**
 
-    <ol>
-
-<span><a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a></span>
-Referenz auf die Seite
-</ol>
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Referenz auf die Seite |
 
 
 
@@ -490,7 +480,7 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -508,7 +498,7 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -523,7 +513,7 @@ Ruft die Funktion auf und startet das enthaltene Dialog.
 Prüft, ob ein Dialog beendet ist und startet dann den Quest.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

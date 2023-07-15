@@ -24,7 +24,7 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -79,7 +79,7 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 Erstellt eine Schatztruhe mit einer zufälligen Menge Gold.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -107,7 +107,7 @@ Erstellt eine Schatztruhe mit zufälligen Luxusgütern.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -135,7 +135,7 @@ Erstellt eine Schatztruhe mit zufälligen Gütern.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -164,7 +164,7 @@ Erstellt ein beliebiges IO mit einer zufälligen Menge an Waren
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|

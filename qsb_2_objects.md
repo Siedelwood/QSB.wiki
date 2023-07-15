@@ -40,7 +40,7 @@ Zerstört die Interation mit dem Objekt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -108,7 +108,7 @@ Aktiviert ein Interaktives Objekt, sodass es von den Spielern
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -134,7 +134,7 @@ Deaktiviert ein interaktives Objekt, sodass es nicht mehr von den Spielern
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -156,7 +156,7 @@ Erzeugt eine Beschriftung für Custom Objects.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -191,7 +191,7 @@ Setzt das interaktive Objekt zurück.  Dadurch verhält es sich, wie vor der
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -366,7 +366,7 @@ Erzeugt ein einfaches interaktives Objekt.
 
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
@@ -410,7 +410,7 @@ Erzeugt ein einfaches interaktives Objekt.
 Der Spieler muss bis zu 4 interaktive Objekte benutzen.
 
 
-#### Parameters:
+**Parameters:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
