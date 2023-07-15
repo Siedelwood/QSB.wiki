@@ -7,9 +7,20 @@ Dieses Addon erlaubt es Gebäuden einen Button für Single Reserve und Single Kn
  </ul>
 
 ### API.SetDowngradeCosts (_Amount)
-source/qsb_x_addon_1_singlebuttons.lua.html#127
 
 Setze die Kosten für den Rückbau von Gebäuden
+
+
+### Parameters:
+
+
+_Amount
+
+
+<span class="type">number</span>
+
+
+ Setze Kosten für den Rückbau von Gebäuden
 
 
 
@@ -22,7 +33,7 @@ Setze die Kosten für den Rückbau von Gebäuden
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -36,13 +47,24 @@ Setze die Kosten für den Rückbau von Gebäuden
 
 
 ### API.UseDowngrade (_Flag)
-source/qsb_x_addon_1_singlebuttons.lua.html#97
 
 Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
  Rückbaufunktion erlaubt es dem Spieler bei Stadt- und Rohstoffgebäude
  der Stufe 2 und 3 jeweils eine Stufe zu zerstören. Der überflüssige
  Arbeiter wird entlassen.
 
+
+
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Downgrade nutzen
 
 
 
@@ -55,7 +77,7 @@ Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -69,11 +91,22 @@ Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
 
 
 ### API.UseSingleReserve (_Flag)
-source/qsb_x_addon_1_singlebuttons.lua.html#64
 
 Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglicht
  das Anhalten des Verbrauchs eines Gebäudetyps.
 
+
+
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Single Reserve nutzen
 
 
 
@@ -86,7 +119,7 @@ Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglic
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -100,12 +133,23 @@ Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglic
 
 
 ### API.UseSingleStop (_Flag)
-source/qsb_x_addon_1_singlebuttons.lua.html#33
 
 Aktiviert oder deaktiviert die Single Stop Buttons.  Single Stop ermöglicht
  das Anhalten eines einzelnen Betriebes, anstelle des Anhaltens aller
  Betriebe des gleichen Typs.
 
+
+
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Single Stop nutzen
 
 
 
@@ -118,7 +162,7 @@ Aktiviert oder deaktiviert die Single Stop Buttons.  Single Stop ermöglicht
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 

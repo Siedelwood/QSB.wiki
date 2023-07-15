@@ -21,25 +21,100 @@ Ermöglicht die Nutzung von verschiedenen Anzeigeeffekte.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_1_guieffects.lua.html#52
 
 Events, auf die reagiert werden kann.
+
+
+CinematicActivated
+
+
+  Ein Kinoevent wurde aktiviert (Parameter: KinoEventID, PlayerID)
+
+
+CinematicConcluded
+
+
+  Ein Kinoevent wurde deaktiviert (Parameter: KinoEventID, PlayerID)
+
+
+BorderScrollLocked
+
+
+  Scrollen am Bildschirmrand wurde gesperrt (Parameter: PlayerID)
+
+
+BorderScrollReset
+
+
+   Scrollen am Bildschirmrand wurde freigegeben (Parameter: PlayerID)
+
+
+GameInterfaceShown
+
+
+  Die Spieloberfläche wird angezeigt (Parameter: PlayerID)
+
+
+GameInterfaceHidden
+
+
+ Die Spieloberfläche wird ausgeblendet (Parameter: PlayerID)
+
+
+ImageScreenShown
+
+
+
+<pre><code>Der schwarze Hintergrund wird angezeigt (Parameter: PlayerID)
+</code></pre>
+
+
+
+ImageScreenHidden
+
+
+   Der schwarze Hintergrund wird ausgeblendet (Parameter: PlayerID)
+
+
+TypewriterStarted
+
+
+   Ein Schreibmaschineneffekt beginnt (Parameter: PlayerID, DataTable)
+
+
+TypewriterEnded
+
+
+
+<pre><code> Ein Schreibmaschineneffekt endet (Parameter: PlayerID, DataTable)
+</code></pre>
+
 
 
 
 
 
 ### API.ActivateBorderScroll (_PlayerID)
-source/qsb_1_guieffects.lua.html#154
 
 Akliviert border Scroll wieder und löst die Fixierung auf ein Entity auf.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.ActivateImageScreen (_PlayerID, _Image, _Red, _Green, _Blue, _Alpha)
-source/qsb_1_guieffects.lua.html#77
 
 Blendet eine Graphic über der Spielwelt aber hinter dem Interface ein.
  Die Grafik muss im 16:9-Format sein. Bei 4:3-Auflösungen wird
@@ -47,74 +122,237 @@ Blendet eine Graphic über der Spielwelt aber hinter dem Interface ein.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Image
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Pfad zur Grafik
+
+
+_Red
+
+
+<span class="type">number</span>
+
+
+   (Optional) Rotwert (Standard: 255)
+
+
+_Green
+
+
+<span class="type">number</span>
+
+
+ (Optional) Grünwert (Standard: 255)
+
+
+_Blue
+
+
+<span class="type">number</span>
+
+
+  (Optional) Blauwert (Standard: 255)
+
+
+_Alpha
+
+
+<span class="type">number</span>
+
+
+ (Optional) Alphawert (Standard: 255)
+
+
 
 
 
 ### API.ActivateNormalInterface (_PlayerID)
-source/qsb_1_guieffects.lua.html#118
 
 Zeigt das normale Interface an.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.DeactivateBorderScroll (_PlayerID, _Position)
-source/qsb_1_guieffects.lua.html#173
 
 Deaktiviert Randscrollen und setzt die Kamera optional auf das Ziel
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Position
+
+
+<span class="type">number</span>
+
+
+ (Optional) Entity auf das die Kamera schaut
 
 
 
 
 
 ### API.DeactivateImageScreen (_PlayerID)
-source/qsb_1_guieffects.lua.html#100
 
 Deaktiviert ein angezeigtes Bild, wenn dieses angezeigt wird.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.DeactivateNormalInterface (_PlayerID)
-source/qsb_1_guieffects.lua.html#136
 
 Blendet das normale Interface aus.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.FinishCinematicEvent (_Name, _PlayerID)
-source/qsb_1_guieffects.lua.html#216
 
 Propagiert das Ende des Kinoevent.
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Bezeichner
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.GetCinematicEvent (_Identifier, _PlayerID)
-source/qsb_1_guieffects.lua.html#235
 
 Gibt den Zustand des Kinoevent zurück.
+
+
+### Parameters:
+
+
+_Identifier
+
+
+
+<pre><code>        Bezeichner oder ID
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.IsCinematicEventActive (_PlayerID)
-source/qsb_1_guieffects.lua.html#260
 
 Prüft ob gerade ein Kinoevent für den Spieler aktiv ist.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.StartCinematicEvent (_Name, _PlayerID)
-source/qsb_1_guieffects.lua.html#199
 
 Propagiert den Beginn des Kinoevent und bindet es an den Spieler.
 
@@ -122,11 +360,34 @@ Propagiert den Beginn des Kinoevent und bindet es an den Spieler.
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Bezeichner
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
 
 
 
 ### API.StartTypewriter (_Data)
-source/qsb_1_guieffects.lua.html#361
 
 Blendet einen Text Zeichen für Zeichen ein.
 
@@ -196,10 +457,22 @@ Blendet einen Text Zeichen für Zeichen ein.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Konfiguration
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

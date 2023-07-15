@@ -28,16 +28,23 @@ Ermöglicht, die Anzeige von Menüoptionen zu steuern.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_1_guicontrol.lua.html#42
 
 Events, auf die reagiert werden kann.
+
+
+BuildingPlaced
+
+
+
+<pre><code>  Ein Gebäude wurde in Auftrag gegeben. (Parameter: EntityID, PlayerID)
+</code></pre>
+
 
 
 
 
 
 ### API.AddShortcutEntry (_Key, _Description)
-source/qsb_1_guicontrol.lua.html#219
 
 Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
@@ -48,29 +55,74 @@ Fügt eine Beschreibung zu einem benutzerdefinierten Hotkey hinzu.
 
 
 
+### Parameters:
+
+
+_Key
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>     Tastenkombination
+</code></pre>
+
+
+
+_Description
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Beschreibung des Hotkey
+
+
 
 
 
 ### API.GetPlayerName (_PlayerID)
-source/qsb_1_guicontrol.lua.html#76
 
 Gibt den Namen des Spielers zurück.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.GetTerritoryName (_TerritoryID)
-source/qsb_1_guicontrol.lua.html#51
 
 Gibt den Namen des Territoriums zurück.
+
+
+### Parameters:
+
+
+_TerritoryID
+
+
+<span class="type">number</span>
+
+
+ ID des Territoriums
 
 
 
 
 
 ### API.HideBuildMenu (_Flag)
-source/qsb_1_guicontrol.lua.html#528
 
 Versteckt das Baumenü oder blendet es ein.
 
@@ -79,11 +131,22 @@ Versteckt das Baumenü oder blendet es ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideBuyTerritory (_Flag)
-source/qsb_1_guicontrol.lua.html#446
 
 Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 
@@ -92,11 +155,22 @@ Versteckt den Button zum Territorienkauf oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideDiplomacyMenu (_Flag)
-source/qsb_1_guicontrol.lua.html#392
 
 Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
 
@@ -105,11 +179,22 @@ Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideKnightAbility (_Flag)
-source/qsb_1_guicontrol.lua.html#464
 
 Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 
@@ -118,11 +203,22 @@ Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideKnightButton (_Flag)
-source/qsb_1_guicontrol.lua.html#483
 
 Versteckt den Button zur Heldenselektion oder blendet ihn ein.
 
@@ -131,11 +227,22 @@ Versteckt den Button zur Heldenselektion oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideMinimap (_Flag)
-source/qsb_1_guicontrol.lua.html#355
 
 Graut die Minimap aus oder macht sie wieder verwendbar.
 
@@ -144,11 +251,22 @@ Graut die Minimap aus oder macht sie wieder verwendbar.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideProductionMenu (_Flag)
-source/qsb_1_guicontrol.lua.html#410
 
 Versteckt den Button des Produktionsmenü oder blendet ihn ein.
 
@@ -157,11 +275,22 @@ Versteckt den Button des Produktionsmenü oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideSelectionButton (_Flag)
-source/qsb_1_guicontrol.lua.html#508
 
 Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 
@@ -170,11 +299,22 @@ Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideToggleMinimap (_Flag)
-source/qsb_1_guicontrol.lua.html#374
 
 Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
 
@@ -183,11 +323,22 @@ Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.HideWeatherMenu (_Flag)
-source/qsb_1_guicontrol.lua.html#428
 
 Versteckt den Button des Wettermenüs oder blendet ihn ein.
 
@@ -196,20 +347,42 @@ Versteckt den Button des Wettermenüs oder blendet ihn ein.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Widget versteckt
+
+
 
 
 
 ### API.RemoveShortcutEntry (_ID)
-source/qsb_1_guicontrol.lua.html#240
 
 Entfernt eine Beschreibung eines benutzerdefinierten Hotkeys.
+
+
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ Index in Table
 
 
 
 
 
 ### API.SetIcon (_WidgetID, _Coordinates, _Size, _Name)
-source/qsb_1_guicontrol.lua.html#293
 
 Setzt einen Icon aus einer Icon Matrix.
 
@@ -235,10 +408,49 @@ Setzt einen Icon aus einer Icon Matrix.
 
 
 
+### Parameters:
+
+
+_WidgetID
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Widgetpfad oder ID
+
+
+_Coordinates
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Koordinaten [Format: {x, y, addon}]
+
+
+_Size
+
+
+<span class="type">number</span>
+
+
+ (Optional) Größe des Icon
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ (Optional) Base Name der Icon Matrix
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -258,16 +470,53 @@ Setzt einen Icon aus einer Icon Matrix.
 
 
 ### API.SetPlayerColor (_PlayerID, _Color, _Logo, _Pattern)
-source/qsb_1_guicontrol.lua.html#135
 
 Setzt eine andere Spielerfarbe.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Color
+
+
+<span class="type">number</span>
+
+
+ Spielerfarbe
+
+
+_Logo
+
+
+<span class="type">number</span>
+
+
+ Logo (optional)
+
+
+_Pattern
+
+
+<span class="type">number</span>
+
+
+ Pattern (optional)
 
 
 
 
 
 ### API.SetPlayerName (_PlayerID, _Name)
-source/qsb_1_guicontrol.lua.html#110
 
 Gibt dem Spieler einen neuen Namen.
 
@@ -276,11 +525,31 @@ Gibt dem Spieler einen neuen Namen.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Spielers
+
+
 
 
 
 ### API.SetPlayerPortrait (_PlayerID, _Portrait)
-source/qsb_1_guicontrol.lua.html#184
 
 Setzt das Portrait eines Spielers.
 
@@ -301,10 +570,31 @@ Setzt das Portrait eines Spielers.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Portrait
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Models
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -320,13 +610,69 @@ Setzt das Portrait eines Spielers.
 
 
 ### API.SetTooltipCosts (_Title, _Text, _DisabledText, _Costs, _InSettlement)
-source/qsb_1_guicontrol.lua.html#339
 
 Ändert den Beschreibungstext und die Kosten eines Button.
 
  Wichtig ist zu beachten, dass diese Funktion in der Tooltip-Funktion des
  Button oder Icon ausgeführt werden muss.
 
+
+
+### Parameters:
+
+
+_Title
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>    Titel des Tooltip
+</code></pre>
+
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>     Text des Tooltip
+</code></pre>
+
+
+
+_DisabledText
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Textzusatz wenn inaktiv
+
+
+_Costs
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+
+<pre><code>    Kostentabelle
+</code></pre>
+
+
+
+_InSettlement
+
+
+<span class="type">boolean</span>
+
+
+ Kosten in Siedlung suchen
 
 
 
@@ -343,7 +689,6 @@ source/qsb_1_guicontrol.lua.html#339
 
 
 ### API.SetTooltipNormal (_Title, _Text, _DisabledText)
-source/qsb_1_guicontrol.lua.html#317
 
 Ändert den Beschreibungstext eines Button oder eines Icon.
 
@@ -357,11 +702,46 @@ source/qsb_1_guicontrol.lua.html#317
 
 
 
+### Parameters:
+
+
+_Title
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>    Titel des Tooltip
+</code></pre>
+
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>     Text des Tooltip
+</code></pre>
+
+
+
+_DisabledText
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Textzusatz wenn inaktiv
+
+
 
 
 
 ### API.SpeedLimitActivate (_Flag)
-source/qsb_1_guicontrol.lua.html#553
 
 Setzt die Spielgeschwindigkeit auf Stufe 1 fest oder gibt sie wieder frei.
 
@@ -371,10 +751,22 @@ Setzt die Spielgeschwindigkeit auf Stufe 1 fest oder gibt sie wieder frei.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Speedbremse ist aktiv
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

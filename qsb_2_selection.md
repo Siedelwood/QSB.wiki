@@ -19,24 +19,40 @@ Die Optionen für selektierte Einheiten können individualisiert werden.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_2_selection.lua.html#35
 
 Events, auf die reagiert werden kann.
+
+
+SelectionChanged
+
+
+ Die Selektion hat sich geändert (Parameter: PlayerID, OldIdList, NewIdList)
 
 
 
 
 
 ### API.DisableReleaseSiegeEngines (_Flag)
-source/qsb_2_selection.lua.html#64
 
 Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Deaktiviert (false) / Aktiviert (true)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -47,15 +63,26 @@ Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 
 ### API.DisableReleaseSoldiers (_Flag)
-source/qsb_2_selection.lua.html#83
 
 Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Deaktiviert (false) / Aktiviert (true)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -66,15 +93,26 @@ Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 
 ### API.DisableReleaseThieves (_Flag)
-source/qsb_2_selection.lua.html#45
 
 Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Deaktiviert (false) / Aktiviert (true)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -85,15 +123,26 @@ Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 
 ### API.GetSelectedEntities (_PlayerID)
-source/qsb_2_selection.lua.html#158
 
 Gibt alle selektierten Entities zurück.
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -104,7 +153,6 @@ Gibt alle selektierten Entities zurück.
 
 
 ### API.GetSelectedEntity (_PlayerID)
-source/qsb_2_selection.lua.html#138
 
 Gibt die ID des selektierten Entity zurück.
 
@@ -113,10 +161,22 @@ Gibt die ID des selektierten Entity zurück.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -127,15 +187,35 @@ Gibt die ID des selektierten Entity zurück.
 
 
 ### API.IsEntityInSelection (_Entity, _PlayerID)
-source/qsb_2_selection.lua.html#107
 
 Prüft ob das Entity selektiert ist.
 
 
+### Parameters:
+
+
+_Entity
 
 
 
-### Beispiel:
+<pre><code>            Entity das selektiert sein soll (Skriptname oder ID)
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des selektierenden Spielers
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 

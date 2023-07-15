@@ -6,33 +6,99 @@ Es kann in den Ablauf von Kauf und Verkauf eingegriffen werden.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_1_trade.lua.html#19
 
 Events, auf die reagiert werden kann.
+
+
+GoodsPurchased
+
+
+ Güter werden bei einem Händler gekauft (Parameter: OfferID, TraderType, GoodType, OfferGoodAmount, Price, PlayerID, TraderPlayerID)
+
+
+GoodsSold
+
+
+
+<pre><code>  Güter werden im eigenen Lagerhaus verkauft (Parameter: TraderType, GoodType, GoodAmount, Price, PlayerID, TargetPlayerID)
+</code></pre>
+
 
 
 
 
 
 ### QSB.TraderTypes
-source/qsb_1_trade.lua.html#29
 
 Typen der Händler
+
+
+GoodTrader
+
+
+
+<pre><code>    Es werden Güter verkauft
+</code></pre>
+
+
+
+MercenaryTrader
+
+
+   Es werden Söldner verkauft
+
+
+EntertainerTrader
+
+
+ Es werden Entertainer verkauft
+
+
+Unknown
+
+
+
+<pre><code>       Unbekannter Typ (Fehler)
+</code></pre>
+
 
 
 
 
 
 ### API.AddEntertainerOffer (_VendorID, _OfferType)
-source/qsb_1_trade.lua.html#680
 
 Lässt einen NPC-Spieler einen Entertainer anbieten.
 
 
+### Parameters:
+
+
+_VendorID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>Spieler-ID des Verkäufers
+</code></pre>
+
+
+
+_OfferType
+
+
+<span class="type">number</span>
+
+
+   Typ des Entertainer
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -44,15 +110,56 @@ Lässt einen NPC-Spieler einen Entertainer anbieten.
 
 
 ### API.AddGoodOffer (_VendorID, _OfferType, _OfferAmount, _RefreshRate)
-source/qsb_1_trade.lua.html#556
 
 Lässt einen NPC-Spieler Waren anbieten.
 
 
+### Parameters:
+
+
+_VendorID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>Spieler-ID des Verkäufers
+</code></pre>
+
+
+
+_OfferType
+
+
+<span class="type">number</span>
+
+
+   Typ der Angebote
+
+
+_OfferAmount
+
+
+<span class="type">number</span>
+
+
+ Menge an Angeboten
+
+
+_RefreshRate
+
+
+<span class="type">number</span>
+
+
+ (Optional) Regenerationsrate des Angebot
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -64,7 +171,6 @@ Lässt einen NPC-Spieler Waren anbieten.
 
 
 ### API.AddMercenaryOffer (_VendorID, _OfferType, _OfferAmount, _RefreshRate)
-source/qsb_1_trade.lua.html#620
 
 Lässt einen NPC-Spieler Söldner anbieten.
 
@@ -72,10 +178,52 @@ Lässt einen NPC-Spieler Söldner anbieten.
 
 
 
+### Parameters:
+
+
+_VendorID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>Spieler-ID des Verkäufers
+</code></pre>
+
+
+
+_OfferType
+
+
+<span class="type">number</span>
+
+
+   Typ der Söldner
+
+
+_OfferAmount
+
+
+<span class="type">number</span>
+
+
+ Menge an Söldnern
+
+
+_RefreshRate
+
+
+<span class="type">number</span>
+
+
+ (Optional) Regenerationsrate des Angebot
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -87,17 +235,28 @@ Lässt einen NPC-Spieler Söldner anbieten.
 
 
 ### API.GetOfferCount (_PlayerID)
-source/qsb_1_trade.lua.html#757
 
 Gibt die Menge an Angeboten im Lagerhaus des Spielers zurück.  Wenn
  der Spieler kein Lagerhaus hat, wird 0 zurückgegeben.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -109,7 +268,6 @@ Gibt die Menge an Angeboten im Lagerhaus des Spielers zurück.  Wenn
 
 
 ### API.GetOfferInformation (_PlayerID)
-source/qsb_1_trade.lua.html#738
 
 Gibt die Angebotsinformationen des Spielers aus.  In dem Table stehen
  ID des Spielers, ID des Lagerhaus, Menge an Angeboten insgesamt und
@@ -117,10 +275,22 @@ Gibt die Angebotsinformationen des Spielers aus.  In dem Table stehen
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -143,15 +313,35 @@ Gibt die Angebotsinformationen des Spielers aus.  In dem Table stehen
 
 
 ### API.GetTradeOfferWaggonAmount (_PlayerID, _GoodOrEntityType)
-source/qsb_1_trade.lua.html#799
 
 Gibt die aktuelle Anzahl an Angeboten des Typs zurück.
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID
+
+
+_GoodOrEntityType
+
+
+<span class="type">number</span>
+
+
+ Warentyp oder Entitytyp
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -163,16 +353,36 @@ Gibt die aktuelle Anzahl an Angeboten des Typs zurück.
 
 
 ### API.IsGoodOrUnitOffered (_PlayerID, _GoodOrEntityType)
-source/qsb_1_trade.lua.html#779
 
 Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
  Verkauf angeboten wird.
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID
+
+
+_GoodOrEntityType
+
+
+<span class="type">number</span>
+
+
+ Warentyp oder Entitytyp
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -186,7 +396,6 @@ Gibt zurück, ob das Angebot vom angegebenen Spieler im Lagerhaus zum
 
 
 ### API.ModifyTradeOffer (_PlayerID, _GoodOrEntityType, _NewAmount)
-source/qsb_1_trade.lua.html#852
 
 Ändert die aktuelle Menge des Angebots im Händelrgebäude.
 
@@ -199,10 +408,40 @@ source/qsb_1_trade.lua.html#852
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID
+
+
+_GoodOrEntityType
+
+
+<span class="type">number</span>
+
+
+ ID des Händlers im Gebäude
+
+
+_NewAmount
+
+
+<span class="type">number</span>
+
+
+ Neue Menge an Angeboten
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -218,7 +457,6 @@ source/qsb_1_trade.lua.html#852
 
 
 ### API.PurchaseSetBasePriceForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#121
 
 Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
  den angegebenen Spieler.
@@ -240,10 +478,31 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -254,7 +513,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 ### API.PurchaseSetConditionForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#250
 
 Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
  Bedingungen betreffen nur den angegebenen Spieler.
@@ -277,10 +535,31 @@ Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Evaluationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -291,7 +570,6 @@ Setzt eine Funktion zur Festlegung spezieller Ankaufsbedingungen.  Diese
 
 
 ### API.PurchaseSetDefaultBasePrice (_Function)
-source/qsb_1_trade.lua.html#153
 
 Setzt die Funktion zur Bestimmung des Basispreis.
  Die Funktion muss den Basispreis der Ware zurückgeben.
@@ -309,10 +587,22 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -323,7 +613,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 ### API.PurchaseSetDefaultCondition (_Function)
-source/qsb_1_trade.lua.html#283
 
 Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
  Die Funktion muss true zurückgeben, wenn verkauft werden darf.
@@ -342,10 +631,22 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Evaluationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -356,7 +657,6 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 ### API.PurchaseSetDefaultInflation (_Function)
-source/qsb_1_trade.lua.html#219
 
 Setzt die Funktion zur Berechnung der Preisinflation.
  Die Funktion muss den von der Inflation beeinflussten Preis zurückgeben.
@@ -376,10 +676,22 @@ Setzt die Funktion zur Berechnung der Preisinflation.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -390,7 +702,6 @@ Setzt die Funktion zur Berechnung der Preisinflation.
 
 
 ### API.PurchaseSetDefaultTraderAbility (_Function)
-source/qsb_1_trade.lua.html#91
 
 Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
  Helden.  Die Funktion muss den angepassten Preis zurückgeben.
@@ -409,10 +720,22 @@ Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -423,7 +746,6 @@ Setzt die allgemeine Funktion zur Kalkulation des Einkaufspreisfaktors des
 
 
 ### API.PurchaseSetInflationForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#185
 
 Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
  nur den angegebenen Spieler.
@@ -447,10 +769,31 @@ Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -461,7 +804,6 @@ Setzt die Funktion zur Berechnung der Preisinflation.  Die Änderung betrifft
 
 
 ### API.PurchaseSetTraderAbilityForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#58
 
 Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
  Änderung betrifft nur den angegebenen Spieler.
@@ -484,10 +826,31 @@ Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -498,17 +861,37 @@ Setzt die Funktion zur Kalkulation des Einkaufspreisfaktors des Helden.  Die
 
 
 ### API.RemoveTradeOffer (_PlayerID, _GoodOrEntityType)
-source/qsb_1_trade.lua.html#822
 
 Entfernt das Angebot vom Lagerhaus des Spielers, wenn es vorhanden
  ist.  Es wird immer nur das erste Angebot des Typs entfernt.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID
+
+
+_GoodOrEntityType
+
+
+<span class="type">number</span>
+
+
+ Warentyp oder Entitytyp
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -520,7 +903,6 @@ Entfernt das Angebot vom Lagerhaus des Spielers, wenn es vorhanden
 
 
 ### API.SaleSetBasePriceForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#377
 
 Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
  den angegebenen Spieler.
@@ -542,10 +924,31 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -556,7 +959,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.  Die Änderung betrifft nur
 
 
 ### API.SaleSetConditionForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#506
 
 Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
  Bedingungen betreffen nur den angegebenen Spieler.
@@ -579,10 +981,31 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Evaluationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -593,7 +1016,6 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.  Diese
 
 
 ### API.SaleSetDefaultBasePrice (_Function)
-source/qsb_1_trade.lua.html#409
 
 Setzt die Funktion zur Bestimmung des Basispreis.
  Die Funktion muss den Basispreis der Ware zurückgeben.
@@ -611,10 +1033,22 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -625,7 +1059,6 @@ Setzt die Funktion zur Bestimmung des Basispreis.
 
 
 ### API.SaleSetDefaultCondition (_Function)
-source/qsb_1_trade.lua.html#539
 
 Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
  Die Funktion muss true zurückgeben, wenn verkauft werden darf.
@@ -644,10 +1077,22 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Evaluationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -658,7 +1103,6 @@ Setzt eine Funktion zur Festlegung spezieller Verkaufsbedingungen.
 
 
 ### API.SaleSetDefaultDeflation (_Function)
-source/qsb_1_trade.lua.html#475
 
 Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
  Die Funktion muss den von der Deflation beeinflussten Erlös zurückgeben.
@@ -678,10 +1122,22 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -692,7 +1148,6 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.
 
 
 ### API.SaleSetDefaultTraderAbility (_Function)
-source/qsb_1_trade.lua.html#347
 
 Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
  Die Funktion muss den angepassten Preis zurückgeben.
@@ -711,10 +1166,22 @@ Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -725,7 +1192,6 @@ Setzt die allgemeine Funktion zur Kalkulation des Verkreisfaktors des Helden.
 
 
 ### API.SaleSetDeflationForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#441
 
 Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
  betrifft nur den angegebenen Spieler.
@@ -749,10 +1215,31 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -763,7 +1250,6 @@ Setzt die Funktion zur Berechnung des minimalen Verkaufserlös.  Die Änderung
 
 
 ### API.SaleSetTraderAbilityForPlayer (_PlayerID, _Function)
-source/qsb_1_trade.lua.html#314
 
 Setzt die Funktion zur Kalkulation des Verkreisfaktors des Helden.  Die
  Änderung betrifft nur den angegebenen Spieler.
@@ -786,10 +1272,31 @@ Setzt die Funktion zur Kalkulation des Verkreisfaktors des Helden.  Die
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Player ID des Händlers
+
+
+_Function
+
+
+<span class="type">number</span>
+
+
+ Kalkulationsfunktion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

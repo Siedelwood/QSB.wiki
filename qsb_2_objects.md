@@ -1,16 +1,55 @@
 # Module <code>qsb_2_objects</code>
-Der Spieler muss bis zu 4 interaktive Objekte benutzen.
+Erweitert die Möglichkeiten für die interaktiven Objekte.
+ <b>Befehle:</b><br>
+ <i>Diese Befehle können über die Konsole (SHIFT + ^) eingegeben werden, wenn
+ der Debug Mode aktiviert ist.</i><br>
+ <table border="1">
+ <tr>
+ <td><b>Befehl</b></td>
+ <td><b>Parameter</b></td>
+ <td><b>Beschreibung</b></td>
+ </tr>
+ <tr>
+ <td>enableobject</td>
+ <td>ScriptName</td>
+ <td>Aktiviert das interaktive Objekt.</td>
+ </tr>
+ <tr>
+ <td>disableobject</td>
+ <td>ScriptName</td>
+ <td>Deaktiviert das interactive Objekt</td>
+ </tr>
+ <tr>
+ <td>initobject</td>
+ <td>ScriptName</td>
+ <td>Initialisiert ein interaktives Objekt grundlegend, sodass es benutzt werden kann.</td>
+ </tr>
+ </table></p>
 
-
-
+<p> <b>Vorausgesetzte Module:</b>
+ <ul>
+ <li><a href="qsb.html">(0) Basismodul</a></li>
+ <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
+ </ul>
 
 ### API.DisposeObject (_ScriptName)
-source/qsb_2_objects.lua.html#315
 
 Zerstört die Interation mit dem Objekt.
 
  <b>Hinweis</b>: Das Entity selbst wird nicht zerstört.
 
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Objektes
 
 
 
@@ -29,7 +68,7 @@ Zerstört die Interation mit dem Objekt.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -40,16 +79,231 @@ Zerstört die Interation mit dem Objekt.
 
 
 ### QSB.ScriptEvents
-source/qsb_2_objects.lua.html#144
 
 Events, auf die reagiert werden kann.
 
 
+ObjectClicked
 
+
+
+<pre><code> Der Spieler klickt auf den Button des IO (Parameter: ScriptName, KnightID, PlayerID)
+</code></pre>
+
+
+
+ObjectInteraction
+
+
+ Es wird mit einem interaktiven Objekt interagiert (Parameter: ScriptName, KnightID, PlayerID)
+
+
+ObjectDelete
+
+
+
+<pre><code>  Eine Interaktion wird von einem Objekt entfernt (Parameter: ScriptName)
+</code></pre>
+
+
+
+ObjectReset
+
+
+
+<pre><code>   Der Zustand eines interaktiven Objekt wird zurückgesetzt (Parameter: ScriptName)
+</code></pre>
+
+
+
+
+
+
+### API.InteractiveObjectActivate (_ScriptName, _State, ...)
+
+Aktiviert ein Interaktives Objekt, sodass es von den Spielern
+ aktiviert werden kann.
+
+ Optional kann das Objekt nur für einen bestimmten Spieler aktiviert werden.
+
+ Der State bestimmt, ob es immer aktiviert werden kann, oder ob der Spieler
+ einen Helden benutzen muss. Wird der Parameter weggelassen, muss immer ein
+ Held das Objekt aktivieren.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Objektes
+
+
+_State
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>  State des Objektes
+</code></pre>
+
+
+
+...
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>     (Optional) Liste mit PlayerIDs
+</code></pre>
+
+
+
+
+
+
+### API.InteractiveObjectDeactivate (_ScriptName, ...)
+
+Deaktiviert ein interaktives Objekt, sodass es nicht mehr von den Spielern
+ benutzt werden kann.
+
+ Optional kann das Objekt nur für einen bestimmten Spieler deaktiviert werden.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Scriptname des Objektes
+
+
+...
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>     (Optional) Liste mit PlayerIDs
+</code></pre>
+
+
+
+
+
+
+### API.InteractiveObjectSetQuestName (_Key, _Text)
+
+Erzeugt eine Beschriftung für Custom Objects.
+
+ Im Questfenster werden die Namen von Custom Objects als ungesetzt angezeigt.
+ Mit dieser Funktion kann ein Name angelegt werden.
+
+
+
+### Parameters:
+
+
+_Key
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Typname des Entity
+
+
+_Text
+
+
+ Text der Beschriftung
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #1: Einfache Beschriftung
+</span>API.InteractiveObjectSetQuestName(<span class="string">"D_X_ChestOpenEmpty"</span>, <span class="string">"Leere Schatztruhe"</span>);</pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #1: Multilinguale Beschriftung
+</span>API.InteractiveObjectSetQuestName(<span class="string">"D_X_ChestClosed"</span>, {de = <span class="string">"Schatztruhe"</span>, en = <span class="string">"Treasure"</span>});</pre></li>
+
+
+</ul>
+
+
+### API.ResetObject (_ScriptName)
+
+Setzt das interaktive Objekt zurück.  Dadurch verhält es sich, wie vor der
+ Aktivierung durch den Spieler.
+
+ <b>Hinweis</b>: Das Objekt muss wieder per Skript aktiviert werden, damit es
+ im Spiel ausgelöst werden.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Objektes
+
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<li><a href="qsb_2_objects.html#API.SetupObject">API.SetupObject</a></li>
+
+
+<li><a href="qsb_2_objects.html#API.InteractiveObjectActivate">API.InteractiveObjectActivate</a></li>
+
+
+<li><a href="qsb_2_objects.html#API.InteractiveObjectDeactivate">API.InteractiveObjectDeactivate</a></li>
+
+
+</ul>
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.ResetObject(<span class="string">"MyObject"</span>);</pre>
+
+
+</ul>
 
 
 ### API.SetupObject (_Description)
-source/qsb_2_objects.lua.html#296
 
 Erzeugt ein einfaches interaktives Objekt.
 
@@ -189,6 +443,18 @@ Erzeugt ein einfaches interaktives Objekt.
 
 
 
+### Parameters:
+
+
+_Description
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Beschreibung
+
+
 
 
 ### Verwandte Themen:
@@ -208,7 +474,7 @@ Erzeugt ein einfaches interaktives Objekt.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -222,101 +488,50 @@ Erzeugt ein einfaches interaktives Objekt.
 </ul>
 
 
-### API.ResetObject (_ScriptName)
-source/qsb_2_objects.lua.html#337
+### Goal_ActivateSeveralObjects (_Object1, _Object2, _Object3, _Object4)
 
-Setzt das interaktive Objekt zurück.  Dadurch verhält es sich, wie vor der
- Aktivierung durch den Spieler.
-
- <b>Hinweis</b>: Das Objekt muss wieder per Skript aktiviert werden, damit es
- im Spiel ausgelöst werden.
+Der Spieler muss bis zu 4 interaktive Objekte benutzen.
 
 
+### Parameters:
 
 
-
-### Verwandte Themen:
-<ul>
+_Object1
 
 
-<li><a href="qsb_2_objects.html#API.SetupObject">API.SetupObject</a></li>
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
-<li><a href="qsb_2_objects.html#API.InteractiveObjectActivate">API.InteractiveObjectActivate</a></li>
+ Erstes Objekt
 
 
-<li><a href="qsb_2_objects.html#API.InteractiveObjectDeactivate">API.InteractiveObjectDeactivate</a></li>
+_Object2
 
 
-</ul>
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
-
-### Beispiel:
-<ul>
+ (optional) Zweites Objekt
 
 
-<pre class="example">API.ResetObject(<span class="string">"MyObject"</span>);</pre>
+_Object3
 
 
-</ul>
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
-### API.InteractiveObjectActivate (_ScriptName, _State, ...)
-source/qsb_2_objects.lua.html#360
+ (optional) Drittes Objekt
 
-Aktiviert ein Interaktives Objekt, sodass es von den Spielern
- aktiviert werden kann.
 
- Optional kann das Objekt nur für einen bestimmten Spieler aktiviert werden.
+_Object4
 
- Der State bestimmt, ob es immer aktiviert werden kann, oder ob der Spieler
- einen Helden benutzen muss. Wird der Parameter weggelassen, muss immer ein
- Held das Objekt aktivieren.
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ (optional) Viertes Objekt
 
 
 
-
-
-
-### API.InteractiveObjectDeactivate (_ScriptName, ...)
-source/qsb_2_objects.lua.html#396
-
-Deaktiviert ein interaktives Objekt, sodass es nicht mehr von den Spielern
- benutzt werden kann.
-
- Optional kann das Objekt nur für einen bestimmten Spieler deaktiviert werden.
-
-
-
-
-
-
-### API.InteractiveObjectSetQuestName (_Key, _Text)
-source/qsb_2_objects.lua.html#440
-
-Erzeugt eine Beschriftung für Custom Objects.
-
- Im Questfenster werden die Namen von Custom Objects als ungesetzt angezeigt.
- Mit dieser Funktion kann ein Name angelegt werden.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #1: Einfache Beschriftung
-</span>API.InteractiveObjectSetQuestName(<span class="string">"D_X_ChestOpenEmpty"</span>, <span class="string">"Leere Schatztruhe"</span>);</pre></li>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #1: Multilinguale Beschriftung
-</span>API.InteractiveObjectSetQuestName(<span class="string">"D_X_ChestClosed"</span>, {de = <span class="string">"Schatztruhe"</span>, en = <span class="string">"Treasure"</span>});</pre></li>
-
-
-</ul>
 
 

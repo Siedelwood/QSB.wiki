@@ -1,11 +1,13 @@
 # Module <code>qsb_2_newbehavior</code>
-Die neuen Behavior für den Editor.
-
-
-
+Dieses Modul fügt neue Behavior für den Editor hinzu.
+ <p><b>Vorausgesetzte Module:</b></p>
+ <ul>
+ <li><a href="qsb.html">(0) Basismodul</a></li>
+ <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
+ <li><a href="modules.QSB_1_Entity.QSB_1_Entity.html">(1) Entitätensteuerung</a></li>
+ </ul>
 
 ### Goal_AmmunitionAmount (_ScriptName, _Relation, _Amount)
-source/qsb_2_newbehavior.lua.html#143
 
 Es muss eine Menge an Munition in der Kriegsmaschine erreicht werden.
 
@@ -17,22 +19,68 @@ Es muss eine Menge an Munition in der Kriegsmaschine erreicht werden.
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Name des Kriegsgerät
+
+
+_Relation
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>Mengenrelation
+</code></pre>
+
+
+
+_Amount
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>  Menge an Munition
+</code></pre>
+
+
+
 
 
 
 ### Goal_CityReputation (_Reputation)
-source/qsb_2_newbehavior.lua.html#212
 
 Der Spieler muss mindestens den angegebenen Ruf erreichen.  Der Ruf muss
  in Prozent angegeben werden (ohne %-Zeichen).
 
 
 
+### Parameters:
+
+
+_Reputation
+
+
+<span class="type">number</span>
+
+
+ Benötigter Ruf
+
+
 
 
 
 ### Goal_DestroySoldiers (_PlayerA, _PlayerB, _Amount)
-source/qsb_2_newbehavior.lua.html#960
 
 Ein beliebiger Spieler muss Soldaten eines anderen Spielers zerstören.
 
@@ -42,11 +90,31 @@ Ein beliebiger Spieler muss Soldaten eines anderen Spielers zerstören.
 
 
 
+### Parameters:
+
+
+_PlayerA
+
+
+ Angreifende Partei
+
+
+_PlayerB
+
+
+ Zielpartei
+
+
+_Amount
+
+
+ Menga an Soldaten
+
+
 
 
 
 ### Goal_DestroySpawnedEntities (_SpawnPoint, _Amount, _Prefixed)
-source/qsb_2_newbehavior.lua.html#293
 
 Eine Menge an Entities des angegebenen Spawnpoint muss zerstört werden.
 
@@ -62,21 +130,85 @@ Eine Menge an Entities des angegebenen Spawnpoint muss zerstört werden.
 
 
 
+### Parameters:
+
+
+_SpawnPoint
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Spawnpoint
+
+
+_Amount
+
+
+<span class="type">number</span>
+
+
+
+<pre><code> Menge zu zerstörender Entities
+</code></pre>
+
+
+
+_Prefixed
+
+
+<span class="type">number</span>
+
+
+   Skriptname ist Präfix
+
+
 
 
 
 ### Goal_FetchItems (_Positions, _Model, _Distance)
-source/qsb_2_newbehavior.lua.html#791
 
 Der Spieler muss eine Anzahl an Gegenständen finden, die bei den angegebenen
  Positionen platziert werden.
+
+
+### Parameters:
+
+
+_Positions
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Präfix aller durchnummerierten Enttities
+
+
+_Model
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Model für alle Gegenstände
+</code></pre>
+
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+  Aktivierungsdistanz (0 = Default = 300)
 
 
 
 
 
 ### Goal_MoveToPosition (_ScriptName, _Target, _Distance, _UseMarker)
-source/qsb_2_newbehavior.lua.html#23
 
 Ein Entity muss sich zu einem Ziel bewegen und eine Distanz unterschreiten.
 
@@ -84,11 +216,52 @@ Ein Entity muss sich zu einem Ziel bewegen und eine Distanz unterschreiten.
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Target
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Skriptname des Ziels
+</code></pre>
+
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+   Entfernung
+
+
+_UseMarker
+
+
+<span class="type">boolean</span>
+
+
+  Ziel markieren
+
+
 
 
 
 ### Goal_SpyOnBuilding (_ScriptName, _CheatEarnings, _DeleteThief)
-source/qsb_2_newbehavior.lua.html#670
 
 Der Spieler muss ein Gebäude mit einem Dieb ausspoinieren.
 
@@ -104,11 +277,40 @@ Der Spieler muss ein Gebäude mit einem Dieb ausspoinieren.
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Skriptname des Gebäudes
+
+
+_CheatEarnings
+
+
+<span class="type">boolean</span>
+
+
+  Einnahmen generieren
+
+
+_DeleteThief
+
+
+<span class="type">boolean</span>
+
+
+ Dieb nach Abschluss löschen
+
+
 
 
 
 ### Goal_StealFromBuilding (_ScriptName, _CheatEarnings)
-source/qsb_2_newbehavior.lua.html#513
 
 Der Spieler muss ein bestimmtes Stadtgebäude bestehlen.
 
@@ -120,11 +322,31 @@ Der Spieler muss ein bestimmtes Stadtgebäude bestehlen.
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Gebäudes
+
+
+_CheatEarnings
+
+
+<span class="type">boolean</span>
+
+
+  Einnahmen generieren
+
+
 
 
 
 ### Goal_StealGold (_Amount, _TargetPlayerID, _CheatEarnings, _ShowProgress)
-source/qsb_2_newbehavior.lua.html#381
 
 Der Spieler muss eine bestimmte Menge Gold mit Dieben stehlen.
 
@@ -136,29 +358,101 @@ Der Spieler muss eine bestimmte Menge Gold mit Dieben stehlen.
 
 
 
+### Parameters:
+
+
+_Amount
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>     Menge an Gold
+</code></pre>
+
+
+
+_TargetPlayerID
+
+
+<span class="type">number</span>
+
+
+ Zielspieler (-1 für alle)
+
+
+_CheatEarnings
+
+
+<span class="type">boolean</span>
+
+
+  Einnahmen generieren
+
+
+_ShowProgress
+
+
+<span class="type">boolean</span>
+
+
+   Fortschritt ausgeben
+
+
 
 
 
 ### Goal_WinQuest (_QuestName)
-source/qsb_2_newbehavior.lua.html#77
 
 Der Spieler muss einen bestimmten Quest abschließen.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
 
 
 
 
 
 ### Reprisal_ChangePlayer (_ScriptName, _NewOwner)
-source/qsb_2_newbehavior.lua.html#1143
 
 Ändert den Eigentümer des Entity oder des Battalions.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_NewOwner
+
+
+<span class="type">number</span>
+
+
+   PlayerID des Eigentümers
 
 
 
 
 
 ### Reprisal_SetModel (_ScriptName, _Model)
-source/qsb_2_newbehavior.lua.html#1390
 
 Ändert das Model eines Entity.
 
@@ -168,11 +462,34 @@ source/qsb_2_newbehavior.lua.html#1390
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Model
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>  Neues Model
+</code></pre>
+
+
+
 
 
 
 ### Reprisal_SetPosition (_ScriptName, _Target, _LookAt, _Distance)
-source/qsb_2_newbehavior.lua.html#1050
 
 Ändert die Position eines Siedlers oder eines Gebäudes.
 
@@ -181,20 +498,87 @@ source/qsb_2_newbehavior.lua.html#1050
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Target
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Skriptname des Ziels
+</code></pre>
+
+
+
+_LookAt
+
+
+<span class="type">boolean</span>
+
+
+
+<pre><code> Gegenüberstellen
+</code></pre>
+
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+   Relative Entfernung (nur mit _LookAt)
+
+
 
 
 
 ### Reprisal_SetVisible (_ScriptName, _Visible)
-source/qsb_2_newbehavior.lua.html#1210
 
 Ändert die Sichtbarkeit eines Entity.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Visible
+
+
+<span class="type">boolean</span>
+
+
+
+<pre><code>Sichtbarkeit an/aus
+</code></pre>
+
 
 
 
 
 
 ### Reprisal_SetVulnerability (_ScriptName, _Vulnerable)
-source/qsb_2_newbehavior.lua.html#1304
 
 Macht das Entity verwundbar oder unverwundbar.
 
@@ -204,38 +588,121 @@ Macht das Entity verwundbar oder unverwundbar.
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Vulnerable
+
+
+<span class="type">boolean</span>
+
+
+ Verwundbarkeit an/aus
+
+
 
 
 
 ### Reward_SetVisible (_ScriptName, _Visible)
-source/qsb_2_newbehavior.lua.html#1736
 
 Ändert die Sichtbarkeit eines Entity.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Visible
+
+
+<span class="type">boolean</span>
+
+
+
+<pre><code>Sichtbarkeit an/aus
+</code></pre>
+
 
 
 
 
 
 ### Reward_AI_SetEntityControlled (_ScriptName, _Controlled)
-source/qsb_2_newbehavior.lua.html#1825
 
 Gibt oder entzieht einem KI-Spieler die Kontrolle über ein Entity.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Controlled
+
+
+<span class="type">boolean</span>
+
+
+ Durch KI kontrollieren an/aus
 
 
 
 
 
 ### Reward_ChangePlayer (_ScriptName, _NewOwner)
-source/qsb_2_newbehavior.lua.html#1494
 
 Ändert den Eigentümer des Entity oder des Battalions.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_NewOwner
+
+
+<span class="type">number</span>
+
+
+   PlayerID des Eigentümers
 
 
 
 
 
 ### Reward_MoveToPosition (_ScriptName, _Destination, _Distance, _Angle)
-source/qsb_2_newbehavior.lua.html#1529
 
 Bewegt einen Siedler relativ zu einem Zielpunkt.
 
@@ -247,11 +714,55 @@ Bewegt einen Siedler relativ zu einem Zielpunkt.
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Skriptname des Entity
+
+
+_Destination
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Ziels
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>Entfernung
+</code></pre>
+
+
+
+_Angle
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Winkel
+</code></pre>
+
+
+
 
 
 
 ### Reward_SetModel (_ScriptName, _Model)
-source/qsb_2_newbehavior.lua.html#1798
 
 Ändert das Model eines Entity.
 
@@ -261,11 +772,34 @@ source/qsb_2_newbehavior.lua.html#1798
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Model
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>  Neues Model
+</code></pre>
+
+
+
 
 
 
 ### Reward_SetPosition (_ScriptName, _Target, _LookAt, _Distance)
-source/qsb_2_newbehavior.lua.html#1467
 
 Ändert die Position eines Siedlers oder eines Gebäudes.
 
@@ -275,11 +809,55 @@ source/qsb_2_newbehavior.lua.html#1467
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Target
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Skriptname des Ziels
+</code></pre>
+
+
+
+_LookAt
+
+
+<span class="type">number</span>
+
+
+
+<pre><code> Gegenüberstellen
+</code></pre>
+
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+   Relative Entfernung (nur mit _LookAt)
+
+
 
 
 
 ### Reward_SetVulnerability (_ScriptName, _Vulnerable)
-source/qsb_2_newbehavior.lua.html#1767
 
 Macht das Entity verwundbar oder unverwundbar.
 
@@ -289,11 +867,31 @@ Macht das Entity verwundbar oder unverwundbar.
 
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_Vulnerable
+
+
+<span class="type">boolean</span>
+
+
+ Verwundbarkeit an/aus
+
+
 
 
 
 ### Reward_VictoryWithParty ()
-source/qsb_2_newbehavior.lua.html#1620
 
 Der Spieler gewinnt das Spiel mit einem animierten Siegesfest.
 
@@ -308,9 +906,19 @@ Der Spieler gewinnt das Spiel mit einem animierten Siegesfest.
 
 
 ### Reward_ToggleCommunityFeatures (...)
-source/qsb_2_newbehavior.lua.html#1901
 
 Aktiviert/Deaktiviert optionale Communityfeatures wie Rückbau, Viehzucht, etc.
+
+
+
+
+### Parameters:
+
+
+...
+
+
+
 
 
 
@@ -319,36 +927,167 @@ Aktiviert/Deaktiviert optionale Communityfeatures wie Rückbau, Viehzucht, etc.
 
 
 ### Trigger_AmmunitionDepleted (_ScriptName)
-source/qsb_2_newbehavior.lua.html#2089
 
 Startet den Quest, sobald die Munition in der Kriegsmaschine erschöpft ist.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
 
 
 
 
 
 ### Trigger_OnAtLeastXOfYQuestsFailed (_MinAmount, _QuestAmount, _Quest1, _Quest2, _Quest3, _Quest4, _Quest5)
-source/qsb_2_newbehavior.lua.html#1990
 
 Startet den Quest, sobald mindestens X von Y Quests fehlgeschlagen sind.
+
+
+### Parameters:
+
+
+_MinAmount
+
+
+<span class="type">number</span>
+
+
+ Mindestens zu verlieren (max. 5)
+
+
+_QuestAmount
+
+
+<span class="type">number</span>
+
+
+ Anzahl geprüfter Quests (max. 5 und >= _MinAmount)
+
+
+_Quest1
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>  Name des 1. Quest
+</code></pre>
+
+
+
+_Quest2
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>  Name des 2. Quest
+</code></pre>
+
+
+
+_Quest3
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>  Name des 3. Quest
+</code></pre>
+
+
+
+_Quest4
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>  Name des 4. Quest
+</code></pre>
+
+
+
+_Quest5
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>  Name des 5. Quest
+</code></pre>
+
 
 
 
 
 
 ### Trigger_OnExactOneQuestIsLost (_QuestName1, _QuestName2)
-source/qsb_2_newbehavior.lua.html#2218
 
 Startet den Quest, wenn exakt einer von beiden Quests fehlgeschlagen ist.
+
+
+### Parameters:
+
+
+_QuestName1
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des ersten Quest
+
+
+_QuestName2
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des zweiten Quest
 
 
 
 
 
 ### Trigger_OnExactOneQuestIsWon (_QuestName1, _QuestName2)
-source/qsb_2_newbehavior.lua.html#2148
 
 Startet den Quest, wenn exakt einer von beiden Quests erfolgreich ist.
+
+
+### Parameters:
+
+
+_QuestName1
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des ersten Quest
+
+
+_QuestName2
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des zweiten Quest
 
 
 

@@ -7,16 +7,56 @@ Ermöglicht es zusätzliche Buttons im Gebäudemenü platzieren.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_2_buildingui.lua.html#25
 
 Events, auf die reagiert werden kann.
+
+
+UpgradeStarted
+
+
+
+<pre><code> Ein Ausbau wurde gestartet. (Parameter: EntityID, PlayerID)
+</code></pre>
+
+
+
+UpgradeCanceled
+
+
+
+<pre><code>Ein Ausbau wurde abgebrochen. (Parameter: EntityID, PlayerID)
+</code></pre>
+
+
+
+FestivalStarted
+
+
+
+<pre><code>Ein Fest wurde gestartet. (Parameter: PlayerID)
+</code></pre>
+
+
+
+SermonStarted
+
+
+
+<pre><code>  Eine Predigt wurde gestartet. (Parameter: PlayerID)
+</code></pre>
+
+
+
+TheatrePlayStarted
+
+
+ Ein Schauspiel wurde abgebrochen. (Parameter: EntityID, PlayerID)
 
 
 
 
 
 ### API.AddBuildingButton (_Action, _Tooltip, _Update)
-source/qsb_2_buildingui.lua.html#115
 
 Fügt einen allgemeinen Gebäudeschalter hinzu.
 
@@ -26,10 +66,40 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 
 
 
+### Parameters:
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+  Funktion für die Aktion beim Klicken
+
+
+_Tooltip
+
+
+<span class="type">function</span>
+
+
+ Funktion für die angezeigte Beschreibung
+
+
+_Update
+
+
+<span class="type">function</span>
+
+
+  Funktion für Anzeige und Verfügbarkeit
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -63,7 +133,6 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 
 
 ### API.AddBuildingButtonAtPosition (_X, _Y, _Action, _Tooltip, _Update)
-source/qsb_2_buildingui.lua.html#72
 
 Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
@@ -75,10 +144,64 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
 
 
+### Parameters:
+
+
+_X
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>   X-Position des Button
+</code></pre>
+
+
+
+_Y
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Y-Position des Button
+</code></pre>
+
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+  Funktion für die Aktion beim Klicken
+
+
+_Tooltip
+
+
+<span class="type">function</span>
+
+
+ Funktion für die angezeigte Beschreibung
+
+
+_Update
+
+
+<span class="type">function</span>
+
+
+  Funktion für Anzeige und Verfügbarkeit
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -114,7 +237,6 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
 
 ### API.AddBuildingButtonByEntity (_ScriptName, _Action, _Tooltip, _Update)
-source/qsb_2_buildingui.lua.html#199
 
 Fügt einen Gebäudeschalter für das Entity hinzu.
 
@@ -122,6 +244,54 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
  hinzugefügte Buttons sind prinzipiell immer sichtbar, abhängig von ihrer
  Update-Funktion. Wenn ein Entity einen Button zugewiesen bekommt, werden
  alle allgemeinen Buttons und alle Buttons für Typen für das Entity ignoriert.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<span class="type">function</span>
+
+
+ Scriptname des Entity
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+
+<pre><code> Funktion für die Aktion beim Klicken
+</code></pre>
+
+
+
+_Tooltip
+
+
+<span class="type">function</span>
+
+
+
+<pre><code>Funktion für die angezeigte Beschreibung
+</code></pre>
+
+
+
+_Update
+
+
+<span class="type">function</span>
+
+
+
+<pre><code> Funktion für Anzeige und Verfügbarkeit
+</code></pre>
 
 
 
@@ -139,7 +309,6 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 ### API.AddBuildingButtonByEntityAtPosition (_ScriptName, _X, _Y, _Action, _Tooltip, _Update)
-source/qsb_2_buildingui.lua.html#179
 
 Fügt einen Gebäudeschalter für das Entity hinzu.
 
@@ -147,6 +316,78 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
  hinzugefügte Buttons sind prinzipiell immer sichtbar, abhängig von ihrer
  Update-Funktion. Wenn ein Entity einen Button zugewiesen bekommt, werden
  alle allgemeinen Buttons und alle Buttons für Typen für das Entity ignoriert.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<span class="type">function</span>
+
+
+ Scriptname des Entity
+
+
+_X
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>      X-Position des Button
+</code></pre>
+
+
+
+_Y
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>      Y-Position des Button
+</code></pre>
+
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+
+<pre><code> Funktion für die Aktion beim Klicken
+</code></pre>
+
+
+
+_Tooltip
+
+
+<span class="type">function</span>
+
+
+
+<pre><code>Funktion für die angezeigte Beschreibung
+</code></pre>
+
+
+
+_Update
+
+
+<span class="type">function</span>
+
+
+
+<pre><code> Funktion für Anzeige und Verfügbarkeit
+</code></pre>
 
 
 
@@ -164,7 +405,6 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 ### API.AddBuildingButtonByType (_Type, _Action, _Tooltip, _Update)
-source/qsb_2_buildingui.lua.html#157
 
 Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
@@ -173,6 +413,48 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
  Update-Funktion. Wenn ein Typ einen Button zugewiesen bekommt, werden alle
  allgemeinen Buttons für den Typ ignoriert.
 
+
+
+### Parameters:
+
+
+_Type
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>Typ des Gebäudes
+</code></pre>
+
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+  Funktion für die Aktion beim Klicken
+
+
+_Tooltip
+
+
+<span class="type">function</span>
+
+
+ Funktion für die angezeigte Beschreibung
+
+
+_Update
+
+
+<span class="type">function</span>
+
+
+  Funktion für Anzeige und Verfügbarkeit
 
 
 
@@ -189,7 +471,6 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 ### API.AddBuildingButtonByTypeAtPosition (_Type, _X, _Y, _Action, _Tooltip, _Update)
-source/qsb_2_buildingui.lua.html#137
 
 Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
@@ -198,6 +479,72 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
  Update-Funktion. Wenn ein Typ einen Button zugewiesen bekommt, werden alle
  allgemeinen Buttons für den Typ ignoriert.
 
+
+
+### Parameters:
+
+
+_Type
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>Typ des Gebäudes
+</code></pre>
+
+
+
+_X
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   X-Position des Button
+</code></pre>
+
+
+
+_Y
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Y-Position des Button
+</code></pre>
+
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+  Funktion für die Aktion beim Klicken
+
+
+_Tooltip
+
+
+<span class="type">function</span>
+
+
+ Funktion für die angezeigte Beschreibung
+
+
+_Update
+
+
+<span class="type">function</span>
+
+
+  Funktion für Anzeige und Verfügbarkeit
 
 
 
@@ -214,15 +561,26 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 ### API.DropBuildingButton (_ID)
-source/qsb_2_buildingui.lua.html#211
 
 Entfernt einen allgemeinen Gebäudeschalter.
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ ID des Bindung
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -233,15 +591,38 @@ Entfernt einen allgemeinen Gebäudeschalter.
 
 
 ### API.DropBuildingButtonFromEntity (_ScriptName, _ID)
-source/qsb_2_buildingui.lua.html#237
 
 Entfernt einen Gebäudeschalter vom benannten Gebäude.
 
 
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Entity
+
+
+_ID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>     ID des Bindung
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -252,15 +633,35 @@ Entfernt einen Gebäudeschalter vom benannten Gebäude.
 
 
 ### API.DropBuildingButtonFromType (_Type, _ID)
-source/qsb_2_buildingui.lua.html#224
 
 Entfernt einen Gebäudeschalter vom Gebäudetypen.
 
 
+### Parameters:
+
+
+_Type
+
+
+<span class="type">number</span>
+
+
+ Typ des Gebäudes
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+   ID des Bindung
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

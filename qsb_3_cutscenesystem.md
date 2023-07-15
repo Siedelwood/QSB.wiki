@@ -1,53 +1,69 @@
 # Module <code>qsb_3_cutscenesystem</code>
-Fügt Behavior zur Steuerung von Cutscenes hinzu.
+Ermöglicht die Verwendung von echten Kameraflügen.
+ Cutscenes sind Kameraflüge, die zur szenerischen Untermalung gedacht sind.
+ Texte sind kurz zu halten oder ganz wegzulassen, da der Spieler die Animation
+ genießen soll und bestimmt nicht die ganze Zeit mit den Augen am
+ Bildschirmrand festkleben will. Ebensowenig sind breite Bars oder der
+ stetige Wechsel zwischen schmal und breit zu empfehlen.</p>
 
-
-
-
-### Reprisal_Cutscene (_Name, _Cutscene)
-source/qsb_3_cutscenesystem.lua.html#20
-
-Ruft die Funktion auf und startet das enthaltene Cutscene.
-
- Jede Cutscene braucht einen eindeutigen Namen!
-
-
-
-
-
-
-### Reward_Cutscene (_Name, _Cutscene)
-source/qsb_3_cutscenesystem.lua.html#78
-
-Ruft die Funktion auf und startet das enthaltene Cutscene.
-
- Jede Cutscene braucht einen eindeutigen Namen!
-
-
-
-
-
-
-### Trigger_Cutscene (_Name, _PlayerID, _Waittime)
-source/qsb_3_cutscenesystem.lua.html#105
-
-Prüft, ob ein Cutscene beendet ist und startet dann den Quest.
-
-
-
-
+<p> <b>Vorausgesetzte Module:</b>
+ <ul>
+ <li><a href="qsb.html">(0) Basismodul</a></li>
+ <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
+ <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
+ </ul>
 
 ### QSB.ScriptEvents
-source/qsb_3_cutscenesystem.lua.html#203
 
 Events, auf die reagiert werden kann.
+
+
+CutsceneStarted
+
+
+
+<pre><code>       Eine Cutscene beginnt (Parameter: PlayerID, CutsceneTable)
+</code></pre>
+
+
+
+CutsceneEnded
+
+
+
+<pre><code>         Eine Cutscene endet (Parameter: PlayerID, CutsceneTable)
+</code></pre>
+
+
+
+CutsceneSkipButtonPressed
+
+
+ Der Spieler beschleunigt die Wiedergabegeschwindigkeit (Parameter: PlayerID)
+
+
+CutsceneFlightStarted
+
+
+
+<pre><code> Ein Flight wird gestartet (Parameter: PlayerID, PageIndex, Duration)
+</code></pre>
+
+
+
+CutsceneFlightEnded
+
+
+
+<pre><code>   Ein Flight ist beendet (Parameter: PlayerID, PageIndex)
+</code></pre>
+
 
 
 
 
 
 ### API.AddCutscenePages (_Cutscene)
-source/qsb_3_cutscenesystem.lua.html#347
 
 Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
  Funktion muss vor dem Start einer Cutscene aufgerufen werden, damit Seiten
@@ -55,10 +71,22 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 
 
 
+### Parameters:
+
+
+_Cutscene
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Cutscene Definition
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -69,16 +97,26 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 
 
 ### API.IsCutsceneActive (_PlayerID)
-source/qsb_3_cutscenesystem.lua.html#328
 
 Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.StartCutscene (_Cutscene, _Name, _PlayerID)
-source/qsb_3_cutscenesystem.lua.html#282
 
 Startet eine Cutscene.
 
@@ -136,10 +174,43 @@ Startet eine Cutscene.
 
 
 
+### Parameters:
+
+
+_Cutscene
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Definition der Cutscene
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code> Name der Cutscene
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Empfänger der Cutscene
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -163,7 +234,6 @@ Startet eine Cutscene.
 
 
 ### AP (_Data)
-source/qsb_3_cutscenesystem.lua.html#450
 
 Erzeugt einen neuen Flight für die Cutscene.
 
@@ -245,10 +315,21 @@ Erzeugt einen neuen Flight für die Cutscene.
 
 
 
+### Parameters:
+
+
+_Data
 
 
 
-### Beispiel:
+
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -265,5 +346,110 @@ Erzeugt einen neuen Flight für die Cutscene.
 
 
 </ul>
+
+
+### Reprisal_Cutscene (_Name, _Cutscene)
+
+Ruft die Funktion auf und startet das enthaltene Cutscene.
+
+ Jede Cutscene braucht einen eindeutigen Namen!
+
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Bezeichner des Cutscene
+
+
+_Cutscene
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Funktionsname als String
+
+
+
+
+
+### Reward_Cutscene (_Name, _Cutscene)
+
+Ruft die Funktion auf und startet das enthaltene Cutscene.
+
+ Jede Cutscene braucht einen eindeutigen Namen!
+
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Bezeichner des Cutscene
+
+
+_Cutscene
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Funktionsname als String
+
+
+
+
+
+### Trigger_Cutscene (_Name, _PlayerID, _Waittime)
+
+Prüft, ob ein Cutscene beendet ist und startet dann den Quest.
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Bezeichner des Cutscene
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Waittime
+
+
+<span class="type">number</span>
+
+
+ (optional) Wartezeit in Sekunden
+
+
+
 
 

@@ -18,16 +18,20 @@ Schafe und Kühe können vom Spieler gezüchtet werden.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_3_lifestock.lua.html#34
 
 Events, auf die reagiert werden kann.
+
+
+AnimalBreed
+
+
+ Ein Nutztier wurde erzeugt. (Parameter: PlayerID, EntityID)
 
 
 
 
 
 ### API.ActivateCattleBreeding (_Flag)
-source/qsb_3_lifestock.lua.html#48
 
 Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
@@ -35,10 +39,22 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Kuhzucht aktiv/inaktiv
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -50,7 +66,6 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
 
 ### API.ActivateSheepBreeding (_Flag)
-source/qsb_3_lifestock.lua.html#78
 
 Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
@@ -58,10 +73,22 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Schafzucht aktiv/inaktiv
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -73,7 +100,6 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
 
 ### API.ConfigureCattleBreeding (_Data)
-source/qsb_3_lifestock.lua.html#171
 
 Konfiguriert die Zucht von Kühen.
 
@@ -140,10 +166,22 @@ Konfiguriert die Zucht von Kühen.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Konfiguration der Zucht
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -159,7 +197,6 @@ Konfiguriert die Zucht von Kühen.
 
 
 ### API.ConfigureSheepBreeding (_Data)
-source/qsb_3_lifestock.lua.html#273
 
 Konfiguriert die Zucht von Schafen.
 
@@ -226,10 +263,22 @@ Konfiguriert die Zucht von Schafen.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Konfiguration der Zucht
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

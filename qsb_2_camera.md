@@ -8,7 +8,6 @@ Stellt Funktionen für die RTS-Camera bereit.
  </ul>
 
 ### API.AllowExtendedZoom (_Flag)
-source/qsb_2_camera.lua.html#33
 
 Aktiviert oder deaktiviert den erweiterten Zoom.
 
@@ -18,10 +17,22 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Erweiterter Zoom gestattet
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -35,15 +46,41 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 
 
 ### API.FocusCameraOnEntity (_Entity, _Rotation, _ZoomFactor)
-source/qsb_2_camera.lua.html#78
 
 Fokusiert die Kamera auf dem Entity.
 
 
+### Parameters:
+
+
+_Entity
+
+
+ Entity (Skriptname oder ID)
+
+
+_Rotation
+
+
+<span class="type">number</span>
+
+
+ Kamerawinkel
+
+
+_ZoomFactor
+
+
+<span class="type">number</span>
+
+
+ Zoomfaktor
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -55,15 +92,44 @@ Fokusiert die Kamera auf dem Entity.
 
 
 ### API.FocusCameraOnKnight (_Player, _Rotation, _ZoomFactor)
-source/qsb_2_camera.lua.html#62
 
 Fokusiert die Kamera auf dem Primärritter des Spielers.
 
 
+### Parameters:
+
+
+_Player
+
+
+<span class="type">number</span>
+
+
+ Partei
+
+
+_Rotation
+
+
+<span class="type">number</span>
+
+
+ Kamerawinkel
+
+
+_ZoomFactor
+
+
+<span class="type">number</span>
+
+
+ Zoomfaktor
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

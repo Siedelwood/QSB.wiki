@@ -1,101 +1,75 @@
 # Module <code>qsb_4_questjournal</code>
+Erlaubt es Notizen zu einem Quest hinzuzufügen.
+ <p><b>Vorausgesetzte Module:</b></p>
+ <ul>
+ <li><a href="qsb.html">(0) Basismodul</a></li>
+ <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
+ <li><a href="modules.QSB_1_Requester.QSB_1_Requester.html">(1) Requester</a></li>
+ <li><a href="modules.QSB_2_Quest.QSB_2_Quest.html">(2) Aufträge</a></li>
+ </ul>
+
+### QSB.JournalEntryNameToQuestName
+
 Stellt Behavior bereit um die Tagebuchfunktion über den Assistenten nutzbar
  zu machen.
 
 
 
 
-### Reprisal_JournaHighlight (_QuestName, _EntryName, _Highlighted)
-source/qsb_4_questjournal.lua.html#292
-
-Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
-
-
-
-
-
-### Reprisal_JournalEnable (_QuestName, _Active)
-source/qsb_4_questjournal.lua.html#22
-
-Zeigt das Tagebuch für einen Quest an oder versteckt es.
-
-
-
-
-
-### Reprisal_JournalRemove (_QuestName, _EntryName)
-source/qsb_4_questjournal.lua.html#199
-
-Entfernt einen Tagebucheintrag von einem Quest.
-
-
-
-
-
-### Reprisal_JournalWrite (_QuestName, _EntryName, _EntryText)
-source/qsb_4_questjournal.lua.html#101
-
-Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
-
-
-
-
-
-### Reward_JournaHighlight (_QuestName, _EntryName, _Highlighted)
-source/qsb_4_questjournal.lua.html#363
-
-Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
-
-
-
-
-
-### Reward_JournalEnable (_QuestName, _Active)
-source/qsb_4_questjournal.lua.html#74
-
-Zeigt das Tagebuch für einen Quest an oder versteckt es.
-
-
-
-
-
-### Reward_JournalRemove (_QuestName, _EntryName)
-source/qsb_4_questjournal.lua.html#265
-
-Entfernt einen Tagebucheintrag von einem Quest.
-
-
-
-
-
-### Reward_JournalWrite (_QuestName, _EntryName, _EntryText)
-source/qsb_4_questjournal.lua.html#173
-
-Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
-
-
-
-
 
 ### QSB.ScriptEvents
-source/qsb_4_questjournal.lua.html#405
 
 Events, auf die reagiert werden kann.
+
+
+QuestJournalDisplayed
+
+
+   (Parameter: PlayerID, QuestName, Text, NotizenErlaubt)
+
+
+QuestJournalPlayerNote
+
+
+  (Parameter: PlayerID, QuestName, NotizenErlaubt)
 
 
 
 
 
 ### API.AddJournalEntryToQuest (_ID, _Quest)
-source/qsb_4_questjournal.lua.html#603
 
 Fügt einen Tagebucheintrag zu einem Quest hinzu.
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>ID des Eintrag
+</code></pre>
+
+
+
+_Quest
+
+
+<span class="type">boolean</span>
+
+
+ Name des Quest
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -106,7 +80,6 @@ Fügt einen Tagebucheintrag zu einem Quest hinzu.
 
 
 ### API.AllowNotesForQuest (_Quest, _Flag)
-source/qsb_4_questjournal.lua.html#452
 
 Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 
@@ -114,10 +87,31 @@ Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 
 
 
+### Parameters:
+
+
+_Quest
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+  Notizen aktivieren
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -131,7 +125,6 @@ Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 
 
 ### API.AlterJournalEntry (_ID, _Text)
-source/qsb_4_questjournal.lua.html#503
 
 Ändert den Text einer Zusatzinformation.
 
@@ -143,10 +136,28 @@ source/qsb_4_questjournal.lua.html#503
 
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+   ID des Eintrag
+
+
+_Text
+
+
+ Neuer Text
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -157,7 +168,6 @@ source/qsb_4_questjournal.lua.html#503
 
 
 ### API.CreateJournalEntry (_Text)
-source/qsb_4_questjournal.lua.html#481
 
 Fugt eine Zusatzinformation für diesen Quests hinzu.
 
@@ -172,10 +182,22 @@ Fugt eine Zusatzinformation für diesen Quests hinzu.
 
 
 
+### Parameters:
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Text der Zusatzinfo
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -186,7 +208,6 @@ Fugt eine Zusatzinformation für diesen Quests hinzu.
 
 
 ### API.DeleteJournalEntry (_ID)
-source/qsb_4_questjournal.lua.html#558
 
 Entfernt einen Eintrag aus den Zusatzinformationen.
 
@@ -195,10 +216,22 @@ Entfernt einen Eintrag aus den Zusatzinformationen.
 
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ ID des Eintrag
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -209,7 +242,6 @@ Entfernt einen Eintrag aus den Zusatzinformationen.
 
 
 ### API.HighlightJournalEntry (_ID, _Important)
-source/qsb_4_questjournal.lua.html#533
 
 Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
  setzt ihn zurück.
@@ -220,10 +252,34 @@ Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
 
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>    ID des Eintrag
+</code></pre>
+
+
+
+_Important
+
+
+<span class="type">boolean</span>
+
+
+ Wichtig Markierung
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -234,15 +290,38 @@ Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
 
 
 ### API.RemoveJournalEntryFromQuest (_ID, _Quest)
-source/qsb_4_questjournal.lua.html#620
 
 Entfernt einen Tagebucheintrag von einem Quest.
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>ID des Eintrag
+</code></pre>
+
+
+
+_Quest
+
+
+<span class="type">boolean</span>
+
+
+ Name des Quest
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -253,15 +332,26 @@ Entfernt einen Tagebucheintrag von einem Quest.
 
 
 ### API.RestoreJournalEntry (_ID)
-source/qsb_4_questjournal.lua.html#580
 
 Stellt einen gelöschten Eintrag in den Zusatzinformationen wieder her.
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ ID des Eintrag
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -272,7 +362,6 @@ Stellt einen gelöschten Eintrag in den Zusatzinformationen wieder her.
 
 
 ### API.ShowJournalForQuest (_Quest, _Flag)
-source/qsb_4_questjournal.lua.html#427
 
 Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
  übergebenen Quest.
@@ -285,10 +374,31 @@ Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
 
 
 
+### Parameters:
+
+
+_Quest
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+  Zusatzinfos aktivieren
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -299,5 +409,279 @@ Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
 
 
 </ul>
+
+
+### Reprisal_JournaHighlight (_QuestName, _EntryName, _Highlighted)
+
+Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_EntryName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Name des Eintrag
+
+
+_Highlighted
+
+
+<span class="type">boolean</span>
+
+
+ Eintrag ist hervorgehoben
+
+
+
+
+
+### Reprisal_JournalEnable (_QuestName, _Active)
+
+Zeigt das Tagebuch für einen Quest an oder versteckt es.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_Active
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>Tagebuch ist aktiv
+</code></pre>
+
+
+
+
+
+
+### Reprisal_JournalRemove (_QuestName, _EntryName)
+
+Entfernt einen Tagebucheintrag von einem Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_EntryName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Entry
+
+
+
+
+
+### Reprisal_JournalWrite (_QuestName, _EntryName, _EntryText)
+
+Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_EntryName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Eintrag
+
+
+_EntryText
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Text des Eintrag
+
+
+
+
+
+### Reward_JournaHighlight (_QuestName, _EntryName, _Highlighted)
+
+Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_EntryName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Name des Eintrag
+
+
+_Highlighted
+
+
+<span class="type">boolean</span>
+
+
+ Eintrag ist hervorgehoben
+
+
+
+
+
+### Reward_JournalEnable (_QuestName, _Active)
+
+Zeigt das Tagebuch für einen Quest an oder versteckt es.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_Active
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>Tagebuch ist aktiv
+</code></pre>
+
+
+
+
+
+
+### Reward_JournalRemove (_QuestName, _EntryName)
+
+Entfernt einen Tagebucheintrag von einem Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_EntryName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Entry
+
+
+
+
+
+### Reward_JournalWrite (_QuestName, _EntryName, _EntryText)
+
+Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_EntryName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Eintrag
+
+
+_EntryText
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Text des Eintrag
+
+
+
 
 

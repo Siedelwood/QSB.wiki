@@ -11,16 +11,20 @@ Ermöglicht mit interaktiven Objekten Baustellen zu setzen.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_4_iosites.lua.html#27
 
 Events, auf die reagiert werden kann.
+
+
+InteractiveSiteBuilt
+
+
+ (Parameter: ScriptName, PlayerID, BuildingID)
 
 
 
 
 
 ### API.CreateIOBuildingSite (_Data)
-source/qsb_4_iosites.lua.html#81
 
 Erzeugt eine Baustelle eines beliebigen Gebäudetyps an der Position.
 
@@ -54,10 +58,22 @@ Erzeugt eine Baustelle eines beliebigen Gebäudetyps an der Position.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Konfiguration des Objektes
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

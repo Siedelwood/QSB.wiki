@@ -9,24 +9,55 @@ Dieses Modul ermöglicht es das Soldatenlimit eines Spielers frei festzulegen.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_3_militarylimit.lua.html#25
 
 Events, auf die reagiert werden kann.
+
+
+ProducedThief
+
+
+
+<pre><code> Ein Dieb wird rekrutiert (Parameter: EntityID, CastleID, CostsTable)
+</code></pre>
+
+
+
+ProducedBattalion
+
+
+ Ein Battalion wird rekrutiert (Parameter: EntityID, BarrackID, CostsTable)
+
+
+RefilledBattalion
+
+
+ Ein Battalion wird aufgefüllt (Parameter: EntityID, BarrackID, SoldiersBefore, SoldiersAfter, CostsTable)
 
 
 
 
 
 ### API.GetPlayerSoldierLimit (_PlayerID)
-source/qsb_3_militarylimit.lua.html#37
 
 Gibt das aktuelle Soldatenlimit des Spielers zurück.
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -37,7 +68,6 @@ Gibt das aktuelle Soldatenlimit des Spielers zurück.
 
 
 ### API.SetPlayerSoldierLimit (_PlayerID, _Function)
-source/qsb_3_militarylimit.lua.html#59
 
 Setzt die Funktion zur Berechnung des Soldatenlimit.
 
@@ -46,10 +76,31 @@ Setzt die Funktion zur Berechnung des Soldatenlimit.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ (Optional) Funktion zur Ermittlung
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

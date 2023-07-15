@@ -1,53 +1,62 @@
 # Module <code>qsb_3_dialogsystem</code>
-Fügt Behavior zur Steuerung von Dialogs hinzu.
+Dialoge können verwendet werden, um Gespräche darzustellen.
+ Dialoge dienen zur Darstellung von Gesprächen. Mit Multiple Choice können
+ dem Spieler mehrere Auswahlmöglichkeiten gegeben, multiple Handlungsstränge
+ gestartet werden. Mittels Sprüngen und Leerseiten kann innerhalb des
+ Dialog navigiert werden.</p>
 
+<p> Das Dialogsystem soll eine Alternative zu den Briefings darstellen, denen
+ die Darstellung wie im Thronsaal zu "unpersönlich" ist.</p>
 
-
-
-### Reprisal_Dialog (_Name, _Dialog)
-source/qsb_3_dialogsystem.lua.html#20
-
-Ruft die Funktion auf und startet das enthaltene Dialog.
-
- Jedes Dialog braucht einen eindeutigen Namen!
-
-
-
-
-
-
-### Reward_Dialog (_Name, _Dialog)
-source/qsb_3_dialogsystem.lua.html#78
-
-Ruft die Funktion auf und startet das enthaltene Dialog.
-
- Jedes Dialog braucht einen eindeutigen Namen!
-
-
-
-
-
-
-### Trigger_Dialog (_Name, _PlayerID, _Waittime)
-source/qsb_3_dialogsystem.lua.html#105
-
-Prüft, ob ein Dialog beendet ist und startet dann den Quest.
-
-
-
-
+<p> <b>Vorausgesetzte Module:</b>
+ <ul>
+ <li><a href="qsb.html">(0) Basismodul</a></li>
+ <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
+ <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
+ </ul>
 
 ### QSB.ScriptEvents
-source/qsb_3_dialogsystem.lua.html#204
 
 Events, auf die reagiert werden kann.
+
+
+DialogStarted
+
+
+
+<pre><code>    Ein Dialog beginnt (Parameter: PlayerID, DialogTable)
+</code></pre>
+
+
+
+DialogEnded
+
+
+
+<pre><code>      Ein Dialog endet (Parameter: PlayerID, DialogTable)
+</code></pre>
+
+
+
+DialogPageShown
+
+
+
+<pre><code>  Ein Dialog endet (Parameter: PlayerID, PageIndex)
+</code></pre>
+
+
+
+DialogOptionSelected
+
+
+ Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID)
 
 
 
 
 
 ### API.AddDialogPages (_Dialog)
-source/qsb_3_dialogsystem.lua.html#363
 
 Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
  sie an selbigen.  Diese Funktion muss vor dem Start eines Dialog aufgerufen
@@ -55,10 +64,22 @@ Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
 
 
 
+### Parameters:
+
+
+_Dialog
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Dialog Definition
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -72,16 +93,26 @@ Erzeugt die Funktionen zur Erstellung von Seiten in einem Dialog und bindet
 
 
 ### API.IsDialogActive (_PlayerID)
-source/qsb_3_dialogsystem.lua.html#340
 
 Prüft ob für den Spieler gerade ein Dialog aktiv ist.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.StartDialog (_Dialog, _Name, _PlayerID)
-source/qsb_3_dialogsystem.lua.html#288
 
 Startet einen Dialog.
 
@@ -141,10 +172,43 @@ Startet einen Dialog.
 
 
 
+### Parameters:
+
+
+_Dialog
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+   Definition des Dialog
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code> Name des Dialog
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Empfänger des Dialog
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -172,7 +236,6 @@ Startet einen Dialog.
 
 
 ### AP (_Page)
-source/qsb_3_dialogsystem.lua.html#602
 
 Erstellt eine Seite für einen Dialog.
 
@@ -304,10 +367,22 @@ Erstellt eine Seite für einen Dialog.
 
 
 
+### Parameters:
+
+
+_Page
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Spezifikation der Seite
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -374,7 +449,6 @@ Erstellt eine Seite für einen Dialog.
 
 
 ### ASP (_Name, _Sender, _Target, _Title, _Text, _DialogCamera, _Action)
-source/qsb_3_dialogsystem.lua.html#630
 
 Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
  das Entity ein Siedler ist. Die Kamera schaut den Siedler an.
@@ -385,10 +459,94 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code>     (Optional) Name der Seite
+</code></pre>
+
+
+
+_Sender
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Spieler-ID des Akteur
+</code></pre>
+
+
+
+_Target
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>   Entity auf die die Kamera schaut
+</code></pre>
+
+
+
+_Title
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>    Name des Sprechers
+</code></pre>
+
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>     Text der Seite
+</code></pre>
+
+
+
+_DialogCamera
+
+
+<span class="type">boolean</span>
+
+
+ Nahsicht an/aus
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+
+<pre><code>   (Optional) Callback-Funktion
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -399,5 +557,110 @@ Erstellt eine Seite in vereinfachter Syntax.  Es wird davon ausgegangen, dass
 
 
 </ul>
+
+
+### Reprisal_Dialog (_Name, _Dialog)
+
+Ruft die Funktion auf und startet das enthaltene Dialog.
+
+ Jedes Dialog braucht einen eindeutigen Namen!
+
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Bezeichner des Dialog
+
+
+_Dialog
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Funktionsname als String
+
+
+
+
+
+### Reward_Dialog (_Name, _Dialog)
+
+Ruft die Funktion auf und startet das enthaltene Dialog.
+
+ Jedes Dialog braucht einen eindeutigen Namen!
+
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Bezeichner des Dialog
+
+
+_Dialog
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Funktionsname als String
+
+
+
+
+
+### Trigger_Dialog (_Name, _PlayerID, _Waittime)
+
+Prüft, ob ein Dialog beendet ist und startet dann den Quest.
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Bezeichner des Dialog
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Waittime
+
+
+<span class="type">number</span>
+
+
+ (optional) Wartezeit in Sekunden
+
+
+
 
 

@@ -29,16 +29,41 @@ Ermöglicht einen KI-Spieler als Hafen einzurichten.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_3_traderoutes.lua.html#48
 
 Events, auf die reagiert werden kann.
+
+
+TradeShipSpawned
+
+
+   Ein Schiff wurde erzeugt (Parameter: _PlayerID, _RouteName, _ShipID)
+
+
+TradeShipArrived
+
+
+   Ein Schiff hat den Hafen erreicht (Parameter: _PlayerID, _RouteName, _ShipID)
+
+
+TradeShipLeft
+
+
+
+<pre><code>  Ein Schiff hat den Hafen verlassen (Parameter: _PlayerID, _RouteName, _ShipID)
+</code></pre>
+
+
+
+TradeShipDespawned
+
+
+ Ein Schiff wurde gelöscht (Parameter: _PlayerID, _RouteName, _ShipID)
 
 
 
 
 
 ### API.AddTradeRoute (_PlayerID, _Route)
-source/qsb_3_traderoutes.lua.html#177
 
 Fügt eine Handelsroute zu einem Hafen hinzu.
 
@@ -91,6 +116,30 @@ Fügt eine Handelsroute zu einem Hafen hinzu.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Route
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+
+<pre><code>Daten der Handelsroute
+</code></pre>
+
+
+
 
 
 ### Verwandte Themen:
@@ -110,7 +159,7 @@ Fügt eine Handelsroute zu einem Hafen hinzu.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -142,13 +191,45 @@ Fügt eine Handelsroute zu einem Hafen hinzu.
 
 
 ### API.ChangeTradeRouteGoods (_PlayerID, _RouteName, _RouteOffers)
-source/qsb_3_traderoutes.lua.html#245
 
 Andert das Warenangebot einer Handelsroute.
 
  Es können nur bestehende Handelsrouten geändert werden. Die Änderung wird
  erst im nächsten Zyklus wirksam.
 
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>ID des Spielers
+</code></pre>
+
+
+
+_RouteName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Daten der Handelsroute
+
+
+_RouteOffers
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Daten der Handelsroute
 
 
 
@@ -170,7 +251,7 @@ Andert das Warenangebot einer Handelsroute.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -189,7 +270,6 @@ Andert das Warenangebot einer Handelsroute.
 
 
 ### API.DisposeHarbor (_PlayerID)
-source/qsb_3_traderoutes.lua.html#88
 
 Entfernt den Schiffshändler vom Lagerhaus des Spielers.
 
@@ -200,10 +280,22 @@ Entfernt den Schiffshändler vom Lagerhaus des Spielers.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -214,11 +306,34 @@ Entfernt den Schiffshändler vom Lagerhaus des Spielers.
 
 
 ### API.InitHarbor (_PlayerID, ...)
-source/qsb_3_traderoutes.lua.html#63
 
 Fügt einen Schiffshändler im Lagerhaus des Spielers hinzu.
 
  Optional kann eine Liste von Handelsrouten übergeben werden.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+...
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+
+<pre><code>    Liste an Handelsrouten
+</code></pre>
 
 
 
@@ -235,7 +350,7 @@ Fügt einen Schiffshändler im Lagerhaus des Spielers hinzu.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -246,13 +361,33 @@ Fügt einen Schiffshändler im Lagerhaus des Spielers hinzu.
 
 
 ### API.RemoveTradeRoute (_PlayerID, _RouteName)
-source/qsb_3_traderoutes.lua.html#284
 
 Löscht eine Handelsroute, wenn ihr Zyklus beendet ist.
 
  Der Befehl erzeugt einen Job, welcher auf das Ende des Zyklus wartet und
  erst dann die Route löscht. Über die ID kann der Job abgebrochen werden.
 
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_RouteName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name der Route
 
 
 
@@ -274,7 +409,7 @@ Löscht eine Handelsroute, wenn ihr Zyklus beendet ist.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 

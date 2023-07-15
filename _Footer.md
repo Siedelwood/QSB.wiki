@@ -1,1 +1,0 @@
-[Übersicht](https://github.com/Siedelwood/QSB/wiki)

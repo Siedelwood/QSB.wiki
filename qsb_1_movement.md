@@ -6,16 +6,50 @@ Ermoglicht die Bewegung von Entities und Berechnung von Pfaden.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_1_movement.lua.html#26
 
 Events, auf die reagiert werden kann.
+
+
+EntityArrived
+
+
+
+<pre><code>   Ein Entity hat das Ziel erreicht. (Parameter: EntityID, Position, DataIndex)
+</code></pre>
+
+
+
+EntityStuck
+
+
+
+<pre><code>     Ein Entity kann das Ziel nicht erreichen. (Parameter: EntityID, Position, DataIndex)
+</code></pre>
+
+
+
+EntityAtCheckpoint
+
+
+  Ein Entity hat einen Wegpunkt erreicht. (Parameter: EntityID, Position, DataIndex)
+
+
+PathFindingFinished
+
+
+ Ein Pfad wurde erfolgreich gefunden (Parameter: PathID)
+
+
+PathFindingFailed
+
+
+   Ein Pfad konnte nicht ermittelt werden (Parameter: PathID)
 
 
 
 
 
 ### API.MoveEntity (_Entity, _Target, _IgnoreBlocking)
-source/qsb_1_movement.lua.html#50
 
 Bewegt ein Entity zum Zielpunkt.
 
@@ -27,10 +61,40 @@ Bewegt ein Entity zum Zielpunkt.
 
 
 
+### Parameters:
+
+
+_Entity
 
 
 
-### Beispiel:
+<pre><code>     Bewegtes Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_Target
+
+
+
+<pre><code>     Ziel (Skriptname, ID oder Position)
+</code></pre>
+
+
+
+_IgnoreBlocking
+
+
+<span class="type">boolean</span>
+
+
+ Direkten Weg benutzen
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -46,7 +110,6 @@ Bewegt ein Entity zum Zielpunkt.
 
 
 ### API.MoveEntityAndExecute (_Entity, _Target, _Action, _IgnoreBlocking)
-source/qsb_1_movement.lua.html#186
 
 Bewegt ein Entity zum Zielpunkt und führt die Funktion aus.
 
@@ -58,10 +121,52 @@ Bewegt ein Entity zum Zielpunkt und führt die Funktion aus.
 
 
 
+### Parameters:
+
+
+_Entity
 
 
 
-### Beispiel:
+<pre><code>     Bewegtes Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_Target
+
+
+
+<pre><code>     Ziel (Skriptname, ID oder Position)
+</code></pre>
+
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+
+<pre><code>     Funktion wenn Entity ankommt
+</code></pre>
+
+
+
+_IgnoreBlocking
+
+
+<span class="type">boolean</span>
+
+
+ Direkten Weg benutzen
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -74,7 +179,6 @@ Bewegt ein Entity zum Zielpunkt und führt die Funktion aus.
 
 
 ### API.MoveEntityAndLookAt (_Entity, _Target, _LookAt, _IgnoreBlocking)
-source/qsb_1_movement.lua.html#93
 
 Bewegt ein Entity zum Zielpunkt und lässt es das Ziel anschauen.
 
@@ -86,10 +190,49 @@ Bewegt ein Entity zum Zielpunkt und lässt es das Ziel anschauen.
 
 
 
+### Parameters:
+
+
+_Entity
 
 
 
-### Beispiel:
+<pre><code>     Bewegtes Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_Target
+
+
+
+<pre><code>     Ziel (Skriptname, ID oder Position)
+</code></pre>
+
+
+
+_LookAt
+
+
+
+<pre><code>     Angeschaute Position (Skriptname, ID oder Position)
+</code></pre>
+
+
+
+_IgnoreBlocking
+
+
+<span class="type">boolean</span>
+
+
+ Direkten Weg benutzen
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -100,7 +243,6 @@ Bewegt ein Entity zum Zielpunkt und lässt es das Ziel anschauen.
 
 
 ### API.MoveEntityOnCheckpoints (_Entity, _WaypointList, _IgnoreBlocking)
-source/qsb_1_movement.lua.html#231
 
 Bewegt ein Entity über den angegebenen Pfad.
 
@@ -115,10 +257,37 @@ Bewegt ein Entity über den angegebenen Pfad.
 
 
 
+### Parameters:
+
+
+_Entity
 
 
 
-### Beispiel:
+<pre><code>     Bewegtes Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_WaypointList
+
+
+   Liste mit Wegpunkten
+
+
+_IgnoreBlocking
+
+
+<span class="type">boolean</span>
+
+
+ Direkten Weg benutzen
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -129,7 +298,6 @@ Bewegt ein Entity über den angegebenen Pfad.
 
 
 ### API.MoveEntityToPosition (_Entity, _Target, _Distance, _Angle, _IgnoreBlocking)
-source/qsb_1_movement.lua.html#137
 
 Bewegt ein Entity relativ zu einer Position.
 
@@ -141,10 +309,64 @@ Bewegt ein Entity relativ zu einer Position.
 
 
 
+### Parameters:
+
+
+_Entity
 
 
 
-### Beispiel:
+<pre><code>     Bewegtes Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_Target
+
+
+
+<pre><code>     Ziel (Skriptname, ID oder Position)
+</code></pre>
+
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Entfernung zum Ziel
+</code></pre>
+
+
+
+_Angle
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>      Winkel zum Ziel
+</code></pre>
+
+
+
+_IgnoreBlocking
+
+
+<span class="type">boolean</span>
+
+
+ Ignoriere Blocking
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -155,15 +377,35 @@ Bewegt ein Entity relativ zu einer Position.
 
 
 ### API.PlaceEntityAndLookAt (_Entity, _Target, _LookAt)
-source/qsb_1_movement.lua.html#260
 
 Positioniert ein Entity und lässt es einen Ort ansehen.
 
 
+### Parameters:
+
+
+_Entity
+
+
+ Bewegtes Entity (Skriptname oder ID)
+
+
+_Target
+
+
+ Ziel (Skriptname, ID oder Position)
+
+
+_LookAt
+
+
+ Angeschaute Position (Skriptname, ID oder Position)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -174,15 +416,50 @@ Positioniert ein Entity und lässt es einen Ort ansehen.
 
 
 ### API.PlaceEntityToPosition (_Entity, _Target, _Distance, _Angle)
-source/qsb_1_movement.lua.html#292
 
 Positioniert ein Entity relativ zu einer Position.
 
 
+### Parameters:
+
+
+_Entity
+
+
+  Bewegtes Entity (Skriptname oder ID)
+
+
+_Target
+
+
+  Ziel (Skriptname, ID oder Position)
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+ Entfernung zum Ziel
+
+
+_Angle
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>Winkel zum Ziel
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -193,15 +470,26 @@ Positioniert ein Entity relativ zu einer Position.
 
 
 ### API.IsPathBeingCalculated (_ID)
-source/qsb_1_movement.lua.html#408
 
 Prüft ob ein Pfad mit der ID noch gesucht wird.
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ ID des Pfad
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -214,15 +502,26 @@ Prüft ob ein Pfad mit der ID noch gesucht wird.
 
 
 ### API.IsPathExisting (_ID)
-source/qsb_1_movement.lua.html#392
 
 Prüft ob ein Pfad mit der ID existiert.
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ ID des Pfad
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -235,15 +534,26 @@ Prüft ob ein Pfad mit der ID existiert.
 
 
 ### API.RetrievePath (_ID)
-source/qsb_1_movement.lua.html#422
 
 Gibt den Pfad mit der ID als Liste von Entity-IDs zurück.
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ ID des Pfad
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -254,7 +564,6 @@ Gibt den Pfad mit der ID als Liste von Entity-IDs zurück.
 
 
 ### API.StartPathfinding (_StartPosition, _EndPosition, _NodeFilter)
-source/qsb_1_movement.lua.html#357
 
 Beginnt die Wegsuche zwischen zwei Punkten.
 
@@ -274,10 +583,37 @@ Beginnt die Wegsuche zwischen zwei Punkten.
 
 
 
+### Parameters:
+
+
+_StartPosition
+
+
+ Beginn des Pfad (Position, Skriptname oder ID)
+
+
+_EndPosition
+
+
+   Ende des Pfad (Position, Skriptname oder ID)
+
+
+_NodeFilter
+
+
+<span class="type">function</span>
 
 
 
-### Beispiel:
+<pre><code>(Optional) Filterfunktion für Wegpunkte
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 

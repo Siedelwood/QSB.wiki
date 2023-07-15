@@ -31,7 +31,6 @@ Ermöglicht Abriss und Bau für den Spieler einzuschränken.
  </ul>
 
 ### API.DeleteRestriction (_ID)
-source/qsb_2_buildrestriction.lua.html#341
 
 Löscht eine Baueinschränkung mit der angegebenen ID.
 
@@ -39,10 +38,22 @@ Löscht eine Baueinschränkung mit der angegebenen ID.
 
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+  ID der Einschränkung
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -53,7 +64,6 @@ Löscht eine Baueinschränkung mit der angegebenen ID.
 
 
 ### API.RestrictBuildingCategoryInArea (_PlayerID, _Category, _Position, _Area)
-source/qsb_2_buildrestriction.lua.html#177
 
 Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 
@@ -61,10 +71,49 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Category
+
+
+<span class="type">number</span>
+
+
+  Entity-Kategorie
+
+
+_Position
+
+
+  Position oder Skriptname
+
+
+_Area
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Größe des Gebiets
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -75,7 +124,6 @@ Verhindert den Bau von Gebäuden der Kategorie innerhalb des Gebietes.
 
 
 ### API.RestrictBuildingCategoryInTerritory (_PlayerID, _Category, _Territory)
-source/qsb_2_buildrestriction.lua.html#148
 
 Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 
@@ -83,10 +131,37 @@ Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Category
+
+
+<span class="type">number</span>
+
+
+  Entity-Kategorie
+
+
+_Territory
+
+
+ ID oder Name des Territorium
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -97,7 +172,6 @@ Verhindert den Bau von Gebäuden der Kategorie in dem Territorium.
 
 
 ### API.RestrictBuildingCustomFunction (_PlayerID, _Function, _Message)
-source/qsb_2_buildrestriction.lua.html#68
 
 Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 
@@ -114,10 +188,37 @@ Verhindert den Bau Gebäuden anhand der übergebenen Funktion.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ Funktion im lokalen Skript
+
+
+_Message
+
+
+  (Optional) Nachricht für Bau gesperrt (String, Table)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -133,7 +234,6 @@ MyRestrictionID = API.RestrictBuildingCustomFunction(<span class="number">1</spa
 
 
 ### API.RestrictBuildingTypeInArea (_PlayerID, _Type, _Position, _Area)
-source/qsb_2_buildrestriction.lua.html#122
 
 Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 
@@ -141,10 +241,52 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Type
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Entity-Typ
+</code></pre>
+
+
+
+_Position
+
+
+  Position oder Skriptname
+
+
+_Area
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>  Größe des Gebiets
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -155,7 +297,6 @@ Verhindert den Bau von Gebäuden des Typs innerhalb des Gebietes.
 
 
 ### API.RestrictBuildingTypeInTerritory (_PlayerID, _Type, _Territory)
-source/qsb_2_buildrestriction.lua.html#93
 
 Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 
@@ -163,10 +304,40 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Type
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Entity-Typ
+</code></pre>
+
+
+
+_Territory
+
+
+ ID oder Name des Territorium
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -177,7 +348,6 @@ Verhindert den Bau von Gebäuden des Typs in dem Territorium.
 
 
 ### API.RestrictRoadCustomFunction (_PlayerID, _Function, _Message)
-source/qsb_2_buildrestriction.lua.html#217
 
 Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 
@@ -194,10 +364,37 @@ Verhindert den Bau von Pfaden oder Straßen anhand der übergebenen Funktion.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ Funktion im lokalen Skript
+
+
+_Message
+
+
+  (Optional) Nachricht für Bau gesperrt (String, Table)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -213,7 +410,6 @@ MyRestrictionID = API.RestrictRoadCustomFunction(<span class="number">1</span>, 
 
 
 ### API.RestrictStreetInArea (_PlayerID, _Position, _Area)
-source/qsb_2_buildrestriction.lua.html#319
 
 Verhindert den Bau von Straßen innerhalb des Gebiets.
 
@@ -221,10 +417,40 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Position
+
+
+  Position oder Skriptname
+
+
+_Area
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Größe des Gebiets
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -235,7 +461,6 @@ Verhindert den Bau von Straßen innerhalb des Gebiets.
 
 
 ### API.RestrictStreetInTerritory (_PlayerID, _Territory)
-source/qsb_2_buildrestriction.lua.html#292
 
 Verhindert den Bau von Straßen in dem Territorium.
 
@@ -243,10 +468,28 @@ Verhindert den Bau von Straßen in dem Territorium.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Territory
+
+
+ ID oder Name des Territorium
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -257,7 +500,6 @@ Verhindert den Bau von Straßen in dem Territorium.
 
 
 ### API.RestrictTrailInArea (_PlayerID, _Position, _Area)
-source/qsb_2_buildrestriction.lua.html#268
 
 Verhindert den Bau von Pfaden innerhalb des Gebiets.
 
@@ -265,10 +507,40 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Position
+
+
+  Position oder Skriptname
+
+
+_Area
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Größe des Gebiets
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -279,7 +551,6 @@ Verhindert den Bau von Pfaden innerhalb des Gebiets.
 
 
 ### API.RestrictTrailInTerritory (_PlayerID, _Territory)
-source/qsb_2_buildrestriction.lua.html#241
 
 Verhindert den Bau von Pfaden in dem Territorium.
 
@@ -287,10 +558,28 @@ Verhindert den Bau von Pfaden in dem Territorium.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Territory
+
+
+ ID oder Name des Territorium
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -301,7 +590,6 @@ Verhindert den Bau von Pfaden in dem Territorium.
 
 
 ### API.DeleteProtection (_ID)
-source/qsb_2_buildrestriction.lua.html#531
 
 Löscht einen Abrissschutz mit der angegebenen ID.
 
@@ -309,10 +597,22 @@ Löscht einen Abrissschutz mit der angegebenen ID.
 
 
 
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ ID der Protektion
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -323,7 +623,6 @@ Löscht einen Abrissschutz mit der angegebenen ID.
 
 
 ### API.ProtectBuildingCategoryInArea (_PlayerID, _Category, _Position, _Area)
-source/qsb_2_buildrestriction.lua.html#485
 
 Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 
@@ -331,10 +630,49 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Category
+
+
+<span class="type">number</span>
+
+
+  Entity-Kategorie
+
+
+_Position
+
+
+  Position oder Skriptname
+
+
+_Area
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Größe des Gebiets
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -345,7 +683,6 @@ Verhindert den Abriss aller Gebäude in der Kategorie innerhalb des Gebiets.
 
 
 ### API.ProtectBuildingCategoryInTerritory (_PlayerID, _Category, _Territory)
-source/qsb_2_buildrestriction.lua.html#456
 
 Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 
@@ -353,10 +690,37 @@ Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Category
+
+
+<span class="type">number</span>
+
+
+  Entity-Kategorie
+
+
+_Territory
+
+
+ ID oder Name des Territorium
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -367,7 +731,6 @@ Verhindert den Abriss aller Gebäude in der Kategorie in dem Territorium.
 
 
 ### API.ProtectBuildingCustomFunction (_PlayerID, _Function, _Message)
-source/qsb_2_buildrestriction.lua.html#376
 
 Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 
@@ -384,10 +747,37 @@ Verhindert den Abriss von Gebäuden anhand der übergebenen Funktion.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ Funktion im lokalen Skript
+
+
+_Message
+
+
+  (Optional) Nachricht für Abriss gesperrt (String, Table)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -403,7 +793,6 @@ MyProtectionID = API.ProtectBuildingCustomFunction(<span class="number">1</span>
 
 
 ### API.ProtectBuildingTypeInArea (_PlayerID, _Type, _Position, _Area)
-source/qsb_2_buildrestriction.lua.html#430
 
 Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 
@@ -411,10 +800,52 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Type
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Entity-Typ
+</code></pre>
+
+
+
+_Position
+
+
+  Position oder Skriptname
+
+
+_Area
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>  Größe des Gebiets
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -425,7 +856,6 @@ Verhindert den Abriss aller Gebäude des Typs innerhalb des Gebiets.
 
 
 ### API.ProtectBuildingTypeInTerritory (_PlayerID, _Type, _Territory)
-source/qsb_2_buildrestriction.lua.html#401
 
 Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 
@@ -433,10 +863,40 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+  ID des Spielers
+
+
+_Type
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>  Entity-Typ
+</code></pre>
+
+
+
+_Territory
+
+
+ ID oder Name des Territorium
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -447,7 +907,6 @@ Verhindert den Abriss aller Gebäude des Typs in dem Territorium.
 
 
 ### API.ProtectNamedBuilding (_PlayerID, _ScriptName)
-source/qsb_2_buildrestriction.lua.html#510
 
 Verhindert den Abriss eines benannten Gebäudes.
 
@@ -455,10 +914,31 @@ Verhindert den Abriss eines benannten Gebäudes.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+   SpielerID
+
+
+_ScriptName
+
+
+<span class="type">String</span>
+
+
+ Skriptname des Entity
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

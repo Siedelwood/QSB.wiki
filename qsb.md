@@ -1,319 +1,458 @@
 # Module <code>qsb</code>
-Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
+Offnet das Chatfenster für eine Eingabe.
+ <b>Hinweis</b>: Im Multiplayer kann der Chat nicht über Skript gesteuert
+ werden.
+
+
+### API.DisableAutoSave (_Flag)
+
+Deaktiviert das automatische Speichern der History Edition.
+
+
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Auto-Speichern ist deaktiviert
 
 
 
 
-### API.StartJobByEventType (_EventType, _Function, ...)
-source/qsb.lua.html#118
 
-Erzeugt einen neuen Event-Job.
+### API.DisableSaving (_Flag)
 
- <b>Hinweis</b>: Nur wenn ein Event Job mit dieser Funktion gestartet wird,
- können ResumeJob und YieldJob auf den Job angewendet werden.
-
- <b>Hinweis</b>: Events.LOGIC_EVENT_ENTITY_CREATED funktioniert nicht!
-
- <b>Hinweis</b>: Wird ein Table als Argument an den Job übergeben, wird eine
- Kopie angelegt um Speicherprobleme zu verhindern. Es handelt sich also um
- eine neue Table und keine Referenz!
+Deaktiviert das Speichern des Spiels.
 
 
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Speichern ist deaktiviert
 
 
 
 
-### Beispiel:
+
+### API.DisableLoading (_Flag)
+
+Deaktiviert das Laden von Spielständen.
+
+
+### Parameters:
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Laden ist deaktiviert
+
+
+
+
+
+### API.Localize (_Text)
+
+Ermittelt den lokalisierten Text anhand der eingestellten Sprache der QSB.
+
+ Wird ein normaler String übergeben, wird dieser sofort zurückgegeben.
+ Bei einem Table mit einem passenden Sprach-Key (de, en, fr, ...) wird die
+ entsprechende Sprache zurückgegeben. Sollte ein Nested Table übergeben
+ werden, werden alle Texte innerhalb des Tables rekursiv übersetzt als Table
+ zurückgegeben. Alle anderen Werte sind nicht in der Rückgabe enthalten.
+
+
+
+### Parameters:
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Table mit Übersetzungen
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.StartJobByEventType(
-    Events.LOGIC_EVENT_EVERY_SECOND,
-    FunctionRefToCall
-);</pre>
+<li><pre class="example"><span class="comment">-- Beispiel #1: Table lokalisieren
+</span><span class="keyword">local</span> Text = API.Localize({de = <span class="string">"Deutsch"</span>, en = <span class="string">"English"</span>});
+<span class="comment">-- Rückgabe: "Deutsch"</span></pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #2: Mehrstufige (Nested) Tables
+</span><span class="comment">-- (Nested Tables sind in dem Fall mit Vorsicht zu genießen!)
+</span>API.Localize{{de = <span class="string">"Deutsch"</span>, en = <span class="string">"English"</span>}, {{<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">4</span>, de = <span class="string">"A"</span>, en = <span class="string">"B"</span>}}}
+<span class="comment">-- Rückgabe: {"Deutsch", {"A"}}</span></pre></li>
 
 
 </ul>
 
 
-### API.StartJob (_Function, ...)
-source/qsb.lua.html#150
+### API.Note (_Text)
 
-Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
- die Funktion übergeben.
+Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
+ Bildschirm und ist nicht statisch.
 
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+ <i>Platzhalter werden automatisch im aufrufenden Environment ersetzt.</i><br>
+ <i>Multilinguale Texte werden automatisch im aufrufenden Environment übersetzt.</i>
 
-
-
-
+ <b>Hinweis:</b> Texte werden automatisch lokalisiert und Platzhalter ersetzt.
 
 
-### Beispiel:
+
+### Parameters:
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Anzeigetext
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example"><span class="comment">-- Führt eine Funktion nach 15 Sekunden aus.
-</span>API.StartJob(<span class="keyword">function</span>(_Time, _EntityType)
-    <span class="keyword">if</span> Logic.GetTime() &gt; _Time + <span class="number">15</span> <span class="keyword">then</span>
-        MachWas(_EntityType);
-        <span class="keyword">return</span> <span class="keyword">true</span>;
-    <span class="keyword">end</span>
-<span class="keyword">end</span>, Logic.GetTime(), Entities.U_KnightHealing)
-
-<span class="comment">-- Startet einen Job
-</span>StartSimpleJob(<span class="string">"MeinJob"</span>);</pre>
+<pre class="example">API.Note(<span class="string">"Das ist eine flüchtige Information!"</span>);</pre>
 
 
 </ul>
 
 
-### API.StartHiResJob (_Function, ...)
-source/qsb.lua.html#174
+### API.StaticNote (_Text)
 
-Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
- Sekunde in der Spielzeit. Die weiteren Argumente werden an die Funktion
- übergeben.
+Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
+ Bildschirm und verbleibt dauerhaft am Bildschirm.
 
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+ <i>Platzhalter werden automatisch im aufrufenden Environment ersetzt.</i><br>
+ <i>Multilinguale Texte werden automatisch im aufrufenden Environment übersetzt.</i>
 
-
-
+ <b>Hinweis:</b> Texte werden automatisch lokalisiert und Platzhalter ersetzt.
 
 
-### Verwandte Themen:
+
+### Parameters:
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Anzeigetext
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<a href="qsb.html#API.StartJob">API.StartJob</a>
+<pre class="example">API.StaticNote(<span class="string">"Das ist eine dauerhafte Information!"</span>);</pre>
 
 
 </ul>
 
 
+### API.Message (_Text, _Sound)
 
-### API.EndJob (_JobID)
-source/qsb.lua.html#194
+Schreibt eine Nachricht unten in das Nachrichtenfenster.  Die Nachricht
+ verschwindet nach einigen Sekunden.
 
-Beendet den Job mit der übergebenen ID endgültig.
+ <i>Platzhalter werden automatisch im aufrufenden Environment ersetzt.</i><br>
+ <i>Multilinguale Texte werden automatisch im aufrufenden Environment übersetzt.</i>
+
+ <b>Hinweis:</b> Texte werden automatisch lokalisiert und Platzhalter ersetzt.
+
+
+
+### Parameters:
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Anzeigetext
+
+
+_Sound
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ (Optional) Soundeffekt der Nachricht
 
 
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.EndJob(AnyJobID);</pre>
+<li><pre class="example"><span class="comment">-- Beispiel #1: Einfache Nachricht
+</span>API.Message(<span class="string">"Das ist eine Nachricht!"</span>);</pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #2: Nachricht und Ton
+</span>API.Message(<span class="string">"Das ist eine WERTVOLLE Nachricht!"</span>, <span class="string">"ui/menu_left_gold_pay"</span>);</pre></li>
 
 
 </ul>
 
 
-### API.JobIsRunning (_JobID)
-source/qsb.lua.html#215
+### API.ClearNotes ()
 
-Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
-
+Löscht alle Nachrichten im Debug Window.
 
 
 
 
-### Beispiel:
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example"><span class="keyword">if</span> API.JobIsRunning(AnyJobID) <span class="keyword">then</span>
-    <span class="comment">-- Mach was
-</span><span class="keyword">end</span>;</pre>
+<pre class="example">API.ClearNotes();</pre>
 
 
 </ul>
 
 
-### API.ResumeJob (_JobID)
-source/qsb.lua.html#231
+### API.ConvertPlaceholders (_Message)
 
-Aktiviert einen pausierten Job.
+Ersetzt alle Platzhalter im Text oder in der Table.
+
+ Mögliche Platzhalter:
+ <ul>
+ <li>{n:xyz} - Ersetzt einen Skriptnamen mit dem zuvor gesetzten Wert.</li>
+ <li>{t:xyz} - Ersetzt einen Typen mit dem zuvor gesetzten Wert.</li>
+ <li>{v:xyz} - Ersetzt mit dem Inhalt der angegebenen Variable. Der Wert muss
+ in der Umgebung vorhanden sein, in der er ersetzt wird.</li>
+ </ul>
+
+ Außerdem werden einige Standardfarben ersetzt.
+ <pre>{COLOR}</pre>
+ Ersetze {COLOR} in deinen Texten mit einer der gelisteten Farben.
+
+ <table border="1">
+ <tr><th><b>Platzhalter</b></th><th><b>Farbe</b></th><th><b>RGBA</b></th></tr>
+
+ <tr><td>red</td>     <td>Rot</td>           <td>255,80,80,255</td></tr>
+ <tr><td>blue</td>    <td>Blau</td>          <td>104,104,232,255</td></tr>
+ <tr><td>yellow</td>  <td>Gelp</td>          <td>255,255,80,255</td></tr>
+ <tr><td>green</td>   <td>Grün</td>          <td>80,180,0,255</td></tr>
+ <tr><td>white</td>   <td>Weiß</td>          <td>255,255,255,255</td></tr>
+ <tr><td>black</td>   <td>Schwarz</td>       <td>0,0,0,255</td></tr>
+ <tr><td>grey</td>    <td>Grau</td>          <td>140,140,140,255</td></tr>
+ <tr><td>azure</td>   <td>Azurblau</td>      <td>255,176,30,255</td></tr>
+ <tr><td>orange</td>  <td>Orange</td>        <td>255,176,30,255</td></tr>
+ <tr><td>amber</td>   <td>Bernstein</td>     <td>224,197,117,255</td></tr>
+ <tr><td>violet</td>  <td>Violett</td>       <td>180,100,190,255</td></tr>
+ <tr><td>pink</td>    <td>Rosa</td>          <td>255,170,200,255</td></tr>
+ <tr><td>scarlet</td> <td>Scharlachrot</td>  <td>190,0,0,255</td></tr>
+ <tr><td>magenta</td> <td>Magenta</td>       <td>190,0,89,255</td></tr>
+ <tr><td>olive</td>   <td>Olivgrün</td>      <td>74,120,0,255</td></tr>
+ <tr><td>sky</td>     <td>Himmelsblau</td>   <td>145,170,210,255</td></tr>
+ <tr><td>tooltip</td> <td>Tooltip-Blau</td>  <td>51,51,120,255</td></tr>
+ <tr><td>lucid</td>   <td>Transparent</td>   <td>0,0,0,0</td></tr>
+ <tr><td>none</td>    <td>Standardfarbe</td> <td>(Abhängig vom Widget)</td></tr>
+ </table>
+
+
+
+### Parameters:
+
+
+_Message
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Text
 
 
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.ResumeJob(AnyJobID);</pre>
+<li><pre class="example"><span class="comment">-- Beispiel #1: Vordefinierte Farbe austauschen
+</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{scarlet}Dieser Text ist jetzt rot!"</span>);</pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #2: Skriptnamen austauschen
+</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{n:placeholder2} wurde ersetzt!"</span>);</pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #3: Typen austauschen
+</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{t:U_KnightHealing} wurde ersetzt!"</span>);</pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #4: Variable austauschen
+</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{v:MyVariable.1.MyValue} wurde ersetzt!"</span>);</pre></li>
 
 
 </ul>
 
 
-### API.YieldJob (_JobID)
-source/qsb.lua.html#250
+### API.AddNamePlaceholder (_Name, _Replacement)
 
-Pausiert einen aktivien Job.
+Fügt einen Platzhalter für den angegebenen Namen hinzu.
+
+ Innerhalb des Textes wird der Plathalter wie folgt geschrieben:
+ <pre>{n:SOME_NAME}</pre>
+ SOME_NAME muss mit dem Namen ersetzt werden.
+
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>    Name, der ersetzt werden soll
+</code></pre>
+
+
+
+_Replacement
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Wert, der ersetzt wird
 
 
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.YieldJob(AnyJobID);</pre>
+<pre class="example">API.AddNamePlaceholder(<span class="string">"Scriptname"</span>, <span class="string">"Horst"</span>);
+API.AddNamePlaceholder(<span class="string">"Scriptname"</span>, {de = <span class="string">"Kuchen"</span>, en = <span class="string">"Cake"</span>});</pre>
 
 
 </ul>
 
 
-### API.StartDelay (_Waittime, _Function, ...)
-source/qsb.lua.html#282
+### API.AddEntityTypePlaceholder (_Type, _Replacement)
 
-Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
+Fügt einen Platzhalter für einen Entity-Typ hinzu.
 
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
-
- <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
- Skript weiterläuft.
-
+ Innerhalb des Textes wird der Plathalter wie folgt geschrieben:
+ <pre>{t:ENTITY_TYP}</pre>
+ ENTITY_TYP muss mit einem Entity-Typ ersetzt werden. Der Typ wird ohne
+ Entities. davor geschrieben.
 
 
 
+### Parameters:
 
 
-### Beispiel:
+_Type
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>    Typname, der ersetzt werden soll
+</code></pre>
+
+
+
+_Replacement
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Wert, der ersetzt wird
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.StartDelay(
-    <span class="number">30</span>,
-    <span class="keyword">function</span>()
-        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
-    <span class="keyword">end</span>
-)</pre>
-
-
-</ul>
-
-
-### API.StartHiResDelay (_Waittime, _Function, ...)
-source/qsb.lua.html#324
-
-Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
-
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
-
- <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
- Skript weiterläuft.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.StartHiResDelay(
-    <span class="number">30</span>,
-    <span class="keyword">function</span>()
-        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
-    <span class="keyword">end</span>
-)</pre>
-
-
-</ul>
-
-
-### API.StartRealTimeDelay (_Waittime, _Function, ...)
-source/qsb.lua.html#367
-
-Wartet die angebene Zeit in realen Sekunden und führt anschließend die
- Funktion aus.
-
- Die Funktion kann als Referenz, Inline oder als String übergeben werden.
-
- <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
- Skript weiterläuft.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.StartRealTimeDelay(
-    <span class="number">30</span>,
-    <span class="keyword">function</span>()
-        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
-    <span class="keyword">end</span>
-)</pre>
-
-
-</ul>
-
-
-### API.SaveCustomVariable (_Name, _Value)
-source/qsb.lua.html#506
-
-Speichert den Wert der Custom Variable im globalen und lokalen Skript.
-
- Des weiteren wird in beiden Umgebungen ein Event ausgelöst, wenn der Wert
- gesetzt wird. Das Event bekommt den Namen der Variable, den alten Wert und
- den neuen Wert übergeben.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.SaveCustomVariable(<span class="string">"MyVariable"</span>, <span class="number">0</span>);</pre>
-
-
-</ul>
-
-
-### API.ObtainCustomVariable (_Name, _Default)
-source/qsb.lua.html#520
-
-Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Value = API.ObtainCustomVariable(<span class="string">"MyVariable"</span>, <span class="number">0</span>);</pre>
+<pre class="example">API.AddNamePlaceholder(<span class="string">"U_KnightHealing"</span>, <span class="string">"Arroganze Ziege"</span>);
+API.AddNamePlaceholder(<span class="string">"B_Castle_SE"</span>, {de = <span class="string">"Festung des Bösen"</span>, en = <span class="string">"Fortress of Evil"</span>});</pre>
 
 
 </ul>
 
 
 ### API.RegisterScriptEvent (_Name)
-source/qsb.lua.html#11958
 
 Legt ein neues Script Event an.
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code> Identifier des Event
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -324,7 +463,6 @@ Legt ein neues Script Event an.
 
 
 ### API.SendScriptEvent (_EventID, ...)
-source/qsb.lua.html#11977
 
 Sendet das Script Event mit der übergebenen ID und überträgt optional
  Parameter.
@@ -335,10 +473,28 @@ Sendet das Script Event mit der übergebenen ID und überträgt optional
 
 
 
+### Parameters:
+
+
+_EventID
+
+
+<span class="type">number</span>
+
+
+ ID des Event
+
+
+...
+
+
+ Optionale Parameter (nil, string, number, boolean, (array) table)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -349,7 +505,6 @@ Sendet das Script Event mit der übergebenen ID und überträgt optional
 
 
 ### API.BroadcastScriptEventToGlobal (_EventName, ...)
-source/qsb.lua.html#11993
 
 Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
@@ -357,10 +512,28 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 
+### Parameters:
+
+
+_EventName
+
+
+<span class="type">number</span>
+
+
+ Name des Event
+
+
+...
+
+
+ Optionale Parameter (nil, string, number, boolean, (array) table)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -371,7 +544,6 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 ### API.SendScriptEventToGlobal (_EventName, ...)
-source/qsb.lua.html#12017
 
 Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
@@ -379,10 +551,28 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 
+### Parameters:
+
+
+_EventName
+
+
+<span class="type">number</span>
+
+
+ Name des Event
+
+
+...
+
+
+ Optionale Parameter (nil, string, number, boolean, (array) table)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -393,7 +583,6 @@ Triggerd ein Script Event im globalen Skript aus dem lokalen Skript.
 
 
 ### API.ToBoolean (_Value)
-source/qsb.lua.html#12890
 
 Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
 
@@ -404,10 +593,19 @@ Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
 
 
 
+### Parameters:
+
+
+_Value
+
+
+ Wahrheitswert
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -421,17 +619,37 @@ Wandelt underschiedliche Darstellungen einer Boolean in eine echte um.
 
 
 ### API.DumpTable (_Table, _Name)
-source/qsb.lua.html#12905
 
 Schreibt ein genaues Abbild der Table ins Log.  Funktionen, Threads und
  Metatables werden als Adresse geschrieben.
 
 
 
+### Parameters:
+
+
+_Table
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Tabelle, die gedumpt wird
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Optionaler Name im Log
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -442,210 +660,170 @@ API.DumpTable(Table)</pre>
 </ul>
 
 
-### API.ReplaceEntity (_Entity, _Type, _NewOwner)
-source/qsb.lua.html#549
+### API.SaveCustomVariable (_Name, _Value)
 
-Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
- Rotation, Position und Besitzer werden übernommen.
+Speichert den Wert der Custom Variable im globalen und lokalen Skript.
 
- Für Siedler wird automatisch die Tasklist TL_NPC_IDLE gesetzt, damit
- sie nicht versteinert in der Landschaft rumstehen.
-
- <b>Hinweis</b>: Die Entity-ID ändert sich und beim Ersetzen von
- Spezialgebäuden kann eine Niederlage erfolgen.
+ Des weiteren wird in beiden Umgebungen ein Event ausgelöst, wenn der Wert
+ gesetzt wird. Das Event bekommt den Namen der Variable, den alten Wert und
+ den neuen Wert übergeben.
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<span class="type">boolean</span>
+
+
+  Name der Custom Variable
+
+
+_Value
+
+
+ Neuer Wert
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.ReplaceEntity(<span class="string">"Stein"</span>, Entities.XD_ScriptEntity)</pre>
+<pre class="example">API.SaveCustomVariable(<span class="string">"MyVariable"</span>, <span class="number">0</span>);</pre>
 
 
 </ul>
 
 
-### API.SetEntityVulnerableFlag (_Entity, _Flag)
-source/qsb.lua.html#575
+### API.ObtainCustomVariable (_Name, _Default)
 
-Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
-
+Gibt den aktuellen Wert der Custom Variable zurück oder den Default-Wert.
 
 
+### Parameters:
 
 
-### API.GetEntityHealth (_Entity)
-source/qsb.lua.html#690
+_Name
 
-Gibt die relative Gesundheit des Entity zurück.
 
- <b>Hinweis</b>: Der Wert wird als Prozentwert zurückgegeben. Das bedeutet,
- der Wert liegt zwischen 0 und 100.
+<span class="type">boolean</span>
 
 
 
+<pre><code>Name der Custom Variable
+</code></pre>
 
 
 
-### API.ChangeEntityHealth (_Entity, _Health, _Relative)
-source/qsb.lua.html#710
+_Default
 
-Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
- maximalen Gesundheit geändert werden.
+
+ (Optional) Defaultwert falls leer
 
 
 
 
 
-
-### API.SetResourceAmount (_Entity, _StartAmount, _RefillAmount)
-source/qsb.lua.html#758
-
-Setzt die Menge an Rohstoffen und die durchschnittliche Auffüllmenge
- in einer Mine.
-
-
-
-
-
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.SetResourceAmount(<span class="string">"mine1"</span>, <span class="number">250</span>, <span class="number">150</span>);</pre>
+<pre class="example"><span class="keyword">local</span> Value = API.ObtainCustomVariable(<span class="string">"MyVariable"</span>, <span class="number">0</span>);</pre>
 
 
 </ul>
 
 
-### API.GetRandomSettlerType ()
-source/qsb.lua.html#840
+### API.AddScriptEventListener (_EventID, _Function)
 
-Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
- Es werden nur Stadtsiedler zurückgegeben. Sie können männlich oder
- weiblich sein.
+Erstellt einen neuen Listener für das Event.
 
+ An den Listener werden die gleichen Parameter übergeben, die für das Event
+ auch bei GameCallback_QSB_OnEventReceived übergeben werden.
 
-
-
-
-
-### API.GetRandomMaleSettlerType ()
-source/qsb.lua.html#853
-
-Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
- werden nur Stadtsiedler zurückgegeben.
+ <b>Hinweis</b>: Event Listener für ein spezifisches Event werden nach
+ GameCallback_QSB_OnEventReceived aufgerufen.
 
 
 
+### Parameters:
 
 
-
-### API.GetRandomFemaleSettlerType ()
-source/qsb.lua.html#865
-
-Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
- werden nur Stadtsiedler zurückgegeben.
+_EventID
 
 
+<span class="type">number</span>
 
 
+  ID des Event
 
 
-### API.GetGroupLeader (_Entity)
-source/qsb.lua.html#1260
+_Function
 
-Gibt den Leader des Soldaten zurück.
+
+<span class="type">function</span>
+
+
+ Listener Funktion
 
 
 
 
-
-### API.GroupHeal (_Entity, _Amount)
-source/qsb.lua.html#1279
-
-Heilt das Entity um die angegebene Menge an Gesundheit.
-
-
-
-
-
-### API.GroupHurt (_Entity, _Damage, _Attacker)
-source/qsb.lua.html#1305
-
-Verwundet ein Entity oder ein Battallion um die angegebene
- Menge an Schaden.  Bei einem Battalion wird der Schaden solange
- auf Soldaten aufgeteilt, bis er komplett verrechnet wurde.
-
-
-
-
-
-
-### API.InteractiveObjectActivate (_ScriptName, _State)
-source/qsb.lua.html#1358
-
-Aktiviert ein Interaktives Objekt.
-
-
-
-
-
-### API.InteractiveObjectDeactivate (_ScriptName)
-source/qsb.lua.html#1375
-
-Deaktiviert ein interaktives Objekt.
-
-
-
-
-
-### API.SendCart (_Position, _PlayerID, _GoodType, _Amount, _CartOverlay, _IgnoreReservation, _Overtake)
-source/qsb.lua.html#616
-
-Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
- Gebäude, wird immer die Position des Eingangs genommen.
-
-
-
-
-
-
-### Beispiel:
+### Verwandte Themen:
 <ul>
 
 
-<pre class="example"><span class="comment">-- API-Call
-</span>API.SendCart(Logic.GetStoreHouse(<span class="number">1</span>), <span class="number">2</span>, Goods.G_Grain, <span class="number">45</span>)</pre>
+<a href="qsb.html#API.RemoveScriptEventListener">API.RemoveScriptEventListener</a>
 
 
 </ul>
 
 
-### API.CreateEntityName (_EntityID)
-source/qsb.lua.html#786
 
-Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
- Hat das Entity einen Namen, bleibt dieser unverändert und wird
- zurückgegeben.
+**Beispiel:**
+<ul>
 
 
+<pre class="example"><span class="keyword">local</span> ListenerID = API.AddScriptEventListener(QSB.ScriptEvents.SaveGameLoaded, <span class="keyword">function</span>()
+    Logic.DEBUG_AddNote(<span class="string">"A save has been loaded!"</span>);
+<span class="keyword">end</span>);</pre>
+
+
+</ul>
+
+
+### API.RemoveScriptEventListener (_EventID, _ID)
+
+Entfernt einen Listener von dem Event.
+
+
+### Parameters:
+
+
+_EventID
+
+
+<span class="type">number</span>
+
+
+ ID des Event
+
+
+_ID
+
+
+<span class="type">number</span>
 
 
 
-### API.GetGameVersion ()
-source/qsb.lua.html#2360
-
-Gibt die Version des Spiels zurück.
-
- <b>Hinweis</b>: Unter der Version wird verstanden, ob das Originalspiel
- oder die History Edition gespielt wird. Zwischen den einzelnen Patches
- des Originalspiels oder der History Edition wird nicht unterschieden. Es
- wird die aktuellste Version vorausgesetzt.
+<pre><code>  ID des Listener
+</code></pre>
 
 
 
@@ -655,347 +833,4290 @@ Gibt die Version des Spiels zurück.
 <ul>
 
 
-<a href="qsb.html#QSB.GameVersion">QSB.GameVersion</a>
+<a href="qsb.html#API.AddScriptEventListener">API.AddScriptEventListener</a>
 
 
 </ul>
 
 
 
-### API.GetGameVariant ()
-source/qsb.lua.html#2374
+### QSB.ScriptEvents
 
-Gibt die Variante des Spiels zurück.
+Events, um auf Ereignisse zu reagieren.
 
- <b>Hinweis</b>: Unter der Variante wird verstanden, ob das unveränderte
- Spiel oder der Community Patch gespielt wird.
+ <h5>Was sind Script Events</h5>
 
+ Um dem Mapper das (z.T. fehlerbehaftete) Überschreiben von Game Callbacks
+ oder anlegen von (echten) Triggern zu ersparen, wurden die Script Events
+ eingeführt. Sie vereinheitlichen alle diese Operationen. Ein Event kann
+ von einem Modul oder in den Skripten des Anwenders über einen Event Listener
+ oder ein spezielles Game Callback gefangen werden.
 
+ Ein Event zu fangen bedeutet auf ein eingetretenes Ereignis - z.B. Wenn ein
+ Spielstand geladen wurde - zu reagieren. Events werden immer sowohl im
+ globalen als auch lokalen Skript ausgelöst, wenn ein entsprechendes Ereignis
+ aufgetreten ist, anstatt vieler Callbacks, die auf eine spezifische Umgebung
+ beschränkt sind.
 
+ Module bringen manchmal Events mit. Jedes Modul, welches ein neues Event
+ einführt, wird es in seiner API-Beschreibung aufgführen.
 
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#QSB.GameVariant">QSB.GameVariant</a>
-
-
-</ul>
-
-
-
-### API.GetScriptEnvironment ()
-source/qsb.lua.html#2388
-
-Gibt die Skriptumgebung zurück.
-
- <b>Hinweis</b>: Unter dem Environment wird verstanden, ob es sich um das
- globale oder das lokale Skript handelt.
+ <u>Script Events, die von der QSB direkt bereitgestellt werden:</u>
 
 
 
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#QSB.Environment">QSB.Environment</a>
-
-
-</ul>
+ChatOpened
 
 
 
-### API.IsHistoryEditionNetworkGame ()
-source/qsb.lua.html#2403
-
-Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
- ist.
-
- <b>Hinweis</b>: Es ist unmöglich, dass Original und History Edition in einer
- Partie aufeinander treffen, da die alten Server längst abgeschaltet und die
- Option zum LAN-Spiel in der HE nicht verfügbar ist.
+<pre><code>   Das Chatfenster wird angezeigt (Parameter: PlayerID)
+</code></pre>
 
 
 
+ChatClosed
 
 
 
-### API.ShowTextInput (_PlayerID, _AllowDebug)
-source/qsb.lua.html#13076
-
-Offnet das Chatfenster für eine Eingabe.
-
- <b>Hinweis</b>: Im Multiplayer kann der Chat nicht über Skript gesteuert
- werden.
+<pre><code>   Die Chateingabe wird bestätigt (Parameter: Text, PlayerID)
+</code></pre>
 
 
 
+LanguageSet
 
 
 
-### API.ActivateDebugMode (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
-source/qsb.lua.html#13932
+<pre><code>  Die Sprache wurde geändert (Parameter: OldLanguage, NewLanguage)
+</code></pre>
 
-Aktiviert oder deaktiviert Optionen des Debug Mode.
 
- <b>Hinweis:</b> Du kannst alle Optionen unbegrenzt oft beliebig ein-
- und ausschalten.
+
+QuestFailure
+
+
+
+<pre><code> Ein Quest schlug fehl (Parameter: QuestID)
+</code></pre>
+
+
+
+QuestInterrupt
+
+
+   Ein Quest wurde unterbrochen (Parameter: QuestID)
+
+
+QuestReset
+
+
+
+<pre><code>   Ein Quest wurde zurückgesetzt (Parameter: QuestID)
+</code></pre>
+
+
+
+QuestSuccess
+
+
+
+<pre><code> Ein Quest wurde erfolgreich abgeschlossen (Parameter: QuestID)
+</code></pre>
+
+
+
+QuestTrigger
+
+
+
+<pre><code> Ein Quest wurde aktiviert (Parameter: QuestID)
+</code></pre>
+
+
+
+LoadscreenClosed
+
+
+ Der Ladebildschirm wurde beendet.
+
+
+SaveGameLoaded
+
+
+   Der Spielstand wurde geladen.
+
+
+
+
+
+### QSB.ScriptingValue
+
+Liste der unterstützten Scripting Values.
 
  <ul>
- <li><u>Prüfung zum Spielbeginn</u>: <br>
- Quests werden auf konsistenz geprüft, bevor sie starten. </li>
- <li><u>Questverfolgung</u>: <br>
- Jede Statusänderung an einem Quest löst eine Nachricht auf dem Bildschirm
- aus, die die Änderung wiedergibt. </li>
- <li><u>Eintwickler Cheaks</u>: <br>
- Aktivier die Entwickler Cheats. </li>
- <li><u>Debug Chat-Eingabe</u>: <br>
- Die Chat-Eingabe kann zur Eingabe von Befehlen genutzt werden. </li>
+ <li><b>QSB.ScriptingValue.Destination.X</b><br>
+ Gibt die Z-Koordinate des Bewegungsziels als Float zurück.</li>
+ <li><b>QSB.ScriptingValue.Destination.Y</b><br>
+ Gibt die Y-Koordinate des Bewegungsziels als Float zurück.</li>
+ <li><b>QSB.ScriptingValue.Health</b><br>
+ Setzt die Gesundheit eines Entity ohne Folgeaktionen zu triggern.</li>
+ <li><b>QSB.ScriptingValue.Player</b><br>
+ Setzt den Besitzer des Entity ohne Plausibelitätsprüfungen.</li>
+ <li><b>QSB.ScriptingValue.Size</b><br>
+ Setzt den Größenfaktor eines Entities als Float.</li>
+ <li><b>QSB.ScriptingValue.Visible</b><br>
+ Sichtbarkeit eines Entities abfragen (801280 == sichtbar)</li>
+ <li><b>QSB.ScriptingValue.NPC</b><br>
+ NPC-Flag eines Siedlers setzen (0 = inaktiv, 1 - 4 = aktiv)</li>
  </ul>
 
 
 
 
 
+### API.GetInteger (_Entity, _SV)
 
-### API.GetClosestToTarget (_Target, _List)
-source/qsb.lua.html#880
-
-Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
+Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
+### Parameters:
+
+
+_Entity
+
+
+<span class="type">number</span>
+
+
+ Entity
+
+
+_SV
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code> Typ der Scripting Value
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example"><span class="keyword">local</span> Clostest = API.GetClosestToTarget(<span class="string">"HQ1"</span>, {<span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>, <span class="string">"Hakim"</span>});</pre>
+<pre class="example"><span class="keyword">local</span> PlayerID = API.GetInteger(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Player);</pre>
 
 
 </ul>
 
 
-### API.GetPosition (_Entity)
-source/qsb.lua.html#904
+### API.GetFloat (_Entity, _SV)
 
-Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
- IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
- Tabelle mit XYZ = 0 zurückgegeben.
+Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
+### Parameters:
+
+
+_Entity
+
+
+<span class="type">number</span>
+
+
+ Entity
+
+
+_SV
+
+
+<span class="type">number</span>
+
+
+
+<pre><code> Typ der Scripting Value
+</code></pre>
 
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example"><span class="keyword">local</span> Position = API.GetPosition(<span class="string">"Hans"</span>);</pre>
+<pre class="example"><span class="keyword">local</span> Size = API.GetFloat(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Size);</pre>
 
 
 </ul>
 
 
-### API.SetPosition (_Entity, _Target)
-source/qsb.lua.html#930
+### API.SetInteger (_Entity, _SV, _Value)
 
-Setzt ein Entity auf eine neue Position
-
+Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
 
+### Parameters:
 
-### Beispiel:
+
+_Entity
+
+
+<span class="type">number</span>
+
+
+ Entity
+
+
+_SV
+
+
+<span class="type">number</span>
+
+
+
+<pre><code> Typ der Scripting Value
+</code></pre>
+
+
+
+_Value
+
+
+<span class="type">number</span>
+
+
+  Zu setzender Wert
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.SetPosition(<span class="string">"Hans"</span>, <span class="string">"Horst"</span>);</pre>
+<pre class="example">API.SetInteger(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Player, <span class="number">2</span>);</pre>
 
 
 </ul>
 
 
-### API.IsValidPosition (_Pos)
-source/qsb.lua.html#967
+### API.SetFloat (_Entity, _SV, _Value)
 
-Prüft, ob eine Positionstabelle eine gültige Position enthält.
-
- Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
- Das ist der Fall bei negativen Werten oder Werten, welche die Größe
- der Welt übersteigen.
+Setzt den Wert auf dem übergebenen Index für das Entity.
 
 
+### Parameters:
 
 
+_Entity
 
 
-### API.GetDistance (_Pos1, _Pos2)
-source/qsb.lua.html#998
-
-Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
- Skriptnamen oder Positionstables angegeben werden.
-
- Wenn die Distanz nicht bestimmt werden kann, wird -1 zurückgegeben.
+<span class="type">number</span>
 
 
+ Entity
+
+
+_SV
+
+
+<span class="type">number</span>
 
 
 
+<pre><code> Typ der Scripting Value
+</code></pre>
 
-### Beispiel:
+
+
+_Value
+
+
+<span class="type">number</span>
+
+
+  Zu setzender Wert
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example"><span class="keyword">local</span> Distance = API.GetDistance(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
+<pre class="example">API.SetFloat(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Size, <span class="number">1.5</span>);</pre>
 
 
 </ul>
 
 
-### API.LookAt (_Entity, _Target, _Offset)
-source/qsb.lua.html#1025
+### API.ConvertIntegerToFloat (_Value)
 
-Rotiert ein Entity, sodass es zum Ziel schaut.
-
+Konvertirert den Wert in eine Ganzzahl.
 
 
+### Parameters:
 
 
-### Beispiel:
+_Value
+
+
+<span class="type">number</span>
+
+
+ Gleitkommazahl
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example">API.LookAt(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
+<pre class="example"><span class="keyword">local</span> Converted = API.ConvertIntegerToFloat(Value)</pre>
 
 
 </ul>
 
 
-### API.GetAngleBetween (_Pos1, _Pos2)
-source/qsb.lua.html#1078
+### API.ConvertFloatToInteger (_Value)
 
-Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
- Skriptnamen oder Positionstables angegeben werden.
+Konvertirert den Wert in eine Gleitkommazahl.
 
 
+### Parameters:
+
+
+_Value
+
+
+<span class="type">number</span>
+
+
+ Gleitkommazahl
 
 
 
 
-### Beispiel:
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example"><span class="keyword">local</span> Angle = API.GetAngleBetween(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
+<pre class="example"><span class="keyword">local</span> Converted = API.ConvertFloatToInteger(Value)</pre>
 
 
 </ul>
 
 
-### API.GetGeometricFocus (...)
-source/qsb.lua.html#1115
+### Reward_DEBUG (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
 
-Bestimmt die Durchschnittsposition mehrerer Entities.
-
+Aktiviert den Debug.
 
 
+### Parameters:
 
 
-### Beispiel:
+_CheckAtRun
+
+
+<span class="type">boolean</span>
+
+
+ Prüfe Quests zur Laufzeit
+
+
+_TraceQuests
+
+
+<span class="type">boolean</span>
+
+
+ Aktiviert Questverfolgung
+
+
+_DevelopingCheats
+
+
+<span class="type">boolean</span>
+
+
+ Aktiviert Cheats
+
+
+_DevelopingShell
+
+
+<span class="type">boolean</span>
+
+
+ Aktiviert Eingabe
+
+
+
+
+### Verwandte Themen:
 <ul>
 
 
-<pre class="example"><span class="keyword">local</span> Center = API.GetGeometricFocus(<span class="string">"Hakim"</span>, <span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>);</pre>
+<a href="qsb.html#API.ActivateDebugMode">API.ActivateDebugMode</a>
 
 
 </ul>
 
 
-### API.GetLinePosition (_Pos1, _Pos2, _Percentage)
-source/qsb.lua.html#1146
 
-Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
- zurück.
+### Reward_ObjectDeactivate (_ScriptName)
 
+Deaktiviert ein interaktives Objekt
 
 
+### Parameters:
 
 
-### Beispiel:
-<ul>
+_ScriptName
 
 
-<pre class="example"><span class="keyword">local</span> Position = API.GetLinePosition(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">0.75</span>);</pre>
-
-
-</ul>
-
-
-### API.GetLinePositions (_Pos1, _Pos2, _Periode)
-source/qsb.lua.html#1185
-
-Gib Positionen im gleichen Abstand auf der Linie zurück.
+ Skriptname des interaktiven Objektes
 
 
 
 
 
-### Beispiel:
-<ul>
+### Reward_ObjectActivate (_ScriptName, _State)
 
+Aktiviert ein interaktives Objekt.
 
-<pre class="example"><span class="keyword">local</span> PositionList = API.GetLinePositions(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">6</span>);</pre>
-
-
-</ul>
-
-
-### API.GetCirclePosition (_Target, _Distance, _Angle)
-source/qsb.lua.html#1205
-
-Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
+ Der Status bestimmt, wie das objekt aktiviert wird.
+ <ul>
+ <li>0: Kann nur mit Helden aktiviert werden</li>
+ <li>1: Kann immer aktiviert werden</li>
+ <li>2: Kann niemals aktiviert werden</li>
+ </ul>
 
 
 
+### Parameters:
 
 
-### Beispiel:
-<ul>
+_ScriptName
 
 
-<pre class="example"><span class="keyword">local</span> Position = API.GetCirclePosition(<span class="string">"HQ1"</span>, <span class="number">3000</span>, -<span class="number">45</span>);</pre>
+ Skriptname des interaktiven Objektes
 
 
-</ul>
+_State
 
 
-### API.GetCirclePositions (_Target, _Distance, _Periode, _Offset)
-source/qsb.lua.html#1240
-
-Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
+ Status des Objektes
 
 
 
 
 
-### Beispiel:
-<ul>
+### Reward_ObjectInit (_ScriptName, _Distance, _Time, _RType1, _RAmount, _CType1, _CAmount1, _CType2, _CAmount2, _Status)
+
+Initialisiert ein interaktives Objekt.
+
+ Interaktive Objekte können Kosten und Belohnungen enthalten, müssen sie
+ jedoch nicht. Ist eine Wartezeit angegeben, kann das Objekt erst nach
+ Ablauf eines Cooldowns benutzt werden.
 
 
-<pre class="example"><span class="keyword">local</span> PositionList = API.GetCirclePositions(<span class="string">"Position"</span>, <span class="number">3000</span>, <span class="number">6</span>, <span class="number">45</span>);</pre>
+
+### Parameters:
 
 
-</ul>
+_ScriptName
+
+
+ Skriptname des interaktiven Objektes
+
+
+_Distance
+
+
+   Entfernung zur Aktivierung
+
+
+_Time
+
+
+
+<pre><code>   Wartezeit bis zur Aktivierung
+</code></pre>
+
+
+
+_RType1
+
+
+
+<pre><code> Warentyp der Belohnung
+</code></pre>
+
+
+
+_RAmount
+
+
+
+<pre><code>Menge der Belohnung
+</code></pre>
+
+
+
+_CType1
+
+
+
+<pre><code> Typ der 1. Ware
+</code></pre>
+
+
+
+_CAmount1
+
+
+   Menge der 1. Ware
+
+
+_CType2
+
+
+
+<pre><code> Typ der 2. Ware
+</code></pre>
+
+
+
+_CAmount2
+
+
+   Menge der 2. Ware
+
+
+_Status
+
+
+
+<pre><code> Aktivierung (0: Held, 1: immer, 2: niemals)
+</code></pre>
+
+
+
+
+
+
+### Reward_Diplomacy (_Party1, _Party2, _State)
+
+Änder den Diplomatiestatus zwischen zwei Spielern.
+
+
+### Parameters:
+
+
+_Party1
+
+
+   ID der ersten Partei
+
+
+_Party2
+
+
+   ID der zweiten Partei
+
+
+_State
+
+
+
+<pre><code>Neuer Diplomatiestatus
+</code></pre>
+
+
+
+
+
+
+### Reward_DiplomacyIncrease ()
+
+Verbessert die diplomatischen Beziehungen zwischen Sender und Empfänger
+ um einen Grad.
+
+
+
+
+
+### Reward_TradeOffers (_PlayerID, _Amount1, _Type1, _Amount2, _Type2, _Amount3, _Type3, _Amount4, _Type4)
+
+Erzeugt Handelsangebote im Lagerhaus des angegebenen Spielers.
+
+ Sollen Angebote gelöscht werden, muss "-" als Ware ausgewählt werden.
+
+ <b>Achtung:</b> Stadtlagerhäuser können keine Söldner anbieten!
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ Partei, die Anbietet
+
+
+_Amount1
+
+
+  Menge des 1. Angebot
+
+
+_Type1
+
+
+
+<pre><code>Ware oder Typ des 1. Angebot
+</code></pre>
+
+
+
+_Amount2
+
+
+  Menge des 2. Angebot
+
+
+_Type2
+
+
+
+<pre><code>Ware oder Typ des 2. Angebot
+</code></pre>
+
+
+
+_Amount3
+
+
+  Menge des 3. Angebot
+
+
+_Type3
+
+
+
+<pre><code>Ware oder Typ des 3. Angebot
+</code></pre>
+
+
+
+_Amount4
+
+
+  Menge des 4. Angebot
+
+
+_Type4
+
+
+
+<pre><code>Ware oder Typ des 4. Angebot
+</code></pre>
+
+
+
+
+
+
+### Reward_DestroyEntity (_ScriptName)
+
+Ein benanntes Entity wird entfernt.
+
+ <b>Hinweis</b>: Das Entity wird durch ein XD_ScriptEntity ersetzt. Es
+ behält Name, Besitzer und Ausrichtung.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des Entity
+
+
+
+
+
+### Reward_DestroyEffect (_EffectName)
+
+Zerstört einen über ein Behavior erzeugten Effekt.
+
+
+### Parameters:
+
+
+_EffectName
+
+
+ Name des Effekts
+
+
+
+
+
+### Reward_CreateBattalion (_Position, _PlayerID, _UnitType, _Orientation, _Soldiers, _HideFromAI)
+
+Ersetzt ein Entity mit einem Batallion.
+
+ Ist die Position ein Gebäude, werden die Battalione am Eingang erzeugt und
+ Das Entity wird nicht ersetzt.
+
+ Das erzeugte Battalion kann vor der KI des Besitzers versteckt werden.
+
+
+
+### Parameters:
+
+
+_Position
+
+
+
+<pre><code>Skriptname des Entity
+</code></pre>
+
+
+
+_PlayerID
+
+
+
+<pre><code>PlayerID des Battalion
+</code></pre>
+
+
+
+_UnitType
+
+
+
+<pre><code>Einheitentyp der Soldaten
+</code></pre>
+
+
+
+_Orientation
+
+
+ Ausrichtung in °
+
+
+_Soldiers
+
+
+
+<pre><code>Anzahl an Soldaten
+</code></pre>
+
+
+
+_HideFromAI
+
+
+  Vor KI verstecken
+
+
+
+
+
+### Reward_CreateSeveralBattalions (_Amount, _Position, _PlayerID, _UnitType, _Orientation, _Soldiers, _HideFromAI)
+
+Erzeugt eine Menga von Battalionen an der Position.
+
+ Die erzeugten Battalione können vor der KI ihres Besitzers versteckt werden.
+
+
+
+### Parameters:
+
+
+_Amount
+
+
+
+<pre><code>  Anzahl erzeugter Battalione
+</code></pre>
+
+
+
+_Position
+
+
+
+<pre><code>Skriptname des Entity
+</code></pre>
+
+
+
+_PlayerID
+
+
+
+<pre><code>PlayerID des Battalion
+</code></pre>
+
+
+
+_UnitType
+
+
+
+<pre><code>Einheitentyp der Soldaten
+</code></pre>
+
+
+
+_Orientation
+
+
+ Ausrichtung in °
+
+
+_Soldiers
+
+
+
+<pre><code>Anzahl an Soldaten
+</code></pre>
+
+
+
+_HideFromAI
+
+
+  Vor KI verstecken
+
+
+
+
+
+### Reward_CreateEffect (_EffectName, _TypeName, _PlayerID, _Location, _Orientation)
+
+Erzeugt einen Effekt an der angegebenen Position.
+
+ Der Effekt kann über seinen Namen jeder Zeit gelöscht werden.
+
+ <b>Achtung</b>: Feuereffekte sind bekannt dafür Abstürzue zu verursachen.
+ Vermeide sie entweder ganz oder unterbinde das Speichern, solange ein
+ solcher Effekt aktiv ist!
+
+
+
+### Parameters:
+
+
+_EffectName
+
+
+  Einzigartiger Effektname
+
+
+_TypeName
+
+
+
+<pre><code>Typ des Effekt
+</code></pre>
+
+
+
+_PlayerID
+
+
+
+<pre><code>PlayerID des Effekt
+</code></pre>
+
+
+
+_Location
+
+
+
+<pre><code>Position des Effekt
+</code></pre>
+
+
+
+_Orientation
+
+
+ Ausrichtung in °
+
+
+
+
+
+### Reward_CreateEntity (_ScriptName, _PlayerID, _TypeName, _Orientation, _HideFromAI)
+
+Ersetzt ein Entity mit dem Skriptnamen durch ein neues Entity.
+
+ Ist die Position ein Gebäude, werden die Entities am Eingang erzeugt und
+ die Position wird nicht ersetzt.
+
+ Das erzeugte Entity kann vor der KI des Besitzers versteckt werden.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+  Skriptname des Entity
+
+
+_PlayerID
+
+
+
+<pre><code>PlayerID des Effekt
+</code></pre>
+
+
+
+_TypeName
+
+
+
+<pre><code>Typname des Entity
+</code></pre>
+
+
+
+_Orientation
+
+
+ Ausrichtung in °
+
+
+_HideFromAI
+
+
+  Vor KI verstecken
+
+
+
+
+
+### Reward_CreateSeveralEntities (_Amount, _ScriptName, _PlayerID, _TypeName, _Orientation, _HideFromAI)
+
+Erzeugt mehrere Entities an der angegebenen Position.
+
+ Die erzeugten Entities können vor der KI ihres Besitzers versteckt werden.
+
+
+
+### Parameters:
+
+
+_Amount
+
+
+
+<pre><code>  Anzahl an Entities
+</code></pre>
+
+
+
+_ScriptName
+
+
+  Skriptname des Entity
+
+
+_PlayerID
+
+
+
+<pre><code>PlayerID des Effekt
+</code></pre>
+
+
+
+_TypeName
+
+
+
+<pre><code>Einzigartiger Effektname
+</code></pre>
+
+
+
+_Orientation
+
+
+ Ausrichtung in °
+
+
+_HideFromAI
+
+
+  Vor KI verstecken
+
+
+
+
+
+### Reward_MoveSettler (_Settler, _Destination)
+
+Bewegt einen Siedler, einen Helden oder ein Battalion zum angegebenen
+ Zielort.
+
+
+### Parameters:
+
+
+_Settler
+
+
+
+<pre><code> Einheit, die bewegt wird
+</code></pre>
+
+
+
+_Destination
+
+
+ Bewegungsziel
+
+
+
+
+
+### Reward_Victory ()
+
+Der Spieler gewinnt das Spiel.
+
+
+
+
+
+### Reward_Defeat ()
+
+Der Spieler verliert das Spiel.
+
+
+
+
+
+
+
+### Reward_FakeVictory ()
+
+Zeigt die Siegdekoration an dem Quest an.
+
+ Dies ist reine Optik! Der Spieler wird dadurch nicht das Spiel gewinnen.
+
+
+
+
+
+
+### Reward_AI_SpawnAndAttackTerritory (_PlayerID, _SpawnPoint, _Territory, _Sword, _Bow, _Cata, _Towers, _Rams, _Ammo, _Type, _Reuse)
+
+Erzeugt eine Armee, die das angegebene Territorium angreift.
+
+ Die Armee wird versuchen Gebäude auf dem Territrium zu zerstören.
+ <ul>
+ <li>Außenposten: Die Armee versucht den Außenposten zu zerstören</li>
+ <li>Stadt: Die Armee versucht das Lagerhaus zu zerstören</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+   PlayerID der Angreifer
+
+
+_SpawnPoint
+
+
+ Skriptname des Entstehungspunkt
+
+
+_Territory
+
+
+  Zielterritorium
+
+
+_Sword
+
+
+
+<pre><code>  Anzahl Schwertkämpfer (Battalion)
+</code></pre>
+
+
+
+_Bow
+
+
+
+<pre><code>    Anzahl Bogenschützen (Battalion)
+</code></pre>
+
+
+
+_Cata
+
+
+
+<pre><code>   Anzahl Katapulte
+</code></pre>
+
+
+
+_Towers
+
+
+
+<pre><code> Anzahl Belagerungstürme
+</code></pre>
+
+
+
+_Rams
+
+
+
+<pre><code>   Anzahl Rammen
+</code></pre>
+
+
+
+_Ammo
+
+
+
+<pre><code>   Anzahl Munitionswagen
+</code></pre>
+
+
+
+_Type
+
+
+
+<pre><code>   Typ der Soldaten
+</code></pre>
+
+
+
+_Reuse
+
+
+
+<pre><code>  Freie Truppen wiederverwenden
+</code></pre>
+
+
+
+
+
+
+### Reward_AI_SpawnAndAttackArea (_PlayerID, _SpawnPoint, _Target, _Radius, _Sword, _Bow, _Soldier, _Reuse)
+
+Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
+
+ Dabei werden die Soldaten alle erreichbaren Gebäude in Brand stecken. Ist
+ Das Zielgebiet eingemauert, können die Soldaten nicht angreifen und werden
+ sich zurückziehen.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+   PlayerID des Angreifers
+
+
+_SpawnPoint
+
+
+ Skriptname des Entstehungspunktes
+
+
+_Target
+
+
+
+<pre><code> Skriptname des Ziels
+</code></pre>
+
+
+
+_Radius
+
+
+
+<pre><code> Aktionsradius um das Ziel
+</code></pre>
+
+
+
+_Sword
+
+
+
+<pre><code>  Anzahl Schwertkämpfer (Battalione)
+</code></pre>
+
+
+
+_Bow
+
+
+
+<pre><code>    Anzahl Bogenschützen (Battalione)
+</code></pre>
+
+
+
+_Soldier
+
+
+
+<pre><code>Typ der Soldaten
+</code></pre>
+
+
+
+_Reuse
+
+
+
+<pre><code>  Freie Truppen wiederverwenden
+</code></pre>
+
+
+
+
+
+
+### Reward_AI_SpawnAndProtectArea (_PlayerID, _SpawnPoint, _Target, _Radius, _Time, _Sword, _Bow, _CaptureCarts, _Type, _Reuse)
+
+Erstellt eine Armee, die das Zielgebiet verteidigt.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+
+<pre><code> PlayerID des Angreifers
+</code></pre>
+
+
+
+_SpawnPoint
+
+
+   Skriptname des Entstehungspunktes
+
+
+_Target
+
+
+
+<pre><code>   Skriptname des Ziels
+</code></pre>
+
+
+
+_Radius
+
+
+
+<pre><code>   Bewachtes Gebiet
+</code></pre>
+
+
+
+_Time
+
+
+
+<pre><code>     Dauer der Bewachung (-1 für unendlich)
+</code></pre>
+
+
+
+_Sword
+
+
+
+<pre><code>    Anzahl Schwertkämpfer (Battalione)
+</code></pre>
+
+
+
+_Bow
+
+
+
+<pre><code>      Anzahl Bogenschützen (Battalione)
+</code></pre>
+
+
+
+_CaptureCarts
+
+
+ Soldaten greifen Karren an
+
+
+_Type
+
+
+
+<pre><code>     Typ der Soldaten
+</code></pre>
+
+
+
+_Reuse
+
+
+
+<pre><code>    Freie Truppen wiederverwenden
+</code></pre>
+
+
+
+
+
+
+### Reward_AI_SetNumericalFact (_PlayerID, _Fact, _Value)
+
+Ändert die Konfiguration eines KI-Spielers.
+
+ Optionen:
+ <ul>
+ <li>Courage/FEAR: Angstfaktor (0 bis ?)</li>
+ <li>Reconstruction/BARB: Wiederaufbau von Gebäuden (0 oder 1)</li>
+ <li>Build Order/BPMX: Buildorder ausführen (Nummer der Build Order)</li>
+ <li>Conquer Outposts/FCOP: Außenposten einnehmen (0 oder 1)</li>
+ <li>Mount Outposts/FMOP: Eigene Außenposten bemannen (0 oder 1)</li>
+ <li>max. Bowmen/FMBM: Maximale Anzahl an Bogenschützen (min. 1)</li>
+ <li>max. Swordmen/FMSM: Maximale Anzahl an Schwerkkämpfer (min. 1) </li>
+ <li>max. Rams/FMRA: Maximale Anzahl an Rammen (min. 1)</li>
+ <li>max. Catapults/FMCA: Maximale Anzahl an Katapulten (min. 1)</li>
+ <li>max. Ammunition Carts/FMAC: Maximale Anzahl an Minitionswagen (min. 1)</li>
+ <li>max. Siege Towers/FMST: Maximale Anzahl an Belagerungstürmen (min. 1)</li>
+ <li>max. Wall Catapults/FMBA: Maximale Anzahl an Mauerkatapulten (min. 1)</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ PlayerID des KI
+
+
+_Fact
+
+
+
+<pre><code> Konfigurationseintrag
+</code></pre>
+
+
+
+_Value
+
+
+
+<pre><code>Neuer Wert
+</code></pre>
+
+
+
+
+
+
+### Reward_AI_Aggressiveness (_PlayerID, _Aggressiveness)
+
+Stellt den Aggressivitätswert des KI-Spielers nachträglich ein.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+
+<pre><code>     PlayerID des KI-Spielers
+</code></pre>
+
+
+
+_Aggressiveness
+
+
+   Aggressivitätswert (1 bis 3)
+
+
+
+
+
+### Reward_AI_SetEnemy (_PlayerID, _EnemyPlayerID)
+
+Stellt den Feind des Skirmish-KI ein.
+
+ Der Skirmish-KI (maximale Aggressivität) kann nur einen Spieler als Feind
+ behandeln. Für gewöhnlich ist dies der menschliche Spieler.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+
+<pre><code>  PlayerID des KI
+</code></pre>
+
+
+
+_EnemyPlayerID
+
+
+ PlayerID des Feindes
+
+
+
+
+
+### Reward_ReplaceEntity (_Entity, _Type, _Owner)
+
+Ein Entity wird durch ein neues anderen Typs ersetzt.
+
+ Das neue Entity übernimmt Skriptname, Besitzer und Ausrichtung des
+ alten Entity.
+
+
+
+### Parameters:
+
+
+_Entity
+
+
+ Skriptname oder ID des Entity
+
+
+_Type
+
+
+   Neuer Typ des Entity
+
+
+_Owner
+
+
+  Besitzer des Entity
+
+
+
+
+
+### Reward_SetResourceAmount (_ScriptName, _Amount)
+
+Setzt die Menge von Rohstoffen in einer Mine.
+
+ <b>Achtung:</b> Im Reich des Ostens darf die Mine nicht eingestürzt sein!
+ Außerdem bringt dieses Behavior die Nachfüllmechanik durcheinander.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname der Mine
+
+
+_Amount
+
+
+
+<pre><code> Menge an Rohstoffen
+</code></pre>
+
+
+
+
+
+
+### Reward_Resources (_Type, _Amount)
+
+Fügt dem Lagerhaus des Auftragnehmers eine Menge an Rohstoffen hinzu.  Die
+ Rohstoffe werden direkt ins Lagerhaus bzw. die Schatzkammer gelegt.
+
+
+
+### Parameters:
+
+
+_Type
+
+
+   Rohstofftyp
+
+
+_Amount
+
+
+ Menge an Rohstoffen
+
+
+
+
+
+### Reward_SendCart (_ScriptName, _Owner, _Type, _Good, _Amount, _OtherPlayer, _NoReservation, _Replace)
+
+Entsendet einen Karren zum angegebenen Spieler.
+
+ Wenn der Spawnpoint ein Gebäude ist, wird der Wagen am Eingang erstellt.
+ Andernfalls kann der Spawnpoint gelöscht werden und der Wagen übernimmt
+ dann den Skriptnamen.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+
+<pre><code>Skriptname des Spawnpoint
+</code></pre>
+
+
+
+_Owner
+
+
+
+<pre><code>     Empfänger der Lieferung
+</code></pre>
+
+
+
+_Type
+
+
+
+<pre><code>      Typ des Wagens
+</code></pre>
+
+
+
+_Good
+
+
+
+<pre><code>      Typ der Ware
+</code></pre>
+
+
+
+_Amount
+
+
+
+<pre><code>    Menge an Waren
+</code></pre>
+
+
+
+_OtherPlayer
+
+
+   Anderer Empfänger als Auftraggeber
+
+
+_NoReservation
+
+
+ Platzreservation auf dem Markt ignorieren (Sinnvoll?)
+
+
+_Replace
+
+
+
+<pre><code>   Spawnpoint ersetzen
+</code></pre>
+
+
+
+
+
+
+### Reward_Units (_Type, _Amount)
+
+Gibt dem Auftragnehmer eine Menge an Einheiten.
+
+ Die Einheiten erscheinen an der Burg. Hat der Spieler keine Burg, dann
+ erscheinen sie vorm Lagerhaus.
+
+
+
+### Parameters:
+
+
+_Type
+
+
+   Typ der Einheit
+
+
+_Amount
+
+
+ Menge an Einheiten
+
+
+
+
+
+### Reward_QuestRestart (_QuestName)
+
+Startet einen Quest neu.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reward_QuestFailure (_QuestName)
+
+Lässt einen Quest fehlschlagen.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reward_QuestSuccess (_QuestName)
+
+Wertet einen Quest als erfolgreich.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reward_QuestActivate (_QuestName)
+
+Triggert einen Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reward_QuestInterrupt (_QuestName)
+
+Unterbricht einen Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reward_QuestForceInterrupt (_QuestName, _EndetQuests)
+
+Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+   Name des Quest
+
+
+_EndetQuests
+
+
+ Bereits beendete unterbrechen
+
+
+
+
+
+### Reward_CustomVariables (_Name, _Operator, _Value)
+
+Ändert den Wert einer benutzerdefinierten Variable.
+
+ Benutzerdefinierte Variablen können ausschließlich Zahlen sein. Nutze
+ dieses Behavior bevor die Variable in einem Goal oder Trigger abgefragt
+ wird, um sie zu initialisieren!
+
+ <p>Operatoren</p>
+ <ul>
+ <li>= - Variablenwert wird auf den Wert gesetzt</li>
+ <li>- - Variablenwert mit Wert Subtrahieren</li>
+ <li>+ - Variablenwert mit Wert addieren</li>
+ <li>* - Variablenwert mit Wert multiplizieren</li>
+ <li>/ - Variablenwert mit Wert dividieren</li>
+ <li>^ - Variablenwert mit Wert potenzieren</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_Name
+
+
+
+<pre><code> Name der Variable
+</code></pre>
+
+
+
+_Operator
+
+
+ Rechen- oder Zuweisungsoperator
+
+
+_Value
+
+
+
+<pre><code>Wert oder andere Custom Variable
+</code></pre>
+
+
+
+
+
+
+### Reward_MapScriptFunction (_FunctionName)
+
+Führt eine Funktion im Skript als Reward aus.
+
+ Wird ein Funktionsname als String übergeben, wird die Funktion mit den
+ Daten des Behavors und des zugehörigen Quest aufgerufen (Standard).
+
+ Wird eine Funktionsreferenz angegeben, wird die Funktion zusammen mit allen
+ optionalen Parametern aufgerufen, als sei es ein gewöhnlicher Aufruf im
+ Skript.
+ <pre>Reward_MapScriptFunction(ReplaceEntity, "block", Entities.XD_ScriptEntity);
+ -- entspricht: ReplaceEntity("block", Entities.XD_ScriptEntity);</pre>
+ <b>Achtung:</b> Nicht über den Assistenten verfügbar!
+
+
+
+### Parameters:
+
+
+_FunctionName
+
+
+ Name der Funktion oder Funktionsreferenz
+
+
+
+
+
+### Reward_Technology (_PlayerID, _Lock, _Technology)
+
+Erlaubt oder verbietet einem Spieler ein Recht.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+   ID des Spielers
+
+
+_Lock
+
+
+
+<pre><code>   Sperren/Entsperren
+</code></pre>
+
+
+
+_Technology
+
+
+ Name des Rechts
+
+
+
+
+
+### Reward_PrestigePoints (_Amount)
+
+Gibt dem Auftragnehmer eine Anzahl an Prestigepunkten.
+
+ Prestige hat i.d.R. keine Funktion und wird nur als Zusatzpunkte in der
+ Statistik angezeigt.
+
+
+
+### Parameters:
+
+
+_Amount
+
+
+ Menge an Prestige
+
+
+
+
+
+### Reward_AI_MountOutpost (_ScriptName, _Type)
+
+Besetzt einen Außenposten mit Soldaten.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des Außenposten
+
+
+_Type
+
+
+
+<pre><code>   Soldatentyp
+</code></pre>
+
+
+
+
+
+
+### Reward_QuestRestartForceActive (_QuestName)
+
+Startet einen Quest neu und lößt ihn sofort aus.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reward_UpgradeBuilding (_ScriptName)
+
+Baut das angegebene Gabäude um eine Stufe aus.  Das Gebäude wird durch einen
+ Arbeiter um eine Stufe erweitert. Der Arbeiter muss zuerst aus dem Lagerhaus
+ kommen und sich zum Gebäude bewegen.
+
+ <b>Achtung:</b> Ein Gebäude muss erst fertig ausgebaut sein, bevor ein
+ weiterer Ausbau begonnen werden kann!
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des Gebäudes
+
+
+
+
+
+### Reward_SetBuildingUpgradeLevel (_ScriptName, _Level)
+
+Setzt das Upgrade Level des angegebenen Gebäudes.
+
+ Ein Geböude erhält sofort eine neue Stufe, ohne dass ein Arbeiter kommen
+ und es ausbauen muss. Für eine Werkstatt wird ein neuer Arbeiter gespawnt.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des Gebäudes
+
+
+_Level
+
+
+ Upgrade Level
+
+
+
+
+
+### Goal_ActivateObject (_ScriptName)
+
+Ein Interaktives Objekt muss benutzt werden.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des interaktiven Objektes
+
+
+
+
+
+### Goal_Deliver (_GoodType, _GoodAmount, _OtherTarget, _IgnoreCapture)
+
+Einem Spieler müssen Rohstoffe oder Waren gesendet werden.
+
+ In der Regel wird zum Auftraggeber gesendet. Es ist aber möglich auch zu
+ einem anderen Zielspieler schicken zu lassen. Wird ein Wagen gefangen
+ genommen, dann muss erneut geschickt werden. Optional kann dem Spieler
+ auch erlaubt werden, den Karren zurückzuerobern.
+
+
+
+### Parameters:
+
+
+_GoodType
+
+
+
+<pre><code>  Typ der Ware
+</code></pre>
+
+
+
+_GoodAmount
+
+
+
+<pre><code>Menga der Ware
+</code></pre>
+
+
+
+_OtherTarget
+
+
+   Anderes Ziel als Auftraggeber
+
+
+_IgnoreCapture
+
+
+ Wagen kann zurückerobert werden
+
+
+
+
+
+### Goal_Diplomacy (_PlayerID, _Relation, _State)
+
+Es muss ein bestimmter Diplomatiestatus zu einer anderen Patei erreicht
+ werden.  Der Status kann eine Verbesserung oder eine Verschlechterung zum
+ aktuellen Status sein.
+
+ Die Relation kann entweder auf kleiner oder gleich (<=), größer oder gleich
+ (>=), oder exakte Gleichheit (==) eingestellt werden. Exakte GLeichheit ist
+ wegen der Gefahr eines Soft Locks mit Vorsicht zu genießen.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ Partei, die Entdeckt werden muss
+
+
+_Relation
+
+
+ Größer-Kleiner-Relation
+
+
+_State
+
+
+
+<pre><code>Diplomatiestatus
+</code></pre>
+
+
+
+
+
+
+### Goal_DiscoverPlayer (_PlayerID)
+
+Das Heimatterritorium des Spielers muss entdeckt werden.
+
+ Das Heimatterritorium ist immer das, wo sich Burg oder Lagerhaus der
+ zu entdeckenden Partei befinden.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID der zu entdeckenden Partei
+
+
+
+
+
+### Goal_DiscoverTerritory (_Territory)
+
+Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
+
+ Wenn ein Spieler zuvor mit seinen Einheiten auf dem Territorium war, ist
+ es bereits entdeckt und das Ziel sofort erfüllt.
+
+
+
+### Parameters:
+
+
+_Territory
+
+
+ Name oder ID des Territorium
+
+
+
+
+
+### Goal_DestroyPlayer (_PlayerID)
+
+Eine andere Partei muss besiegt werden.
+
+ Die Partei gilt als besiegt, wenn ein Hauptgebäude (Burg, Kirche, Lager)
+ zerstört wurde.
+
+ <b>Achtung:</b> Bei Banditen ist dieses Behavior wenig sinnvoll, da sie
+ nicht durch zerstörung ihres Hauptzeltes vernichtet werden. Hier bietet
+ sich Goal_DestroyAllPlayerUnits an.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID des Spielers
+
+
+
+
+
+### Goal_StealInformation (_PlayerID)
+
+Es sollen Informationen aus der Burg gestohlen werden.
+
+ Der Spieler muss einen Dieb entsenden um Informationen aus der Burg zu
+ stehlen.
+
+ <b>Achtung:</b> Das ist nur bei Feinden möglich!
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID der Partei
+
+
+
+
+
+### Goal_DestroyAllPlayerUnits (_PlayerID)
+
+Alle Einheiten des Spielers müssen zerstört werden.
+
+ <b>Achtung</b>: Bei normalen Parteien, welche ein Dorf oder eine Stadt
+ besitzen, ist Goal_DestroyPlayer besser geeignet!
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID des Spielers
+
+
+
+
+
+### Goal_DestroyScriptEntity (_ScriptName)
+
+Ein benanntes Entity muss zerstört werden.
+
+ Ein Entity gilt als zerstört, wenn es nicht mehr existiert oder während
+ der Laufzeit des Quests seine Entity-ID oder den Besitzer verändert.
+
+ <b>Achtung</b>: Helden können nicht direkt zerstört werden. Bei ihnen
+ genügt es, wenn sie sich "in die Burg zurückziehen".
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des Ziels (Im lua-Script kann eine Tabelle aus Scriptnamen übergeben werden)
+
+
+
+
+
+### Goal_DestroyType (_EntityType, _Amount, _PlayerID)
+
+Eine Menge an Entities eines Typs müssen zerstört werden.
+
+ <b>Achtung</b>: Wenn Raubtiere zerstört werden sollen, muss Spieler 0
+ als Besitzer angegeben werden.
+
+
+
+### Parameters:
+
+
+_EntityType
+
+
+ Typ des Entity
+
+
+_Amount
+
+
+
+<pre><code> Menge an Entities des Typs
+</code></pre>
+
+
+
+_PlayerID
+
+
+   Besitzer des Entity
+
+
+
+
+
+### Goal_EntityDistance (_ScriptName1, _ScriptName2, _Relation, _Distance)
+
+Eine Entfernung zwischen zwei Entities muss erreicht werden.
+
+ Je nach angegebener Relation muss die Entfernung unter- oder überschritten
+ werden, um den Quest zu gewinnen.
+
+
+
+### Parameters:
+
+
+_ScriptName1
+
+
+  Erstes Entity
+
+
+_ScriptName2
+
+
+  Zweites Entity
+
+
+_Relation
+
+
+
+<pre><code> Relation
+</code></pre>
+
+
+
+_Distance
+
+
+
+<pre><code> Entfernung
+</code></pre>
+
+
+
+
+
+
+### Goal_KnightDistance (_ScriptName, _Disctande)
+
+Der Primary Knight des angegebenen Spielers muss sich dem Ziel nähern.
+
+ Die Distanz, die unterschritten werden muss, kann frei bestimmt werden.
+ Wird die Distanz 0 belassen, wird sie automatisch 2500.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des Ziels
+
+
+_Disctande
+
+
+  (optional) Entfernung zum Ziel
+
+
+
+
+
+### Goal_UnitsOnTerritory (_Territory, _PlayerID, _Category, _Relation, _Amount)
+
+Eine bestimmte Anzahl an Einheiten einer Kategorie muss sich auf dem
+ Territorium befinden.
+
+ Es kann entweder gefordert werden, weniger als die angegebene Menge auf
+ dem Territorium zu haben (z.B. "<"" 1 für 0) oder mindestens so
+ viele Entities (z.B. ">=" 5 für mindestens 5).
+
+
+
+### Parameters:
+
+
+_Territory
+
+
+  TerritoryID oder TerritoryName
+
+
+_PlayerID
+
+
+   PlayerID der Einheiten
+
+
+_Category
+
+
+   Kategorie der Einheiten
+
+
+_Relation
+
+
+   Mengenrelation (&lt; oder >=)
+
+
+_Amount
+
+
+
+<pre><code> Menge an Einheiten
+</code></pre>
+
+
+
+
+
+
+### Goal_ActivateBuff (_PlayerID, _Buff)
+
+Der angegebene Spieler muss einen Buff aktivieren.
+
+ <u>Buffs "Aufstieg eines Königreich"</u>
+ <li>Buff_Spice: Salz</li>
+ <li>Buff_Colour: Farben</li>
+ <li>Buff_Entertainers: Entertainer anheuern</li>
+ <li>Buff_FoodDiversity: Vielfältige Nahrung</li>
+ <li>Buff_ClothesDiversity: Vielfältige Kleidung</li>
+ <li>Buff_HygieneDiversity: Vielfältige Hygiene</li>
+ <li>Buff_EntertainmentDiversity: Vielfältige Unterhaltung</li>
+ <li>Buff_Sermon: Predigt halten</li>
+ <li>Buff_Festival: Fest veranstalten</li>
+ <li>Buff_ExtraPayment: Bonussold auszahlen</li>
+ <li>Buff_HighTaxes: Hohe Steuern verlangen</li>
+ <li>Buff_NoPayment: Sold streichen</li>
+ <li>Buff_NoTaxes: Keine Steuern verlangen</li>
+ <br/>
+ <u>Buffs "Reich des Ostens"</u>
+ <li>Buff_Gems: Edelsteine</li>
+ <li>Buff_MusicalInstrument: Musikinstrumente</li>
+ <li>Buff_Olibanum: Weihrauch</li>
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ Spieler, der den Buff aktivieren muss
+
+
+_Buff
+
+
+
+<pre><code> Buff, der aktiviert werden soll
+</code></pre>
+
+
+
+
+
+
+### Goal_BuildRoad (_Position1, _Position2, _OnlyRoads)
+
+Zwei Punkte auf der Spielwelt müssen mit einer Straße verbunden werden.
+
+
+### Parameters:
+
+
+_Position1
+
+
+ Erster Endpunkt der Straße
+
+
+_Position2
+
+
+ Zweiter Endpunkt der Straße
+
+
+_OnlyRoads
+
+
+ Keine Wege akzeptieren
+
+
+
+
+
+### Goal_BuildWall (_PlayerID, _Position1, _Position2)
+
+Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
+
+ Einschränken bedeutet, dass sich der angegebene Spieler nicht von Punkt A
+ nach Punkt B bewegen kann, weil eine Mauer im Weg ist. Die Punkte sind
+ frei wählbar. In den meisten Fällen reicht es, Marktplätze anzugeben.
+
+ Beispiel: Spieler 3 ist der Feind von Spieler 1, aber Bekannt mit Spieler 2.
+ Wenn er sich nicht mehr zwischen den Marktplätzen von Spieler 1 und 2
+ bewegen kann, weil eine Mauer dazwischen ist, ist das Ziel erreicht.
+
+ <b>Achtung:</b> Bei Monsun kann dieses Ziel fälschlicher Weise als erfüllt
+ gewertet werden, wenn der Weg durch Wasser blockiert wird!
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+  PlayerID, die blockiert wird
+
+
+_Position1
+
+
+ Erste Position
+
+
+_Position2
+
+
+ Zweite Position
+
+
+
+
+
+### Goal_Claim (_Territory)
+
+Ein bestimmtes Territorium muss vom Auftragnehmer eingenommen werden.
+
+
+### Parameters:
+
+
+_Territory
+
+
+ Territorium-ID oder Territoriumname
+
+
+
+
+
+### Goal_ClaimXTerritories (_Amount)
+
+Der Auftragnehmer muss eine Menge an Territorien besitzen.
+ Das Heimatterritorium des Spielers wird mitgezählt!
+
+
+
+### Parameters:
+
+
+_Amount
+
+
+ Anzahl Territorien
+
+
+
+
+
+### Goal_Create (_Type, _Amount, _Territory)
+
+Der Auftragnehmer muss auf dem Territorium einen Entitytyp erstellen.
+
+ Dieses Behavior eignet sich für Aufgaben vom Schlag "Baue X Getreidefarmen
+ Auf Territorium >".
+
+
+
+### Parameters:
+
+
+_Type
+
+
+
+<pre><code>  Typ des Entity
+</code></pre>
+
+
+
+_Amount
+
+
+
+<pre><code>Menge an Entities
+</code></pre>
+
+
+
+_Territory
+
+
+ Territorium
+
+
+
+
+
+### Goal_Produce (_Type, _Amount)
+
+Der Auftragnehmer muss eine Menge von Rohstoffen produzieren.
+
+
+### Parameters:
+
+
+_Type
+
+
+   Typ des Rohstoffs
+
+
+_Amount
+
+
+ Menge an Rohstoffen
+
+
+
+
+
+### Goal_GoodAmount (_Type, _Amount, _Relation)
+
+Der Spieler muss eine bestimmte Menge einer Ware erreichen.
+
+
+### Parameters:
+
+
+_Type
+
+
+
+<pre><code> Typ der Ware
+</code></pre>
+
+
+
+_Amount
+
+
+   Menge an Waren
+
+
+_Relation
+
+
+ Mengenrelation
+
+
+
+
+
+### Goal_SatisfyNeed (_PlayerID, _Need)
+
+Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
+
+ <u>Bedürfnisse</u>
+ <ul>
+ <li>Clothes: Kleidung</li>
+ <li>Entertainment: Unterhaltung</li>
+ <li>Nutrition: Nahrung</li>
+ <li>Hygiene: Hygiene</li>
+ <li>Medicine: Medizin</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID des Spielers
+
+
+_Need
+
+
+
+<pre><code> Bedürfnis
+</code></pre>
+
+
+
+
+
+
+### Goal_SettlersNumber (_Amount, _PlayerID)
+
+Der angegebene Spieler muss eine Menge an Siedlern in der Stadt haben.
+
+
+### Parameters:
+
+
+_Amount
+
+
+   Menge an Siedlern
+
+
+_PlayerID
+
+
+ ID des Spielers (Default: 1)
+
+
+
+
+
+### Goal_Spouses (_Amount)
+
+Der Auftragnehmer muss eine Menge von Ehefrauen in der Stadt haben.
+
+
+### Parameters:
+
+
+_Amount
+
+
+ Menge an Ehefrauen
+
+
+
+
+
+### Goal_SoldierCount (_PlayerID, _Relation, _Amount)
+
+Ein Spieler muss eine Menge an Soldaten haben.
+
+ <u>Relationen</u>
+ <ul>
+ <li>>= - Anzahl als Mindestmenge</li>
+ <li>< - Weniger als Anzahl</li>
+ </ul>
+
+ Dieses Behavior kann verwendet werden um die Menge an feindlichen
+ Soldaten zu zählen oder die Menge an Soldaten des Spielers.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID des Spielers
+
+
+_Relation
+
+
+ Mengenrelation
+
+
+_Amount
+
+
+   Menge an Soldaten
+
+
+
+
+
+### Goal_KnightTitle (_Title)
+
+Der Auftragnehmer muss wenigstens einen bestimmten Titel erreichen.
+
+ Folgende Titel können verwendet werden:
+ <table border="1">
+ <tr>
+ <td><b>Titel</b></td>
+ <td><b>Übersetzung</b></td>
+ </tr>
+ <tr>
+ <td>Knight</td>
+ <td>Ritter</td>
+ </tr>
+ <tr>
+ <td>Mayor</td>
+ <td>Landvogt</td>
+ </tr>
+ <tr>
+ <td>Baron</td>
+ <td>Baron</td>
+ </tr>
+ <tr>
+ <td>Earl</td>
+ <td>Graf</td>
+ </tr>
+ <tr>
+ <td>Marquees</td>
+ <td>Marktgraf</td>
+ </tr>
+ <tr>
+ <td>Duke</td>
+ <td>Herzog</td>
+ </tr>
+ </tr>
+ <tr>
+ <td>Archduke</td>
+ <td>Erzherzog</td>
+ </tr>
+ <table>
+
+
+
+### Parameters:
+
+
+_Title
+
+
+ Titel, der erreicht werden muss
+
+
+
+
+
+### Goal_Festivals (_PlayerID, _Amount)
+
+Der angegebene Spieler muss mindestens die Menge an Festen feiern.
+
+ Ein Fest wird gewertet, sobald die Metfässer auf dem Markt erscheinen. Diese
+ Metfässer erscheinen im normalen Spielverlauf nur durch ein Fest!
+
+ <b>Achtung</b>: Wenn ein Spieler aus einem anderen Grund Metfässer besitzt,
+ wird dieses Behavior nicht mehr richtig funktionieren!
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID des Spielers
+
+
+_Amount
+
+
+   Menge an Festen
+
+
+
+
+
+### Goal_Capture (_ScriptName)
+
+Der Auftragnehmer muss eine Einheit gefangen nehmen.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Ziel
+
+
+
+
+
+### Goal_CaptureType (_Typ, _Amount, _PlayerID)
+
+Der Auftragnehmer muss eine Menge von Einheiten eines Typs von einem
+ Spieler gefangen nehmen.
+
+
+### Parameters:
+
+
+_Typ
+
+
+
+<pre><code>  Typ, der gefangen werden soll
+</code></pre>
+
+
+
+_Amount
+
+
+   Menge an Einheiten
+
+
+_PlayerID
+
+
+ Besitzer der Einheiten
+
+
+
+
+
+### Goal_Protect (_ScriptName)
+
+Der Auftragnehmer muss das angegebene Entity beschützen.
+
+ Wird ein Wagen zerstört oder in das Lagerhaus / die Burg eines Feindes
+ gebracht, schlägt das Ziel fehl.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Zu beschützendes Entity
+
+
+
+
+
+### Goal_Refill (_ScriptName)
+
+Der Auftragnehmer muss eine Mine mit einem Geologen wieder auffüllen.
+
+ <b>Achtung</b>: Dieses Behavior ist nur in "Reich des Ostens" verfügbar.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname der Mine
+
+
+
+
+
+### Goal_ResourceAmount (_ScriptName, _Relation, _Amount)
+
+Eine bestimmte Menge an Rohstoffen in einer Mine muss erreicht werden.
+
+ Dieses Behavior eignet sich besonders für den Einsatz als versteckter
+ Quest um eine Reaktion auszulösen, wenn z.B. eine Mine leer ist.
+
+ <u>Relationen</u>
+ <ul>
+ <li>> - Mehr als Anzahl</li>
+ <li>< - Weniger als Anzahl</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname der Mine
+
+
+_Relation
+
+
+   Mengenrelation
+
+
+_Amount
+
+
+
+<pre><code> Menge an Rohstoffen
+</code></pre>
+
+
+
+
+
+
+### Goal_InstantFailure ()
+
+Der Quest schlägt sofort fehl.
+
+
+
+
+
+### Goal_InstantSuccess ()
+
+Der Quest wird sofort erfüllt.
+
+
+
+
+
+### Goal_NoChange ()
+
+Der Zustand des Quests ändert sich niemals  Wenn ein Zeitlimit auf dem Quest liegt, wird dieses Behavior nicht
+ fehlschlagen sondern automatisch erfüllt.
+
+
+
+
+
+
+### Goal_MapScriptFunction (_FunctionName)
+
+Führt eine Funktion im Skript als Goal aus.
+
+ Die Funktion muss entweder true, false oder nichts zurückgeben.
+ <ul>
+ <li>true: Erfolgreich abgeschlossen</li>
+ <li>false: Fehlschlag</li>
+ <li>nichts: Zustand unbestimmt</li>
+ </ul>
+
+ Anstelle eines Strings kann beim Einsatz im Skript eine Funktionsreferenz
+ übergeben werden. In diesem Fall werden alle weiteren Parameter direkt an
+ die Funktion weitergereicht.
+
+
+
+### Parameters:
+
+
+_FunctionName
+
+
+ Name der Funktion
+
+
+
+
+
+### Goal_CustomVariables (_Name, _Relation, _Value)
+
+Eine benutzerdefinierte Variable muss einen bestimmten Wert haben.
+
+ Custom Variables können ausschließlich Zahlen enthalten. Bevor eine
+ Variable in einem Goal abgefragt werden kann, muss sie zuvor mit
+ Reprisal_CustomVariables oder Reward_CutsomVariables initialisiert
+ worden sein.
+
+ <p>Vergleichsoperatoren</p>
+ <ul>
+ <li>== - Werte müssen gleich sein</li>
+ <li>~= - Werte müssen ungleich sein</li>
+ <li>> - Variablenwert größer Vergleichswert</li>
+ <li>>= - Variablenwert größer oder gleich Vergleichswert</li>
+ <li>< - Variablenwert kleiner Vergleichswert</li>
+ <li><= - Variablenwert kleiner oder gleich Vergleichswert</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_Name
+
+
+
+<pre><code> Name der Variable
+</code></pre>
+
+
+
+_Relation
+
+
+ Vergleichsoperator
+
+
+_Value
+
+
+
+<pre><code>Wert oder andere Custom Variable mit wert.
+</code></pre>
+
+
+
+
+
+
+### Goal_TributeDiplomacy (_GoldAmount, _Periode, _Time, _StartMsg, _SuccessMsg, _FailureMsg, _Restart)
+
+Der Spieler kann durch regelmäßiges Begleichen eines Tributes bessere
+ Diplomatie zu einem Spieler erreichen.
+
+ Die Zeit zum Bezahlen des Tributes muss immer kleiner sein als die
+ Wiederholungsperiode.
+
+ <b>Hinweis</b>: Je mehr Zeit sich der Spieler lässt um den Tribut zu
+ begleichen, desto mehr wird sich der Start der nächsten Periode verzögern.
+
+
+
+### Parameters:
+
+
+_GoldAmount
+
+
+ Menge an Gold
+
+
+_Periode
+
+
+
+<pre><code>Zahlungsperiode in Sekunden
+</code></pre>
+
+
+
+_Time
+
+
+
+<pre><code>   Zeitbegrenzung in Sekunden
+</code></pre>
+
+
+
+_StartMsg
+
+
+   Vorschlagnachricht
+
+
+_SuccessMsg
+
+
+ Erfolgsnachricht
+
+
+_FailureMsg
+
+
+ Fehlschlagnachricht
+
+
+_Restart
+
+
+
+<pre><code>Nach nichtbezahlen neu starten
+</code></pre>
+
+
+
+
+
+
+### Goal_TributeClaim (_Territory, _PlayerID, _Cost, _Periode, _Time, _StartMsg, _SuccessMsg, _FailMsg, _HowOften, _OtherOwner, _Abort)
+
+Erlaubt es dem Spieler ein Territorium zu "mieten".
+
+ Zerstört der Spieler den Außenposten, schlägt der Quest fehl und das
+ Territorium wird an den Vermieter übergeben. Wenn der Spieler die Pacht
+ nicht bezahlt, geht der Besitz an den Vermieter über.
+
+ Die Zeit zum Bezahlen des Tributes muss immer kleiner sein als die
+ Wiederholungsperiode.
+
+ <b>Hinweis</b>: Je mehr Zeit sich der Spieler lässt um den Tribut zu
+ begleichen, desto mehr wird sich der Start der nächsten Periode verzögern.
+
+
+
+### Parameters:
+
+
+_Territory
+
+
+  Name des Territorium
+
+
+_PlayerID
+
+
+   PlayerID des Zahlungsanforderer
+
+
+_Cost
+
+
+
+<pre><code>   Menge an Gold
+</code></pre>
+
+
+
+_Periode
+
+
+
+<pre><code>Zahlungsperiode in Sekunden
+</code></pre>
+
+
+
+_Time
+
+
+
+<pre><code>   Zeitbegrenzung in Sekunden
+</code></pre>
+
+
+
+_StartMsg
+
+
+   Vorschlagnachricht
+
+
+_SuccessMsg
+
+
+ Erfolgsnachricht
+
+
+_FailMsg
+
+
+
+<pre><code>Fehlschlagnachricht
+</code></pre>
+
+
+
+_HowOften
+
+
+   Anzahl an Zahlungen (0 = endlos)
+
+
+_OtherOwner
+
+
+ Eroberung durch Dritte beendet Quest
+
+
+_Abort
+
+
+
+<pre><code>  Nach nichtbezahlen abbrechen
+</code></pre>
+
+
+
+
+
+
+### Reprisal_ObjectDeactivate (_ScriptName)
+
+Deaktiviert ein interaktives Objekt.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des interaktiven Objektes
+
+
+
+
+
+### Reprisal_ObjectActivate (_ScriptName, _State)
+
+Aktiviert ein interaktives Objekt.
+
+ Der Status bestimmt, wie das Objekt aktiviert wird.
+ <ul>
+ <li>0: Kann nur mit Helden aktiviert werden</li>
+ <li>1: Kann immer aktiviert werden</li>
+ <li>2: Kann niemals aktiviert werden</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des interaktiven Objektes
+
+
+_State
+
+
+
+<pre><code>  Status des Objektes
+</code></pre>
+
+
+
+
+
+
+### Reprisal_DiplomacyDecrease ()
+
+Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
+ um eine Stufe.
+
+
+
+
+
+### Reprisal_Diplomacy (_Party1, _Party2, _State)
+
+Änder den Diplomatiestatus zwischen zwei Spielern.
+
+
+### Parameters:
+
+
+_Party1
+
+
+   ID der ersten Partei
+
+
+_Party2
+
+
+   ID der zweiten Partei
+
+
+_State
+
+
+
+<pre><code>Neuer Diplomatiestatus
+</code></pre>
+
+
+
+
+
+
+### Reprisal_DestroyEntity (_ScriptName)
+
+Ein benanntes Entity wird entfernt.
+
+ <b>Hinweis</b>: Das Entity wird durch ein XD_ScriptEntity ersetzt. Es
+ behält Name, Besitzer und Ausrichtung.
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname des Entity
+
+
+
+
+
+### Reprisal_DestroyEffect (_EffectName)
+
+Zerstört einen über ein Behavior erzeugten Effekt.
+
+
+### Parameters:
+
+
+_EffectName
+
+
+ Name des Effekts
+
+
+
+
+
+### Reprisal_Defeat ()
+
+Der Spieler verliert das Spiel.
+
+
+
+
+
+### Reprisal_FakeDefeat ()
+
+Zeigt die Niederlagedekoration am Quest an.
+
+ Es handelt sich dabei um reine Optik! Der Spieler wird nicht verlieren.
+
+
+
+
+
+
+### Reprisal_ReplaceEntity (_Entity, _Type, _Owner)
+
+Ein Entity wird durch ein neues anderen Typs ersetzt.
+
+ Das neue Entity übernimmt Skriptname, Besitzer  und Ausrichtung des
+ alten Entity.
+
+
+
+### Parameters:
+
+
+_Entity
+
+
+ Skriptname oder ID des Entity
+
+
+_Type
+
+
+   Neuer Typ des Entity
+
+
+_Owner
+
+
+  Besitzer des Entity
+
+
+
+
+
+### Reprisal_QuestRestart (_QuestName)
+
+Startet einen Quest neu.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reprisal_QuestFailure (_QuestName)
+
+Lässt einen Quest fehlschlagen.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reprisal_QuestSuccess (_QuestName)
+
+Wertet einen Quest als erfolgreich.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reprisal_QuestActivate (_QuestName)
+
+Triggert einen Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reprisal_QuestInterrupt (_QuestName)
+
+Unterbricht einen Quest.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+
+
+
+### Reprisal_QuestForceInterrupt (_QuestName, _EndetQuests)
+
+Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+   Name des Quest
+
+
+_EndetQuests
+
+
+ Bereits beendete unterbrechen
+
+
+
+
+
+### Reprisal_CustomVariables (_Name, _Operator, _Value)
+
+Ändert den Wert einer benutzerdefinierten Variable.
+
+ Benutzerdefinierte Variablen können ausschließlich Zahlen sein. Nutze
+ dieses Behavior bevor die Variable in einem Goal oder Trigger abgefragt
+ wird, um sie zu initialisieren!
+
+ <p>Operatoren</p>
+ <ul>
+ <li>= - Variablenwert wird auf den Wert gesetzt</li>
+ <li>- - Variablenwert mit Wert Subtrahieren</li>
+ <li>+ - Variablenwert mit Wert addieren</li>
+ <li>* - Variablenwert mit Wert multiplizieren</li>
+ <li>/ - Variablenwert mit Wert dividieren</li>
+ <li>^ - Variablenwert mit Wert potenzieren</li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_Name
+
+
+
+<pre><code> Name der Variable
+</code></pre>
+
+
+
+_Operator
+
+
+ Rechen- oder Zuweisungsoperator
+
+
+_Value
+
+
+
+<pre><code>Wert oder andere Custom Variable
+</code></pre>
+
+
+
+
+
+
+### Reprisal_MapScriptFunction (_Function)
+
+Führt eine Funktion im Skript als Reprisal aus.
+
+ Wird ein Funktionsname als String übergeben, wird die Funktion mit den
+ Daten des Behavors und des zugehörigen Quest aufgerufen (Standard).
+
+ Wird eine Funktionsreferenz angegeben, wird die Funktion zusammen mit allen
+ optionalen Parametern aufgerufen, als sei es ein gewöhnlicher Aufruf im
+ Skript.
+ <pre> Reprisal_MapScriptFunction(ReplaceEntity, "block", Entities.XD_ScriptEntity);
+ -- entspricht: ReplaceEntity("block", Entities.XD_ScriptEntity);</pre>
+ <b>Achtung:</b> Nicht über den Assistenten verfügbar!
+
+
+
+### Parameters:
+
+
+_Function
+
+
+ Name der Funktion oder Funktionsreferenz
+
+
+
+
+
+### Reprisal_Technology (_PlayerID, _Lock, _Technology)
+
+Erlaubt oder verbietet einem Spieler ein Recht.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+   ID des Spielers
+
+
+_Lock
+
+
+
+<pre><code>   Sperren/Entsperren
+</code></pre>
+
+
+
+_Technology
+
+
+ Name des Rechts
+
+
+
+
+
+### Reprisal_Technology (_PlayerID, _Lock, _Technology)
+
+Erlaubt oder verbietet einem Spieler ein Recht.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+   ID des Spielers
+
+
+_Lock
+
+
+
+<pre><code>   Sperren/Entsperren
+</code></pre>
+
+
+
+_Technology
+
+
+ Name des Rechts
+
+
+
+
+
+### Trigger_PlayerDiscovered (_PlayerID)
+
+Starte den Quest, wenn ein anderer Spieler entdeckt wurde.
+
+ Ein Spieler ist dann entdeckt, wenn sein Heimatterritorium aufgedeckt wird.
+
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ Zu entdeckender Spieler
+
+
+
+
+
+### Trigger_OnDiplomacy (_PlayerID, _State)
+
+Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
+ der geforderte Diplomatiestatus herrscht.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID der Partei
+
+
+_State
+
+
+
+<pre><code>Diplomatie-Status
+</code></pre>
+
+
+
+
+
+
+### Trigger_OnNeedUnsatisfied (_PlayerID, _Need, _Amount)
+
+Starte den Quest, sobald ein Bedürfnis nicht erfüllt wird.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID des Spielers
+
+
+_Need
+
+
+
+<pre><code> Bedürfnis
+</code></pre>
+
+
+
+_Amount
+
+
+   Menge an skreikenden Siedlern
+
+
+
+
+
+### Trigger_OnResourceDepleted (_ScriptName)
+
+Startet den Quest, wenn die angegebene Mine erschöpft ist.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+ Skriptname der Mine
+
+
+
+
+
+### Trigger_OnAmountOfGoods (_PlayerID, _Type, _Amount)
+
+Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
+ im Lagerhaus hat.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+ ID des Spielers
+
+
+_Type
+
+
+
+<pre><code> Typ des Rohstoffes
+</code></pre>
+
+
+
+_Amount
+
+
+
+<pre><code>Menge an Rohstoffen
+</code></pre>
+
+
+
+
+
+
+### Trigger_OnQuestActive (_QuestName, _Time)
+
+Startet den Quest, sobald ein anderer aktiv ist.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+_Time
+
+
+
+<pre><code>  Wartezeit
+</code></pre>
+<p> return Table mit Behavior</p>
+
+
+
+
+
+
+### Trigger_OnQuestFailure (_QuestName, _Time)
+
+Startet einen Quest, sobald ein anderer fehlschlägt.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+_Time
+
+
+
+<pre><code>  Wartezeit
+</code></pre>
+<p> return Table mit Behavior</p>
+
+
+
+
+
+
+### Trigger_OnQuestNotTriggered (_QuestName)
+
+Startet einen Quest, wenn ein anderer noch nicht ausgelöst wurde.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+ return Table mit Behavior
+
+
+
+
+
+### Trigger_OnQuestInterrupted (_QuestName, _Time)
+
+Startet den Quest, sobald ein anderer unterbrochen wurde.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+_Time
+
+
+
+<pre><code>  Wartezeit
+</code></pre>
+<p> return Table mit Behavior</p>
+
+
+
+
+
+
+### Trigger_OnQuestOver (_QuestName, _Time)
+
+Startet den Quest, sobald ein anderer bendet wurde.
+
+ Dabei ist das Resultat egal. Der Quest kann entweder erfolgreich beendet
+ wurden oder fehlgeschlagen sein.
+
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+_Time
+
+
+
+<pre><code>  Wartezeit
+</code></pre>
+<p> return Table mit Behavior</p>
+
+
+
+
+
+
+### Trigger_OnQuestSuccess (_QuestName, _Time)
+
+Startet den Quest, sobald ein anderer Quest erfolgreich abgeschlossen wurde.
+
+
+### Parameters:
+
+
+_QuestName
+
+
+ Name des Quest
+
+
+_Time
+
+
+
+<pre><code>  Wartezeit
+</code></pre>
+<p> return Table mit Behavior</p>
+
+
+
+
+
+
+### Trigger_CustomVariables (_Name, _Relation, _Value)
+
+Startet den Quest, wenn eine benutzerdefinierte Variable einen bestimmten
+ Wert angenommen hat.
+
+ Benutzerdefinierte Variablen müssen Zahlen sein. Bevor eine
+ Variable in einem Goal abgefragt werden kann, muss sie zuvor mit
+ Reprisal_CustomVariables oder Reward_CutsomVariables initialisiert
+ worden sein.
+
+
+
+### Parameters:
+
+
+_Name
+
+
+
+<pre><code> Name der Variable
+</code></pre>
+
+
+
+_Relation
+
+
+ Vergleichsoperator
+
+
+_Value
+
+
+
+<pre><code>Wert oder Custom Variable
+</code></pre>
+
+
+
+
+
+
+### Trigger_AlwaysActive ()
+
+Startet den Quest sofort.
+
+
+
+
+
+### Trigger_OnMonth (_Month)
+
+Startet den Quest im angegebenen Monat.
+
+
+### Parameters:
+
+
+_Month
+
+
+ Monat
+
+
+
+
+
+### Trigger_OnMonsoon ()
+
+Startet den Quest sobald der Monsunregen einsetzt.
+
+ <b>Achtung:</b> Dieses Behavior ist nur für Reich des Ostens verfügbar.
+
+
+
+
+
+
+### Trigger_Time (_Time)
+
+Startet den Quest sobald der Timer abgelaufen ist.
+
+ Der Timer zählt immer vom Start der Map an.
+
+
+
+### Parameters:
+
+
+_Time
+
+
+ Zeit bis zum Start
+
+
+
+
+
+### Trigger_OnWaterFreezes ()
+
+Startet den Quest sobald das Wasser gefriert.
+
+
+
+
+
+### Trigger_NeverTriggered ()
+
+Startet den Quest niemals.
+
+ Quests, für die dieser Trigger gesetzt ist, müssen durch einen anderen
+ Quest über Reward_QuestActive oder Reprisal_QuestActive gestartet werden.
+
+
+
+
+
+
+### Trigger_OnAtLeastOneQuestFailure (_QuestName1, _QuestName2)
+
+Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
+
+
+### Parameters:
+
+
+_QuestName1
+
+
+ Name des ersten Quest
+
+
+_QuestName2
+
+
+ Name des zweiten Quest
+
+
+
+
+
+### Trigger_OnAtLeastOneQuestSuccess (_QuestName1, _QuestName2)
+
+Startet den Quest, sobald wenigstens einer von zwei Quests erfolgreich ist.
+
+
+### Parameters:
+
+
+_QuestName1
+
+
+ Name des ersten Quest
+
+
+_QuestName2
+
+
+ Name des zweiten Quest
+
+
+
+
+
+### Trigger_OnAtLeastXOfYQuestsSuccess (_MinAmount, _QuestAmount, _Quest1, _Quest2, _Quest3, _Quest4, _Quest5)
+
+Startet den Quest, sobald mindestens X von Y Quests erfolgreich sind.
+
+
+### Parameters:
+
+
+_MinAmount
+
+
+   Mindestens zu erfüllen (max. 5)
+
+
+_QuestAmount
+
+
+ Anzahl geprüfter Quests (max. 5 und >= _MinAmount)
+
+
+_Quest1
+
+
+
+<pre><code>  Name des 1. Quest
+</code></pre>
+
+
+
+_Quest2
+
+
+
+<pre><code>  Name des 2. Quest
+</code></pre>
+
+
+
+_Quest3
+
+
+
+<pre><code>  Name des 3. Quest
+</code></pre>
+
+
+
+_Quest4
+
+
+
+<pre><code>  Name des 4. Quest
+</code></pre>
+
+
+
+_Quest5
+
+
+
+<pre><code>  Name des 5. Quest
+</code></pre>
+
+
+
+
+
+
+### Trigger_MapScriptFunction (_FunctionName)
+
+Führt eine Funktion im Skript als Trigger aus.
+
+ Die Funktion muss entweder true or false zurückgeben.
+
+ Nur Skipt: Wird statt einem Funktionsnamen (String) eine Funktionsreferenz
+ übergeben, werden alle weiteren Parameter an die Funktion weitergereicht.
+
+
+
+### Parameters:
+
+
+_FunctionName
+
+
+ Name der Funktion
+
+
+
+
+
+### Trigger_OnEffectDestroyed (_EffectName)
+
+Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
+
+ <b>Achtung</b>: Das Behavior kann nur auf Effekte angewand werden, die
+ über Effekt-Behavior erzeugt wurden.
+
+
+
+### Parameters:
+
+
+_EffectName
+
+
+ Name des Effekt
+
+
+
 
 
 ### API.SetLogLevel (_ScreenLogLevel, _FileLogLevel)
-source/qsb.lua.html#1516
 
 Setzt, ab wann Log-Nachrichten geschrieben werden.
 
@@ -1035,10 +5156,31 @@ Setzt, ab wann Log-Nachrichten geschrieben werden.
 
 
 
+### Parameters:
+
+
+_ScreenLogLevel
+
+
+<span class="type">number</span>
+
+
+ Level für Bildschirmausgabe
+
+
+_FileLogLevel
+
+
+<span class="type">number</span>
+
+
+   Level für Dateiausgaabe
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -1048,8 +5190,742 @@ Setzt, ab wann Log-Nachrichten geschrieben werden.
 </ul>
 
 
+### API.ActivateDebugMode (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
+
+Aktiviert oder deaktiviert Optionen des Debug Mode.
+
+ <b>Hinweis:</b> Du kannst alle Optionen unbegrenzt oft beliebig ein-
+ und ausschalten.
+
+ <ul>
+ <li><u>Prüfung zum Spielbeginn</u>: <br>
+ Quests werden auf konsistenz geprüft, bevor sie starten. </li>
+ <li><u>Questverfolgung</u>: <br>
+ Jede Statusänderung an einem Quest löst eine Nachricht auf dem Bildschirm
+ aus, die die Änderung wiedergibt. </li>
+ <li><u>Eintwickler Cheaks</u>: <br>
+ Aktivier die Entwickler Cheats. </li>
+ <li><u>Debug Chat-Eingabe</u>: <br>
+ Die Chat-Eingabe kann zur Eingabe von Befehlen genutzt werden. </li>
+ </ul>
+
+
+
+### Parameters:
+
+
+_CheckAtRun
+
+
+<span class="type">boolean</span>
+
+
+
+<pre><code>   Custom Behavior prüfen an/aus
+</code></pre>
+
+
+
+_TraceQuests
+
+
+<span class="type">boolean</span>
+
+
+
+<pre><code>  Quest Trace an/aus
+</code></pre>
+
+
+
+_DevelopingCheats
+
+
+<span class="type">boolean</span>
+
+
+ Cheats an/aus
+
+
+_DevelopingShell
+
+
+<span class="type">boolean</span>
+
+
+  Eingabeaufforderung an/aus
+
+
+
+
+
+### API.GetGameVersion ()
+
+Gibt die Version des Spiels zurück.
+
+ <b>Hinweis</b>: Unter der Version wird verstanden, ob das Originalspiel
+ oder die History Edition gespielt wird. Zwischen den einzelnen Patches
+ des Originalspiels oder der History Edition wird nicht unterschieden. Es
+ wird die aktuellste Version vorausgesetzt.
+
+
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#QSB.GameVersion">QSB.GameVersion</a>
+
+
+</ul>
+
+
+
+### API.GetGameVariant ()
+
+Gibt die Variante des Spiels zurück.
+
+ <b>Hinweis</b>: Unter der Variante wird verstanden, ob das unveränderte
+ Spiel oder der Community Patch gespielt wird.
+
+
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#QSB.GameVariant">QSB.GameVariant</a>
+
+
+</ul>
+
+
+
+### API.GetScriptEnvironment ()
+
+Gibt die Skriptumgebung zurück.
+
+ <b>Hinweis</b>: Unter dem Environment wird verstanden, ob es sich um das
+ globale oder das lokale Skript handelt.
+
+
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#QSB.Environment">QSB.Environment</a>
+
+
+</ul>
+
+
+
+### API.IsHistoryEditionNetworkGame ()
+
+Prüft, ob das laufende Spiel eine Multiplayerpartie in der History Edition
+ ist.
+
+ <b>Hinweis</b>: Es ist unmöglich, dass Original und History Edition in einer
+ Partie aufeinander treffen, da die alten Server längst abgeschaltet und die
+ Option zum LAN-Spiel in der HE nicht verfügbar ist.
+
+
+
+
+
+
+### API.SendCart (_Position, _PlayerID, _GoodType, _Amount, _CartOverlay, _IgnoreReservation, _Overtake)
+
+Sendet einen Handelskarren zu dem Spieler.  Startet der Karren von einem
+ Gebäude, wird immer die Position des Eingangs genommen.
+
+
+
+### Parameters:
+
+
+_Position
+
+
+
+<pre><code>                    Position (Skriptname oder Entity-ID)
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>       Zielspieler
+</code></pre>
+
+
+
+_GoodType
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>       Warentyp
+</code></pre>
+
+
+
+_Amount
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>         Warenmenge
+</code></pre>
+
+
+
+_CartOverlay
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>    (optional) Overlay für Goldkarren
+</code></pre>
+
+
+
+_IgnoreReservation
+
+
+<span class="type">boolean</span>
+
+
+ (optional) Marktplatzreservation ignorieren
+
+
+_Overtake
+
+
+<span class="type">boolean</span>
+
+
+
+<pre><code>      (optional) Mit Position austauschen
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- API-Call
+</span>API.SendCart(Logic.GetStoreHouse(<span class="number">1</span>), <span class="number">2</span>, Goods.G_Grain, <span class="number">45</span>)</pre>
+
+
+</ul>
+
+
+### API.CreateEntityName (_EntityID)
+
+Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
+ Hat das Entity einen Namen, bleibt dieser unverändert und wird
+ zurückgegeben.
+
+
+### Parameters:
+
+
+_EntityID
+
+
+<span class="type">number</span>
+
+
+ Entity ID
+
+
+
+
+
+### API.RealTimeGetSecondsPassedSinceGameStart ()
+
+Gibt die real vergangene Zeit seit dem Spielstart in Sekunden zurück.
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> RealTime = API.RealTimeGetSecondsPassedSinceGameStart();</pre>
+
+
+</ul>
+
+
+### API.StartJobByEventType (_EventType, _Function, ...)
+
+Erzeugt einen neuen Event-Job.
+
+ <b>Hinweis</b>: Nur wenn ein Event Job mit dieser Funktion gestartet wird,
+ können ResumeJob und YieldJob auf den Job angewendet werden.
+
+ <b>Hinweis</b>: Events.LOGIC_EVENT_ENTITY_CREATED funktioniert nicht!
+
+ <b>Hinweis</b>: Wird ein Table als Argument an den Job übergeben, wird eine
+ Kopie angelegt um Speicherprobleme zu verhindern. Es handelt sich also um
+ eine neue Table und keine Referenz!
+
+
+
+### Parameters:
+
+
+_EventType
+
+
+<span class="type">number</span>
+
+
+ Event-Typ
+
+
+_Function
+
+
+
+<pre><code>  Funktion (Funktionsreferenz oder String)
+</code></pre>
+
+
+
+...
+
+
+
+<pre><code>        Optionale Argumente des Job
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartJobByEventType(
+    Events.LOGIC_EVENT_EVERY_SECOND,
+    FunctionRefToCall
+);</pre>
+
+
+</ul>
+
+
+### API.StartJob (_Function, ...)
+
+Führt eine Funktion ein mal pro Sekunde aus.  Die weiteren Argumente werden an
+ die Funktion übergeben.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+
+
+### Parameters:
+
+
+_Function
+
+
+ Funktion (Funktionsreferenz oder String)
+
+
+...
+
+
+
+<pre><code>   Liste von Argumenten
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Führt eine Funktion nach 15 Sekunden aus.
+</span>API.StartJob(<span class="keyword">function</span>(_Time, _EntityType)
+    <span class="keyword">if</span> Logic.GetTime() &gt; _Time + <span class="number">15</span> <span class="keyword">then</span>
+        MachWas(_EntityType);
+        <span class="keyword">return</span> <span class="keyword">true</span>;
+    <span class="keyword">end</span>
+<span class="keyword">end</span>, Logic.GetTime(), Entities.U_KnightHealing)
+
+<span class="comment">-- Startet einen Job
+</span>StartSimpleJob(<span class="string">"MeinJob"</span>);</pre>
+
+
+</ul>
+
+
+### API.StartHiResJob (_Function, ...)
+
+Führt eine Funktion ein mal pro Turn aus.  Ein Turn entspricht einer 1/10
+ Sekunde in der Spielzeit. Die weiteren Argumente werden an die Funktion
+ übergeben.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+
+
+### Parameters:
+
+
+_Function
+
+
+ Funktion (Funktionsreferenz oder String)
+
+
+...
+
+
+
+<pre><code>   Liste von Argumenten
+</code></pre>
+
+
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb.html#API.StartJob">API.StartJob</a>
+
+
+</ul>
+
+
+
+### API.EndJob (_JobID)
+
+Beendet den Job mit der übergebenen ID endgültig.
+
+
+### Parameters:
+
+
+_JobID
+
+
+<span class="type">number</span>
+
+
+ ID des Jobs
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.EndJob(AnyJobID);</pre>
+
+
+</ul>
+
+
+### API.JobIsRunning (_JobID)
+
+Gibt zurück, ob der Job mit der übergebenen ID aktiv ist.
+
+
+### Parameters:
+
+
+_JobID
+
+
+<span class="type">number</span>
+
+
+ ID des Jobs
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">if</span> API.JobIsRunning(AnyJobID) <span class="keyword">then</span>
+    <span class="comment">-- Mach was
+</span><span class="keyword">end</span>;</pre>
+
+
+</ul>
+
+
+### API.ResumeJob (_JobID)
+
+Aktiviert einen pausierten Job.
+
+
+### Parameters:
+
+
+_JobID
+
+
+<span class="type">number</span>
+
+
+ ID des Jobs
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.ResumeJob(AnyJobID);</pre>
+
+
+</ul>
+
+
+### API.YieldJob (_JobID)
+
+Pausiert einen aktivien Job.
+
+
+### Parameters:
+
+
+_JobID
+
+
+<span class="type">number</span>
+
+
+ ID des Jobs
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.YieldJob(AnyJobID);</pre>
+
+
+</ul>
+
+
+### API.StartDelay (_Waittime, _Function, ...)
+
+Wartet die angebene Zeit in Sekunden und führt anschließend die Funktion aus.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+ <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
+ Skript weiterläuft.
+
+
+
+### Parameters:
+
+
+_Waittime
+
+
+<span class="type">number</span>
+
+
+   Wartezeit in Sekunden
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ Callback-Funktion
+
+
+...
+
+
+ Liste der Argumente
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartDelay(
+    <span class="number">30</span>,
+    <span class="keyword">function</span>()
+        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
+    <span class="keyword">end</span>
+)</pre>
+
+
+</ul>
+
+
+### API.StartHiResDelay (_Waittime, _Function, ...)
+
+Wartet die angebene Zeit in Turns und führt anschließend die Funktion aus.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+ <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
+ Skript weiterläuft.
+
+
+
+### Parameters:
+
+
+_Waittime
+
+
+<span class="type">number</span>
+
+
+   Wartezeit in Turns
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ Callback-Funktion
+
+
+...
+
+
+ Liste der Argumente
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartHiResDelay(
+    <span class="number">30</span>,
+    <span class="keyword">function</span>()
+        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
+    <span class="keyword">end</span>
+)</pre>
+
+
+</ul>
+
+
+### API.StartRealTimeDelay (_Waittime, _Function, ...)
+
+Wartet die angebene Zeit in realen Sekunden und führt anschließend die
+ Funktion aus.
+
+ Die Funktion kann als Referenz, Inline oder als String übergeben werden.
+
+ <b>Achtung</b>: Die Ausführung erfolgt asynchron. Das bedeutet, dass das
+ Skript weiterläuft.
+
+
+
+### Parameters:
+
+
+_Waittime
+
+
+<span class="type">number</span>
+
+
+   Wartezeit in realen Sekunden
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ Callback-Funktion
+
+
+...
+
+
+ Liste der Argumente
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.StartRealTimeDelay(
+    <span class="number">30</span>,
+    <span class="keyword">function</span>()
+        Logic.DEBUG_AddNote(<span class="string">"Zeit abgelaufen!"</span>);
+    <span class="keyword">end</span>
+)</pre>
+
+
+</ul>
+
+
 ### ParameterType
-source/qsb.lua.html#1916
 
 Stellt wichtige Kernfunktionen bereit.
 
@@ -1431,121 +6307,79 @@ Stellt wichtige Kernfunktionen bereit.
 
 
 
-### QSB.ScriptEvents
-source/qsb.lua.html#1961
-
-Events, um auf Ereignisse zu reagieren.
-
- <h5>Was sind Script Events</h5>
-
- Um dem Mapper das (z.T. fehlerbehaftete) Überschreiben von Game Callbacks
- oder anlegen von (echten) Triggern zu ersparen, wurden die Script Events
- eingeführt. Sie vereinheitlichen alle diese Operationen. Ein Event kann
- von einem Modul oder in den Skripten des Anwenders über einen Event Listener
- oder ein spezielles Game Callback gefangen werden.
-
- Ein Event zu fangen bedeutet auf ein eingetretenes Ereignis - z.B. Wenn ein
- Spielstand geladen wurde - zu reagieren. Events werden immer sowohl im
- globalen als auch lokalen Skript ausgelöst, wenn ein entsprechendes Ereignis
- aufgetreten ist, anstatt vieler Callbacks, die auf eine spezifische Umgebung
- beschränkt sind.
-
- Module bringen manchmal Events mit. Jedes Modul, welches ein neues Event
- einführt, wird es in seiner API-Beschreibung aufgführen.
-
- <u>Script Events, die von der QSB direkt bereitgestellt werden:</u>
-
-
-
-
-
-
-### API.AddScriptEventListener (_EventID, _Function)
-source/qsb.lua.html#12049
-
-Erstellt einen neuen Listener für das Event.
-
- An den Listener werden die gleichen Parameter übergeben, die für das Event
- auch bei GameCallback_QSB_OnEventReceived übergeben werden.
-
- <b>Hinweis</b>: Event Listener für ein spezifisches Event werden nach
- GameCallback_QSB_OnEventReceived aufgerufen.
-
-
-
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#API.RemoveScriptEventListener">API.RemoveScriptEventListener</a>
-
-
-</ul>
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> ListenerID = API.AddScriptEventListener(QSB.ScriptEvents.SaveGameLoaded, <span class="keyword">function</span>()
-    Logic.DEBUG_AddNote(<span class="string">"A save has been loaded!"</span>);
-<span class="keyword">end</span>);</pre>
-
-
-</ul>
-
-
-### API.RemoveScriptEventListener (_EventID, _ID)
-source/qsb.lua.html#12070
-
-Entfernt einen Listener von dem Event.
-
-
-
-
-### Verwandte Themen:
-<ul>
-
-
-<a href="qsb.html#API.AddScriptEventListener">API.AddScriptEventListener</a>
-
-
-</ul>
-
-
-
 ### QSB.Environment
-source/qsb.lua.html#1969
 
 Konstanten der Script Environments
+
+
+### Fields:
+
+
+GLOBAL
+
+
+ Die globale Skriptumgebung
+
+
+LOCAL
+
+
+  Die lokale Skriptumgebung
 
 
 
 
 
 ### QSB.GameVersion
-source/qsb.lua.html#1980
 
 Konstanten der Spielversionen
+
+
+### Fields:
+
+
+ORIGINAL
+
+
+
+<pre><code>    Das Originalspiel
+</code></pre>
+
+
+
+HISTORY_EDITION
+
+
+ Die History Edition
 
 
 
 
 
 ### QSB.GameVariant
-source/qsb.lua.html#1991
 
 Konstanten der Spielvarianten
+
+
+### Fields:
+
+
+VANILLA
+
+
+   Das unmodifizierte Spiel
+
+
+COMMUNITY
+
+
+ Der Community Patch
 
 
 
 
 
 ### API.GetPlayerSlotID (_PlayerID)
-source/qsb.lua.html#2418
 
 Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
  Slot okkupiert oder ist nicht menschlich, wird -1 zurückgegeben.
@@ -1555,11 +6389,21 @@ Gibt den Slot zurück, den der Spieler einnimmt.  Hat der Spieler keinen
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+
+
+
+
+
 
 
 
 ### API.GetSlotPlayerID (_SlotID)
-source/qsb.lua.html#2442
 
 Gibt den Spieler zurück, welcher den Slot okkupiert.  Hat der Slot keinen
  Spieler oder ist der Spieler nicht menschlich, wird -1 zurückgegeben.
@@ -1569,11 +6413,21 @@ Gibt den Spieler zurück, welcher den Slot okkupiert.  Hat der Slot keinen
 
 
 
+### Parameters:
+
+
+_SlotID
+
+
+
+
+
+
+
 
 
 
 ### API.GetActivePlayers ()
-source/qsb.lua.html#2461
 
 Gibt eine Liste aller Spieler im Spiel zurück.
 
@@ -1586,7 +6440,6 @@ Gibt eine Liste aller Spieler im Spiel zurück.
 
 
 ### API.GetDelayedPlayers ()
-source/qsb.lua.html#2483
 
 Gibt alle Spieler zurück, auf die gerade gewartet wird.
 
@@ -1599,7 +6452,6 @@ Gibt alle Spieler zurück, auf die gerade gewartet wird.
 
 
 ### API.IsMultiplayerLoaded ()
-source/qsb.lua.html#2502
 
 Gibt zurück, ob die Sitzung geladen wurde.
 
@@ -1611,39 +6463,915 @@ Gibt zurück, ob die Sitzung geladen wurde.
 
 
 
+### API.ReplaceEntity (_Entity, _Type, _NewOwner)
+
+Ersetzt ein Entity mit einem neuen eines anderen Typs.  Skriptname,
+ Rotation, Position und Besitzer werden übernommen.
+
+ Für Siedler wird automatisch die Tasklist TL_NPC_IDLE gesetzt, damit
+ sie nicht versteinert in der Landschaft rumstehen.
+
+ <b>Hinweis</b>: Die Entity-ID ändert sich und beim Ersetzen von
+ Spezialgebäuden kann eine Niederlage erfolgen.
+
+
+
+### Parameters:
+
+
+_Entity
+
+
+
+<pre><code>  Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_Type
+
+
+<span class="type">number</span>
+
+
+
+<pre><code> Neuer Typ
+</code></pre>
+
+
+
+_NewOwner
+
+
+<span class="type">number</span>
+
+
+ (optional) Neuer Besitzer
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.ReplaceEntity(<span class="string">"Stein"</span>, Entities.XD_ScriptEntity)</pre>
+
+
+</ul>
+
+
+### API.SetEntityVulnerableFlag (_Entity, _Flag)
+
+Setzt das Entity oder das Battalion verwundbar oder unverwundbar.
+
+
+### Parameters:
+
+
+_Entity
+
+
+ Entity (Scriptname oder ID)
+
+
+_Flag
+
+
+<span class="type">boolean</span>
+
+
+ Verwundbar
+
+
+
+
+
+### API.GetEntityHealth (_Entity)
+
+Gibt die relative Gesundheit des Entity zurück.
+
+ <b>Hinweis</b>: Der Wert wird als Prozentwert zurückgegeben. Das bedeutet,
+ der Wert liegt zwischen 0 und 100.
+
+
+
+### Parameters:
+
+
+_Entity
+
+
+ Entity (Scriptname oder ID)
+
+
+
+
+
+### API.ChangeEntityHealth (_Entity, _Health, _Relative)
+
+Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
+ maximalen Gesundheit geändert werden.
+
+
+
+### Parameters:
+
+
+_Entity
+
+
+   Entity (Scriptname oder ID)
+
+
+_Health
+
+
+<span class="type">number</span>
+
+
+   Neue aktuelle Gesundheit
+
+
+_Relative
+
+
+<span class="type">boolean</span>
+
+
+ (Optional) Relativ zur maximalen Gesundheit
+
+
+
+
+
+### API.SetResourceAmount (_Entity, _StartAmount, _RefillAmount)
+
+Setzt die Menge an Rohstoffen und die durchschnittliche Auffüllmenge
+ in einer Mine.
+
+
+### Parameters:
+
+
+_Entity
+
+
+
+<pre><code>   Rohstoffvorkommen (Skriptname oder ID)
+</code></pre>
+
+
+
+_StartAmount
+
+
+<span class="type">number</span>
+
+
+  Menge an Rohstoffen
+
+
+_RefillAmount
+
+
+<span class="type">number</span>
+
+
+ Minimale Nachfüllmenge (> 0)
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SetResourceAmount(<span class="string">"mine1"</span>, <span class="number">250</span>, <span class="number">150</span>);</pre>
+
+
+</ul>
+
+
+### API.GetRandomSettlerType ()
+
+Wählt aus einer festen Liste von Typen einen zufälligen Siedler-Typ aus.
+ Es werden nur Stadtsiedler zurückgegeben. Sie können männlich oder
+ weiblich sein.
+
+
+
+
+
+
+### API.GetRandomMaleSettlerType ()
+
+Wählt aus einer Liste von Typen einen zufälligen männlichen Siedler aus.  Es
+ werden nur Stadtsiedler zurückgegeben.
+
+
+
+
+
+
+### API.GetRandomFemaleSettlerType ()
+
+Wählt aus einer Liste von Typen einen zufälligen weiblichen Siedler aus.  Es
+ werden nur Stadtsiedler zurückgegeben.
+
+
+
+
+
+
+### API.GetGroupLeader (_Entity)
+
+Gibt den Leader des Soldaten zurück.
+
+
+### Parameters:
+
+
+_Entity
+
+
+ Entity (Skriptname oder ID)
+
+
+
+
+
+### API.GroupHeal (_Entity, _Amount)
+
+Heilt das Entity um die angegebene Menge an Gesundheit.
+
+
+### Parameters:
+
+
+_Entity
+
+
+   Entity (Scriptname oder ID)
+
+
+_Amount
+
+
+<span class="type">number</span>
+
+
+   Geheilte Gesundheit
+
+
+
+
+
+### API.GroupHurt (_Entity, _Damage, _Attacker)
+
+Verwundet ein Entity oder ein Battallion um die angegebene
+ Menge an Schaden.  Bei einem Battalion wird der Schaden solange
+ auf Soldaten aufgeteilt, bis er komplett verrechnet wurde.
+
+
+
+### Parameters:
+
+
+_Entity
+
+
+   Entity (Scriptname oder ID)
+
+
+_Damage
+
+
+<span class="type">number</span>
+
+
+   Schaden
+
+
+_Attacker
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Angreifer
+
+
+
+
+
+### API.InteractiveObjectActivate (_ScriptName, _State)
+
+Aktiviert ein Interaktives Objekt.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Skriptname des Objektes
+
+
+_State
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>  State des Objektes
+</code></pre>
+
+
+
+
+
+
+### API.InteractiveObjectDeactivate (_ScriptName)
+
+Deaktiviert ein interaktives Objekt.
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Scriptname des Objektes
+
+
+
+
+
+### API.GetClosestToTarget (_Target, _List)
+
+Gibt das Entity aus der Liste zurück, welches dem Ziel am nähsten ist.
+
+
+### Parameters:
+
+
+_Target
+
+
+ Entity oder Position
+
+
+_List
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+   Liste von Entities oder Positionen
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Clostest = API.GetClosestToTarget(<span class="string">"HQ1"</span>, {<span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>, <span class="string">"Hakim"</span>});</pre>
+
+
+</ul>
+
+
+### API.GetPosition (_Entity)
+
+Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
+ IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
+ Tabelle mit XYZ = 0 zurückgegeben.
+
+
+
+### Parameters:
+
+
+_Entity
+
+
+ Entity (Skriptname oder ID)
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Position = API.GetPosition(<span class="string">"Hans"</span>);</pre>
+
+
+</ul>
+
+
+### API.SetPosition (_Entity, _Target)
+
+Setzt ein Entity auf eine neue Position
+
+
+### Parameters:
+
+
+_Entity
+
+
+ Entity (Skriptname oder ID)
+
+
+_Target
+
+
+ Ziel (Skriptname, ID oder Position)
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SetPosition(<span class="string">"Hans"</span>, <span class="string">"Horst"</span>);</pre>
+
+
+</ul>
+
+
+### API.IsValidPosition (_Pos)
+
+Prüft, ob eine Positionstabelle eine gültige Position enthält.
+
+ Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
+ Das ist der Fall bei negativen Werten oder Werten, welche die Größe
+ der Welt übersteigen.
+
+
+
+### Parameters:
+
+
+_Pos
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Positionstable {X= x, Y= y}
+
+
+
+
+
+### API.GetDistance (_Pos1, _Pos2)
+
+Bestimmt die Distanz zwischen zwei Punkten.  Es können Entity-IDs,
+ Skriptnamen oder Positionstables angegeben werden.
+
+ Wenn die Distanz nicht bestimmt werden kann, wird -1 zurückgegeben.
+
+
+
+### Parameters:
+
+
+_Pos1
+
+
+ Erste Vergleichsposition (Skriptname, ID oder Positions-Table)
+
+
+_Pos2
+
+
+ Zweite Vergleichsposition (Skriptname, ID oder Positions-Table)
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Distance = API.GetDistance(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
+
+
+</ul>
+
+
+### API.LookAt (_Entity, _Target, _Offset)
+
+Rotiert ein Entity, sodass es zum Ziel schaut.
+
+
+### Parameters:
+
+
+_Entity
+
+
+
+<pre><code>  Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_Target
+
+
+
+<pre><code>  Ziel (Skriptname, ID oder Position)
+</code></pre>
+
+
+
+_Offset
+
+
+<span class="type">number</span>
+
+
+ Winkel Offset
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.LookAt(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
+
+
+</ul>
+
+
+### API.GetAngleBetween (_Pos1, _Pos2)
+
+Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
+ Skriptnamen oder Positionstables angegeben werden.
+
+
+
+### Parameters:
+
+
+_Pos1
+
+
+ Erste Vergleichsposition (Skriptname, ID oder Positions-Table)
+
+
+_Pos2
+
+
+ Zweite Vergleichsposition (Skriptname, ID oder Positions-Table)
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Angle = API.GetAngleBetween(<span class="string">"HQ1"</span>, Logic.GetKnightID(<span class="number">1</span>))</pre>
+
+
+</ul>
+
+
+### API.GetGeometricFocus (...)
+
+Bestimmt die Durchschnittsposition mehrerer Entities.
+
+
+### Parameters:
+
+
+...
+
+
+ Positionen mit Komma getrennt
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Center = API.GetGeometricFocus(<span class="string">"Hakim"</span>, <span class="string">"Marcus"</span>, <span class="string">"Alandra"</span>);</pre>
+
+
+</ul>
+
+
+### API.GetLinePosition (_Pos1, _Pos2, _Percentage)
+
+Gib eine Position auf einer Linie im relativen Abstand zur ersten Position
+ zurück.
+
+
+### Parameters:
+
+
+_Pos1
+
+
+
+<pre><code>   Erste Position
+</code></pre>
+
+
+
+_Pos2
+
+
+
+<pre><code>   Zweite Position
+</code></pre>
+
+
+
+_Percentage
+
+
+<span class="type">number</span>
+
+
+ Entfernung zu Erster Position
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Position = API.GetLinePosition(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">0.75</span>);</pre>
+
+
+</ul>
+
+
+### API.GetLinePositions (_Pos1, _Pos2, _Periode)
+
+Gib Positionen im gleichen Abstand auf der Linie zurück.
+
+
+### Parameters:
+
+
+_Pos1
+
+
+
+<pre><code>Erste Position
+</code></pre>
+
+
+
+_Pos2
+
+
+
+<pre><code>Zweite Position
+</code></pre>
+
+
+
+_Periode
+
+
+<span class="type">number</span>
+
+
+ Anzahl an Positionen
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> PositionList = API.GetLinePositions(<span class="string">"HQ1"</span>, <span class="string">"HQ2"</span>, <span class="number">6</span>);</pre>
+
+
+</ul>
+
+
+### API.GetCirclePosition (_Target, _Distance, _Angle)
+
+Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
+
+
+### Parameters:
+
+
+_Target
+
+
+
+<pre><code>      Entity oder Position
+</code></pre>
+
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>    Entfernung um das Zentrum
+</code></pre>
+
+
+
+_Angle
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>       Winkel auf dem Kreis
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Position = API.GetCirclePosition(<span class="string">"HQ1"</span>, <span class="number">3000</span>, -<span class="number">45</span>);</pre>
+
+
+</ul>
+
+
+### API.GetCirclePositions (_Target, _Distance, _Periode, _Offset)
+
+Gibt Positionen im gleichen Abstand auf der Kreisbahn zurück.
+
+
+### Parameters:
+
+
+_Target
+
+
+
+<pre><code>      Entity oder Position
+</code></pre>
+
+
+
+_Distance
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>    Entfernung um das Zentrum
+</code></pre>
+
+
+
+_Periode
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>     Anzahl an Positionen
+</code></pre>
+
+
+
+_Offset
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>      Start Offset
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> PositionList = API.GetCirclePositions(<span class="string">"Position"</span>, <span class="number">3000</span>, <span class="number">6</span>, <span class="number">45</span>);</pre>
+
+
+</ul>
+
+
 ### API.GetQuestID (_Name)
-source/qsb.lua.html#2616
 
 Gibt die ID des Quests mit dem angegebenen Namen zurück.  Existiert der
  Quest nicht, wird nil zurückgegeben.
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
 
 
 
 ### API.IsValidQuest (_QuestID)
-source/qsb.lua.html#2638
 
 Prüft, ob zu der angegebenen ID ein Quest existiert.  Wird ein Questname
  angegeben wird dessen Quest-ID ermittelt und geprüft.
 
 
 
+### Parameters:
+
+
+_QuestID
+
+
+<span class="type">number</span>
+
+
+ ID oder Name des Quest
+
+
 
 
 
 ### API.IsValidQuestName (_Name)
-source/qsb.lua.html#2650
 
 Prüft den angegebenen Questnamen auf verbotene Zeichen.
+
+
+### Parameters:
+
+
+_Name
+
+
+<span class="type">number</span>
+
+
+ Name des Quest
 
 
 
 
 
 ### API.FailQuest (_QuestName, _NoMessage)
-source/qsb.lua.html#2664
 
 Lässt den Quest fehlschlagen.
 
@@ -1651,11 +7379,31 @@ Lässt den Quest fehlschlagen.
 
 
 
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_NoMessage
+
+
+<span class="type">boolean</span>
+
+
+ Meldung nicht anzeigen
+
+
 
 
 
 ### API.RestartQuest (_QuestName, _NoMessage)
-source/qsb.lua.html#2688
 
 Startet den Quest neu.
 
@@ -1665,11 +7413,31 @@ Startet den Quest neu.
 
 
 
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_NoMessage
+
+
+<span class="type">boolean</span>
+
+
+ Meldung nicht anzeigen
+
+
 
 
 
 ### API.StartQuest (_QuestName, _NoMessage)
-source/qsb.lua.html#2786
 
 Startet den Quest sofort, sofern er existiert.
 
@@ -1677,11 +7445,31 @@ Startet den Quest sofort, sofern er existiert.
 
 
 
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_NoMessage
+
+
+<span class="type">boolean</span>
+
+
+ Meldung nicht anzeigen
+
+
 
 
 
 ### API.StopQuest (_QuestName, _NoMessage)
-source/qsb.lua.html#2810
 
 Unterbricht den Quest.
 
@@ -1690,11 +7478,31 @@ Unterbricht den Quest.
 
 
 
+### Parameters:
+
+
+_QuestName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name des Quest
+
+
+_NoMessage
+
+
+<span class="type">boolean</span>
+
+
+ Meldung nicht anzeigen
+
+
 
 
 
 ### API.WinQuest (_QuestName, _NoMessage)
-source/qsb.lua.html#2832
 
 Gewinnt den Quest.
 
@@ -1702,2019 +7510,27 @@ Gewinnt den Quest.
 
 
 
+### Parameters:
 
 
+_QuestName
 
-### Reward_DEBUG (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
-source/qsb.lua.html#3006
 
-Aktiviert den Debug.
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
+ Name des Quest
 
 
-### Verwandte Themen:
-<ul>
+_NoMessage
 
 
-<a href="qsb.html#API.ActivateDebugMode">API.ActivateDebugMode</a>
+<span class="type">boolean</span>
 
 
-</ul>
+ Meldung nicht anzeigen
 
 
 
-### Reward_ObjectDeactivate (_ScriptName)
-source/qsb.lua.html#7279
-
-Deaktiviert ein interaktives Objekt
-
-
-
-
-
-### Reward_ObjectActivate (_ScriptName, _State)
-source/qsb.lua.html#7313
-
-Aktiviert ein interaktives Objekt.
-
- Der Status bestimmt, wie das objekt aktiviert wird.
- <ul>
- <li>0: Kann nur mit Helden aktiviert werden</li>
- <li>1: Kann immer aktiviert werden</li>
- <li>2: Kann niemals aktiviert werden</li>
- </ul>
-
-
-
-
-
-
-### Reward_ObjectInit (_ScriptName, _Distance, _Time, _RType1, _RAmount, _CType1, _CAmount1, _CType2, _CAmount2, _Status)
-source/qsb.lua.html#7352
-
-Initialisiert ein interaktives Objekt.
-
- Interaktive Objekte können Kosten und Belohnungen enthalten, müssen sie
- jedoch nicht. Ist eine Wartezeit angegeben, kann das Objekt erst nach
- Ablauf eines Cooldowns benutzt werden.
-
-
-
-
-
-
-### Reward_Diplomacy (_Party1, _Party2, _State)
-source/qsb.lua.html#7547
-
-Änder den Diplomatiestatus zwischen zwei Spielern.
-
-
-
-
-
-### Reward_DiplomacyIncrease ()
-source/qsb.lua.html#7572
-
-Verbessert die diplomatischen Beziehungen zwischen Sender und Empfänger
- um einen Grad.
-
-
-
-
-
-### Reward_TradeOffers (_PlayerID, _Amount1, _Type1, _Amount2, _Type2, _Amount3, _Type3, _Amount4, _Type4)
-source/qsb.lua.html#7627
-
-Erzeugt Handelsangebote im Lagerhaus des angegebenen Spielers.
-
- Sollen Angebote gelöscht werden, muss "-" als Ware ausgewählt werden.
-
- <b>Achtung:</b> Stadtlagerhäuser können keine Söldner anbieten!
-
-
-
-
-
-
-### Reward_DestroyEntity (_ScriptName)
-source/qsb.lua.html#7790
-
-Ein benanntes Entity wird entfernt.
-
- <b>Hinweis</b>: Das Entity wird durch ein XD_ScriptEntity ersetzt. Es
- behält Name, Besitzer und Ausrichtung.
-
-
-
-
-
-
-### Reward_DestroyEffect (_EffectName)
-source/qsb.lua.html#7816
-
-Zerstört einen über ein Behavior erzeugten Effekt.
-
-
-
-
-
-### Reward_CreateBattalion (_Position, _PlayerID, _UnitType, _Orientation, _Soldiers, _HideFromAI)
-source/qsb.lua.html#7852
-
-Ersetzt ein Entity mit einem Batallion.
-
- Ist die Position ein Gebäude, werden die Battalione am Eingang erzeugt und
- Das Entity wird nicht ersetzt.
-
- Das erzeugte Battalion kann vor der KI des Besitzers versteckt werden.
-
-
-
-
-
-
-### Reward_CreateSeveralBattalions (_Amount, _Position, _PlayerID, _UnitType, _Orientation, _Soldiers, _HideFromAI)
-source/qsb.lua.html#7966
-
-Erzeugt eine Menga von Battalionen an der Position.
-
- Die erzeugten Battalione können vor der KI ihres Besitzers versteckt werden.
-
-
-
-
-
-
-### Reward_CreateEffect (_EffectName, _TypeName, _PlayerID, _Location, _Orientation)
-source/qsb.lua.html#8091
-
-Erzeugt einen Effekt an der angegebenen Position.
-
- Der Effekt kann über seinen Namen jeder Zeit gelöscht werden.
-
- <b>Achtung</b>: Feuereffekte sind bekannt dafür Abstürzue zu verursachen.
- Vermeide sie entweder ganz oder unterbinde das Speichern, solange ein
- solcher Effekt aktiv ist!
-
-
-
-
-
-
-### Reward_CreateEntity (_ScriptName, _PlayerID, _TypeName, _Orientation, _HideFromAI)
-source/qsb.lua.html#8194
-
-Ersetzt ein Entity mit dem Skriptnamen durch ein neues Entity.
-
- Ist die Position ein Gebäude, werden die Entities am Eingang erzeugt und
- die Position wird nicht ersetzt.
-
- Das erzeugte Entity kann vor der KI des Besitzers versteckt werden.
-
-
-
-
-
-
-### Reward_CreateSeveralEntities (_Amount, _ScriptName, _PlayerID, _TypeName, _Orientation, _HideFromAI)
-source/qsb.lua.html#8327
-
-Erzeugt mehrere Entities an der angegebenen Position.
-
- Die erzeugten Entities können vor der KI ihres Besitzers versteckt werden.
-
-
-
-
-
-
-### Reward_MoveSettler (_Settler, _Destination)
-source/qsb.lua.html#8450
-
-Bewegt einen Siedler, einen Helden oder ein Battalion zum angegebenen
- Zielort.
-
-
-
-
-
-### Reward_Victory ()
-source/qsb.lua.html#8511
-
-Der Spieler gewinnt das Spiel.
-
-
-
-
-
-### Reward_Defeat ()
-source/qsb.lua.html#8538
-
-Der Spieler verliert das Spiel.
-
-
-
-
-
-
-
-### Reward_FakeVictory ()
-source/qsb.lua.html#8572
-
-Zeigt die Siegdekoration an dem Quest an.
-
- Dies ist reine Optik! Der Spieler wird dadurch nicht das Spiel gewinnen.
-
-
-
-
-
-
-### Reward_AI_SpawnAndAttackTerritory (_PlayerID, _SpawnPoint, _Territory, _Sword, _Bow, _Cata, _Towers, _Rams, _Ammo, _Type, _Reuse)
-source/qsb.lua.html#8616
-
-Erzeugt eine Armee, die das angegebene Territorium angreift.
-
- Die Armee wird versuchen Gebäude auf dem Territrium zu zerstören.
- <ul>
- <li>Außenposten: Die Armee versucht den Außenposten zu zerstören</li>
- <li>Stadt: Die Armee versucht das Lagerhaus zu zerstören</li>
- </ul>
-
-
-
-
-
-
-### Reward_AI_SpawnAndAttackArea (_PlayerID, _SpawnPoint, _Target, _Radius, _Sword, _Bow, _Soldier, _Reuse)
-source/qsb.lua.html#8779
-
-Erzeugt eine Armee, die sich zum Zielpunkt bewegt und das Gebiet angreift.
-
- Dabei werden die Soldaten alle erreichbaren Gebäude in Brand stecken. Ist
- Das Zielgebiet eingemauert, können die Soldaten nicht angreifen und werden
- sich zurückziehen.
-
-
-
-
-
-
-### Reward_AI_SpawnAndProtectArea (_PlayerID, _SpawnPoint, _Target, _Radius, _Time, _Sword, _Bow, _CaptureCarts, _Type, _Reuse)
-source/qsb.lua.html#8916
-
-Erstellt eine Armee, die das Zielgebiet verteidigt.
-
-
-
-
-
-### Reward_AI_SetNumericalFact (_PlayerID, _Fact, _Value)
-source/qsb.lua.html#9083
-
-Ändert die Konfiguration eines KI-Spielers.
-
- Optionen:
- <ul>
- <li>Courage/FEAR: Angstfaktor (0 bis ?)</li>
- <li>Reconstruction/BARB: Wiederaufbau von Gebäuden (0 oder 1)</li>
- <li>Build Order/BPMX: Buildorder ausführen (Nummer der Build Order)</li>
- <li>Conquer Outposts/FCOP: Außenposten einnehmen (0 oder 1)</li>
- <li>Mount Outposts/FMOP: Eigene Außenposten bemannen (0 oder 1)</li>
- <li>max. Bowmen/FMBM: Maximale Anzahl an Bogenschützen (min. 1)</li>
- <li>max. Swordmen/FMSM: Maximale Anzahl an Schwerkkämpfer (min. 1) </li>
- <li>max. Rams/FMRA: Maximale Anzahl an Rammen (min. 1)</li>
- <li>max. Catapults/FMCA: Maximale Anzahl an Katapulten (min. 1)</li>
- <li>max. Ammunition Carts/FMAC: Maximale Anzahl an Minitionswagen (min. 1)</li>
- <li>max. Siege Towers/FMST: Maximale Anzahl an Belagerungstürmen (min. 1)</li>
- <li>max. Wall Catapults/FMBA: Maximale Anzahl an Mauerkatapulten (min. 1)</li>
- </ul>
-
-
-
-
-
-
-### Reward_AI_Aggressiveness (_PlayerID, _Aggressiveness)
-source/qsb.lua.html#9205
-
-Stellt den Aggressivitätswert des KI-Spielers nachträglich ein.
-
-
-
-
-
-### Reward_AI_SetEnemy (_PlayerID, _EnemyPlayerID)
-source/qsb.lua.html#9276
-
-Stellt den Feind des Skirmish-KI ein.
-
- Der Skirmish-KI (maximale Aggressivität) kann nur einen Spieler als Feind
- behandeln. Für gewöhnlich ist dies der menschliche Spieler.
-
-
-
-
-
-
-### Reward_ReplaceEntity (_Entity, _Type, _Owner)
-source/qsb.lua.html#9336
-
-Ein Entity wird durch ein neues anderen Typs ersetzt.
-
- Das neue Entity übernimmt Skriptname, Besitzer und Ausrichtung des
- alten Entity.
-
-
-
-
-
-
-### Reward_SetResourceAmount (_ScriptName, _Amount)
-source/qsb.lua.html#9366
-
-Setzt die Menge von Rohstoffen in einer Mine.
-
- <b>Achtung:</b> Im Reich des Ostens darf die Mine nicht eingestürzt sein!
- Außerdem bringt dieses Behavior die Nachfüllmechanik durcheinander.
-
-
-
-
-
-
-### Reward_Resources (_Type, _Amount)
-source/qsb.lua.html#9432
-
-Fügt dem Lagerhaus des Auftragnehmers eine Menge an Rohstoffen hinzu.  Die
- Rohstoffe werden direkt ins Lagerhaus bzw. die Schatzkammer gelegt.
-
-
-
-
-
-
-### Reward_SendCart (_ScriptName, _Owner, _Type, _Good, _Amount, _OtherPlayer, _NoReservation, _Replace)
-source/qsb.lua.html#9484
-
-Entsendet einen Karren zum angegebenen Spieler.
-
- Wenn der Spawnpoint ein Gebäude ist, wird der Wagen am Eingang erstellt.
- Andernfalls kann der Spawnpoint gelöscht werden und der Wagen übernimmt
- dann den Skriptnamen.
-
-
-
-
-
-
-### Reward_Units (_Type, _Amount)
-source/qsb.lua.html#9612
-
-Gibt dem Auftragnehmer eine Menge an Einheiten.
-
- Die Einheiten erscheinen an der Burg. Hat der Spieler keine Burg, dann
- erscheinen sie vorm Lagerhaus.
-
-
-
-
-
-
-### Reward_QuestRestart (_QuestName)
-source/qsb.lua.html#9652
-
-Startet einen Quest neu.
-
-
-
-
-
-### Reward_QuestFailure (_QuestName)
-source/qsb.lua.html#9678
-
-Lässt einen Quest fehlschlagen.
-
-
-
-
-
-### Reward_QuestSuccess (_QuestName)
-source/qsb.lua.html#9704
-
-Wertet einen Quest als erfolgreich.
-
-
-
-
-
-### Reward_QuestActivate (_QuestName)
-source/qsb.lua.html#9730
-
-Triggert einen Quest.
-
-
-
-
-
-### Reward_QuestInterrupt (_QuestName)
-source/qsb.lua.html#9756
-
-Unterbricht einen Quest.
-
-
-
-
-
-### Reward_QuestForceInterrupt (_QuestName, _EndetQuests)
-source/qsb.lua.html#9783
-
-Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
-
-
-
-
-
-### Reward_CustomVariables (_Name, _Operator, _Value)
-source/qsb.lua.html#9825
-
-Ändert den Wert einer benutzerdefinierten Variable.
-
- Benutzerdefinierte Variablen können ausschließlich Zahlen sein. Nutze
- dieses Behavior bevor die Variable in einem Goal oder Trigger abgefragt
- wird, um sie zu initialisieren!
-
- <p>Operatoren</p>
- <ul>
- <li>= - Variablenwert wird auf den Wert gesetzt</li>
- <li>- - Variablenwert mit Wert Subtrahieren</li>
- <li>+ - Variablenwert mit Wert addieren</li>
- <li>* - Variablenwert mit Wert multiplizieren</li>
- <li>/ - Variablenwert mit Wert dividieren</li>
- <li>^ - Variablenwert mit Wert potenzieren</li>
- </ul>
-
-
-
-
-
-
-### Reward_MapScriptFunction (_FunctionName)
-source/qsb.lua.html#9861
-
-Führt eine Funktion im Skript als Reward aus.
-
- Wird ein Funktionsname als String übergeben, wird die Funktion mit den
- Daten des Behavors und des zugehörigen Quest aufgerufen (Standard).
-
- Wird eine Funktionsreferenz angegeben, wird die Funktion zusammen mit allen
- optionalen Parametern aufgerufen, als sei es ein gewöhnlicher Aufruf im
- Skript.
- <pre>Reward_MapScriptFunction(ReplaceEntity, "block", Entities.XD_ScriptEntity);
- -- entspricht: ReplaceEntity("block", Entities.XD_ScriptEntity);</pre>
- <b>Achtung:</b> Nicht über den Assistenten verfügbar!
-
-
-
-
-
-
-### Reward_Technology (_PlayerID, _Lock, _Technology)
-source/qsb.lua.html#9889
-
-Erlaubt oder verbietet einem Spieler ein Recht.
-
-
-
-
-
-### Reward_PrestigePoints (_Amount)
-source/qsb.lua.html#9916
-
-Gibt dem Auftragnehmer eine Anzahl an Prestigepunkten.
-
- Prestige hat i.d.R. keine Funktion und wird nur als Zusatzpunkte in der
- Statistik angezeigt.
-
-
-
-
-
-
-### Reward_AI_MountOutpost (_ScriptName, _Type)
-source/qsb.lua.html#9954
-
-Besetzt einen Außenposten mit Soldaten.
-
-
-
-
-
-### Reward_QuestRestartForceActive (_QuestName)
-source/qsb.lua.html#10025
-
-Startet einen Quest neu und lößt ihn sofort aus.
-
-
-
-
-
-### Reward_UpgradeBuilding (_ScriptName)
-source/qsb.lua.html#10083
-
-Baut das angegebene Gabäude um eine Stufe aus.  Das Gebäude wird durch einen
- Arbeiter um eine Stufe erweitert. Der Arbeiter muss zuerst aus dem Lagerhaus
- kommen und sich zum Gebäude bewegen.
-
- <b>Achtung:</b> Ein Gebäude muss erst fertig ausgebaut sein, bevor ein
- weiterer Ausbau begonnen werden kann!
-
-
-
-
-
-
-### Reward_SetBuildingUpgradeLevel (_ScriptName, _Level)
-source/qsb.lua.html#10145
-
-Setzt das Upgrade Level des angegebenen Gebäudes.
-
- Ein Geböude erhält sofort eine neue Stufe, ohne dass ein Arbeiter kommen
- und es ausbauen muss. Für eine Werkstatt wird ein neuer Arbeiter gespawnt.
-
-
-
-
-
-
-### Goal_ActivateObject (_ScriptName)
-source/qsb.lua.html#3061
-
-Ein Interaktives Objekt muss benutzt werden.
-
-
-
-
-
-### Goal_Deliver (_GoodType, _GoodAmount, _OtherTarget, _IgnoreCapture)
-source/qsb.lua.html#3110
-
-Einem Spieler müssen Rohstoffe oder Waren gesendet werden.
-
- In der Regel wird zum Auftraggeber gesendet. Es ist aber möglich auch zu
- einem anderen Zielspieler schicken zu lassen. Wird ein Wagen gefangen
- genommen, dann muss erneut geschickt werden. Optional kann dem Spieler
- auch erlaubt werden, den Karren zurückzuerobern.
-
-
-
-
-
-
-### Goal_Diplomacy (_PlayerID, _Relation, _State)
-source/qsb.lua.html#3213
-
-Es muss ein bestimmter Diplomatiestatus zu einer anderen Patei erreicht
- werden.  Der Status kann eine Verbesserung oder eine Verschlechterung zum
- aktuellen Status sein.
-
- Die Relation kann entweder auf kleiner oder gleich (<=), größer oder gleich
- (>=), oder exakte Gleichheit (==) eingestellt werden. Exakte GLeichheit ist
- wegen der Gefahr eines Soft Locks mit Vorsicht zu genießen.
-
-
-
-
-
-
-### Goal_DiscoverPlayer (_PlayerID)
-source/qsb.lua.html#3310
-
-Das Heimatterritorium des Spielers muss entdeckt werden.
-
- Das Heimatterritorium ist immer das, wo sich Burg oder Lagerhaus der
- zu entdeckenden Partei befinden.
-
-
-
-
-
-
-### Goal_DiscoverTerritory (_Territory)
-source/qsb.lua.html#3368
-
-Ein Territorium muss erstmalig vom Auftragnehmer betreten werden.
-
- Wenn ein Spieler zuvor mit seinen Einheiten auf dem Territorium war, ist
- es bereits entdeckt und das Ziel sofort erfüllt.
-
-
-
-
-
-
-### Goal_DestroyPlayer (_PlayerID)
-source/qsb.lua.html#3420
-
-Eine andere Partei muss besiegt werden.
-
- Die Partei gilt als besiegt, wenn ein Hauptgebäude (Burg, Kirche, Lager)
- zerstört wurde.
-
- <b>Achtung:</b> Bei Banditen ist dieses Behavior wenig sinnvoll, da sie
- nicht durch zerstörung ihres Hauptzeltes vernichtet werden. Hier bietet
- sich Goal_DestroyAllPlayerUnits an.
-
-
-
-
-
-
-### Goal_StealInformation (_PlayerID)
-source/qsb.lua.html#3482
-
-Es sollen Informationen aus der Burg gestohlen werden.
-
- Der Spieler muss einen Dieb entsenden um Informationen aus der Burg zu
- stehlen.
-
- <b>Achtung:</b> Das ist nur bei Feinden möglich!
-
-
-
-
-
-
-### Goal_DestroyAllPlayerUnits (_PlayerID)
-source/qsb.lua.html#3536
-
-Alle Einheiten des Spielers müssen zerstört werden.
-
- <b>Achtung</b>: Bei normalen Parteien, welche ein Dorf oder eine Stadt
- besitzen, ist Goal_DestroyPlayer besser geeignet!
-
-
-
-
-
-
-### Goal_DestroyScriptEntity (_ScriptName)
-source/qsb.lua.html#3598
-
-Ein benanntes Entity muss zerstört werden.
-
- Ein Entity gilt als zerstört, wenn es nicht mehr existiert oder während
- der Laufzeit des Quests seine Entity-ID oder den Besitzer verändert.
-
- <b>Achtung</b>: Helden können nicht direkt zerstört werden. Bei ihnen
- genügt es, wenn sie sich "in die Burg zurückziehen".
-
-
-
-
-
-
-### Goal_DestroyType (_EntityType, _Amount, _PlayerID)
-source/qsb.lua.html#3673
-
-Eine Menge an Entities eines Typs müssen zerstört werden.
-
- <b>Achtung</b>: Wenn Raubtiere zerstört werden sollen, muss Spieler 0
- als Besitzer angegeben werden.
-
-
-
-
-
-
-### Goal_EntityDistance (_ScriptName1, _ScriptName2, _Relation, _Distance)
-source/qsb.lua.html#3762
-
-Eine Entfernung zwischen zwei Entities muss erreicht werden.
-
- Je nach angegebener Relation muss die Entfernung unter- oder überschritten
- werden, um den Quest zu gewinnen.
-
-
-
-
-
-
-### Goal_KnightDistance (_ScriptName, _Disctande)
-source/qsb.lua.html#3843
-
-Der Primary Knight des angegebenen Spielers muss sich dem Ziel nähern.
-
- Die Distanz, die unterschritten werden muss, kann frei bestimmt werden.
- Wird die Distanz 0 belassen, wird sie automatisch 2500.
-
-
-
-
-
-
-### Goal_UnitsOnTerritory (_Territory, _PlayerID, _Category, _Relation, _Amount)
-source/qsb.lua.html#3896
-
-Eine bestimmte Anzahl an Einheiten einer Kategorie muss sich auf dem
- Territorium befinden.
-
- Es kann entweder gefordert werden, weniger als die angegebene Menge auf
- dem Territorium zu haben (z.B. "<"" 1 für 0) oder mindestens so
- viele Entities (z.B. ">=" 5 für mindestens 5).
-
-
-
-
-
-
-### Goal_ActivateBuff (_PlayerID, _Buff)
-source/qsb.lua.html#4042
-
-Der angegebene Spieler muss einen Buff aktivieren.
-
- <u>Buffs "Aufstieg eines Königreich"</u>
- <li>Buff_Spice: Salz</li>
- <li>Buff_Colour: Farben</li>
- <li>Buff_Entertainers: Entertainer anheuern</li>
- <li>Buff_FoodDiversity: Vielfältige Nahrung</li>
- <li>Buff_ClothesDiversity: Vielfältige Kleidung</li>
- <li>Buff_HygieneDiversity: Vielfältige Hygiene</li>
- <li>Buff_EntertainmentDiversity: Vielfältige Unterhaltung</li>
- <li>Buff_Sermon: Predigt halten</li>
- <li>Buff_Festival: Fest veranstalten</li>
- <li>Buff_ExtraPayment: Bonussold auszahlen</li>
- <li>Buff_HighTaxes: Hohe Steuern verlangen</li>
- <li>Buff_NoPayment: Sold streichen</li>
- <li>Buff_NoTaxes: Keine Steuern verlangen</li>
- <br/>
- <u>Buffs "Reich des Ostens"</u>
- <li>Buff_Gems: Edelsteine</li>
- <li>Buff_MusicalInstrument: Musikinstrumente</li>
- <li>Buff_Olibanum: Weihrauch</li>
-
-
-
-
-
-
-### Goal_BuildRoad (_Position1, _Position2, _OnlyRoads)
-source/qsb.lua.html#4173
-
-Zwei Punkte auf der Spielwelt müssen mit einer Straße verbunden werden.
-
-
-
-
-
-### Goal_BuildWall (_PlayerID, _Position1, _Position2)
-source/qsb.lua.html#4248
-
-Eine Mauer muss gebaut werden um die Bewegung eines Spielers einzuschränken.
-
- Einschränken bedeutet, dass sich der angegebene Spieler nicht von Punkt A
- nach Punkt B bewegen kann, weil eine Mauer im Weg ist. Die Punkte sind
- frei wählbar. In den meisten Fällen reicht es, Marktplätze anzugeben.
-
- Beispiel: Spieler 3 ist der Feind von Spieler 1, aber Bekannt mit Spieler 2.
- Wenn er sich nicht mehr zwischen den Marktplätzen von Spieler 1 und 2
- bewegen kann, weil eine Mauer dazwischen ist, ist das Ziel erreicht.
-
- <b>Achtung:</b> Bei Monsun kann dieses Ziel fälschlicher Weise als erfüllt
- gewertet werden, wenn der Weg durch Wasser blockiert wird!
-
-
-
-
-
-
-### Goal_Claim (_Territory)
-source/qsb.lua.html#4341
-
-Ein bestimmtes Territorium muss vom Auftragnehmer eingenommen werden.
-
-
-
-
-
-### Goal_ClaimXTerritories (_Amount)
-source/qsb.lua.html#4386
-
-Der Auftragnehmer muss eine Menge an Territorien besitzen.
- Das Heimatterritorium des Spielers wird mitgezählt!
-
-
-
-
-
-
-### Goal_Create (_Type, _Amount, _Territory)
-source/qsb.lua.html#4432
-
-Der Auftragnehmer muss auf dem Territorium einen Entitytyp erstellen.
-
- Dieses Behavior eignet sich für Aufgaben vom Schlag "Baue X Getreidefarmen
- Auf Territorium >".
-
-
-
-
-
-
-### Goal_Produce (_Type, _Amount)
-source/qsb.lua.html#4483
-
-Der Auftragnehmer muss eine Menge von Rohstoffen produzieren.
-
-
-
-
-
-### Goal_GoodAmount (_Type, _Amount, _Relation)
-source/qsb.lua.html#4530
-
-Der Spieler muss eine bestimmte Menge einer Ware erreichen.
-
-
-
-
-
-### Goal_SatisfyNeed (_PlayerID, _Need)
-source/qsb.lua.html#4602
-
-Die Siedler des Spielers dürfen nicht aufgrund des Bedürfnisses streiken.
-
- <u>Bedürfnisse</u>
- <ul>
- <li>Clothes: Kleidung</li>
- <li>Entertainment: Unterhaltung</li>
- <li>Nutrition: Nahrung</li>
- <li>Hygiene: Hygiene</li>
- <li>Medicine: Medizin</li>
- </ul>
-
-
-
-
-
-
-### Goal_SettlersNumber (_Amount, _PlayerID)
-source/qsb.lua.html#4663
-
-Der angegebene Spieler muss eine Menge an Siedlern in der Stadt haben.
-
-
-
-
-
-### Goal_Spouses (_Amount)
-source/qsb.lua.html#4707
-
-Der Auftragnehmer muss eine Menge von Ehefrauen in der Stadt haben.
-
-
-
-
-
-### Goal_SoldierCount (_PlayerID, _Relation, _Amount)
-source/qsb.lua.html#4759
-
-Ein Spieler muss eine Menge an Soldaten haben.
-
- <u>Relationen</u>
- <ul>
- <li>>= - Anzahl als Mindestmenge</li>
- <li>< - Weniger als Anzahl</li>
- </ul>
-
- Dieses Behavior kann verwendet werden um die Menge an feindlichen
- Soldaten zu zählen oder die Menge an Soldaten des Spielers.
-
-
-
-
-
-
-### Goal_KnightTitle (_Title)
-source/qsb.lua.html#4895
-
-Der Auftragnehmer muss wenigstens einen bestimmten Titel erreichen.
-
- Folgende Titel können verwendet werden:
- <table border="1">
- <tr>
- <td><b>Titel</b></td>
- <td><b>Übersetzung</b></td>
- </tr>
- <tr>
- <td>Knight</td>
- <td>Ritter</td>
- </tr>
- <tr>
- <td>Mayor</td>
- <td>Landvogt</td>
- </tr>
- <tr>
- <td>Baron</td>
- <td>Baron</td>
- </tr>
- <tr>
- <td>Earl</td>
- <td>Graf</td>
- </tr>
- <tr>
- <td>Marquees</td>
- <td>Marktgraf</td>
- </tr>
- <tr>
- <td>Duke</td>
- <td>Herzog</td>
- </tr>
- </tr>
- <tr>
- <td>Archduke</td>
- <td>Erzherzog</td>
- </tr>
- <table>
-
-
-
-
-
-
-### Goal_Festivals (_PlayerID, _Amount)
-source/qsb.lua.html#4947
-
-Der angegebene Spieler muss mindestens die Menge an Festen feiern.
-
- Ein Fest wird gewertet, sobald die Metfässer auf dem Markt erscheinen. Diese
- Metfässer erscheinen im normalen Spielverlauf nur durch ein Fest!
-
- <b>Achtung</b>: Wenn ein Spieler aus einem anderen Grund Metfässer besitzt,
- wird dieses Behavior nicht mehr richtig funktionieren!
-
-
-
-
-
-
-### Goal_Capture (_ScriptName)
-source/qsb.lua.html#5047
-
-Der Auftragnehmer muss eine Einheit gefangen nehmen.
-
-
-
-
-
-### Goal_CaptureType (_Typ, _Amount, _PlayerID)
-source/qsb.lua.html#5109
-
-Der Auftragnehmer muss eine Menge von Einheiten eines Typs von einem
- Spieler gefangen nehmen.
-
-
-
-
-
-### Goal_Protect (_ScriptName)
-source/qsb.lua.html#5191
-
-Der Auftragnehmer muss das angegebene Entity beschützen.
-
- Wird ein Wagen zerstört oder in das Lagerhaus / die Burg eines Feindes
- gebracht, schlägt das Ziel fehl.
-
-
-
-
-
-
-### Goal_Refill (_ScriptName)
-source/qsb.lua.html#5266
-
-Der Auftragnehmer muss eine Mine mit einem Geologen wieder auffüllen.
-
- <b>Achtung</b>: Dieses Behavior ist nur in "Reich des Ostens" verfügbar.
-
-
-
-
-
-
-### Goal_ResourceAmount (_ScriptName, _Relation, _Amount)
-source/qsb.lua.html#5321
-
-Eine bestimmte Menge an Rohstoffen in einer Mine muss erreicht werden.
-
- Dieses Behavior eignet sich besonders für den Einsatz als versteckter
- Quest um eine Reaktion auszulösen, wenn z.B. eine Mine leer ist.
-
- <u>Relationen</u>
- <ul>
- <li>> - Mehr als Anzahl</li>
- <li>< - Weniger als Anzahl</li>
- </ul>
-
-
-
-
-
-
-### Goal_InstantFailure ()
-source/qsb.lua.html#5395
-
-Der Quest schlägt sofort fehl.
-
-
-
-
-
-### Goal_InstantSuccess ()
-source/qsb.lua.html#5421
-
-Der Quest wird sofort erfüllt.
-
-
-
-
-
-### Goal_NoChange ()
-source/qsb.lua.html#5450
-
-Der Zustand des Quests ändert sich niemals  Wenn ein Zeitlimit auf dem Quest liegt, wird dieses Behavior nicht
- fehlschlagen sondern automatisch erfüllt.
-
-
-
-
-
-
-### Goal_MapScriptFunction (_FunctionName)
-source/qsb.lua.html#5489
-
-Führt eine Funktion im Skript als Goal aus.
-
- Die Funktion muss entweder true, false oder nichts zurückgeben.
- <ul>
- <li>true: Erfolgreich abgeschlossen</li>
- <li>false: Fehlschlag</li>
- <li>nichts: Zustand unbestimmt</li>
- </ul>
-
- Anstelle eines Strings kann beim Einsatz im Skript eine Funktionsreferenz
- übergeben werden. In diesem Fall werden alle weiteren Parameter direkt an
- die Funktion weitergereicht.
-
-
-
-
-
-
-### Goal_CustomVariables (_Name, _Relation, _Value)
-source/qsb.lua.html#5562
-
-Eine benutzerdefinierte Variable muss einen bestimmten Wert haben.
-
- Custom Variables können ausschließlich Zahlen enthalten. Bevor eine
- Variable in einem Goal abgefragt werden kann, muss sie zuvor mit
- Reprisal_CustomVariables oder Reward_CutsomVariables initialisiert
- worden sein.
-
- <p>Vergleichsoperatoren</p>
- <ul>
- <li>== - Werte müssen gleich sein</li>
- <li>~= - Werte müssen ungleich sein</li>
- <li>> - Variablenwert größer Vergleichswert</li>
- <li>>= - Variablenwert größer oder gleich Vergleichswert</li>
- <li>< - Variablenwert kleiner Vergleichswert</li>
- <li><= - Variablenwert kleiner oder gleich Vergleichswert</li>
- </ul>
-
-
-
-
-
-
-### Goal_TributeDiplomacy (_GoldAmount, _Periode, _Time, _StartMsg, _SuccessMsg, _FailureMsg, _Restart)
-source/qsb.lua.html#5672
-
-Der Spieler kann durch regelmäßiges Begleichen eines Tributes bessere
- Diplomatie zu einem Spieler erreichen.
-
- Die Zeit zum Bezahlen des Tributes muss immer kleiner sein als die
- Wiederholungsperiode.
-
- <b>Hinweis</b>: Je mehr Zeit sich der Spieler lässt um den Tribut zu
- begleichen, desto mehr wird sich der Start der nächsten Periode verzögern.
-
-
-
-
-
-
-### Goal_TributeClaim (_Territory, _PlayerID, _Cost, _Periode, _Time, _StartMsg, _SuccessMsg, _FailMsg, _HowOften, _OtherOwner, _Abort)
-source/qsb.lua.html#5865
-
-Erlaubt es dem Spieler ein Territorium zu "mieten".
-
- Zerstört der Spieler den Außenposten, schlägt der Quest fehl und das
- Territorium wird an den Vermieter übergeben. Wenn der Spieler die Pacht
- nicht bezahlt, geht der Besitz an den Vermieter über.
-
- Die Zeit zum Bezahlen des Tributes muss immer kleiner sein als die
- Wiederholungsperiode.
-
- <b>Hinweis</b>: Je mehr Zeit sich der Spieler lässt um den Tribut zu
- begleichen, desto mehr wird sich der Start der nächsten Periode verzögern.
-
-
-
-
-
-
-### Reprisal_ObjectDeactivate (_ScriptName)
-source/qsb.lua.html#6125
-
-Deaktiviert ein interaktives Objekt.
-
-
-
-
-
-### Reprisal_ObjectActivate (_ScriptName, _State)
-source/qsb.lua.html#6189
-
-Aktiviert ein interaktives Objekt.
-
- Der Status bestimmt, wie das Objekt aktiviert wird.
- <ul>
- <li>0: Kann nur mit Helden aktiviert werden</li>
- <li>1: Kann immer aktiviert werden</li>
- <li>2: Kann niemals aktiviert werden</li>
- </ul>
-
-
-
-
-
-
-### Reprisal_DiplomacyDecrease ()
-source/qsb.lua.html#6255
-
-Der diplomatische Status zwischen Sender und Empfänger verschlechtert sich
- um eine Stufe.
-
-
-
-
-
-### Reprisal_Diplomacy (_Party1, _Party2, _State)
-source/qsb.lua.html#6300
-
-Änder den Diplomatiestatus zwischen zwei Spielern.
-
-
-
-
-
-### Reprisal_DestroyEntity (_ScriptName)
-source/qsb.lua.html#6364
-
-Ein benanntes Entity wird entfernt.
-
- <b>Hinweis</b>: Das Entity wird durch ein XD_ScriptEntity ersetzt. Es
- behält Name, Besitzer und Ausrichtung.
-
-
-
-
-
-
-### Reprisal_DestroyEffect (_EffectName)
-source/qsb.lua.html#6413
-
-Zerstört einen über ein Behavior erzeugten Effekt.
-
-
-
-
-
-### Reprisal_Defeat ()
-source/qsb.lua.html#6462
-
-Der Spieler verliert das Spiel.
-
-
-
-
-
-### Reprisal_FakeDefeat ()
-source/qsb.lua.html#6490
-
-Zeigt die Niederlagedekoration am Quest an.
-
- Es handelt sich dabei um reine Optik! Der Spieler wird nicht verlieren.
-
-
-
-
-
-
-### Reprisal_ReplaceEntity (_Entity, _Type, _Owner)
-source/qsb.lua.html#6523
-
-Ein Entity wird durch ein neues anderen Typs ersetzt.
-
- Das neue Entity übernimmt Skriptname, Besitzer  und Ausrichtung des
- alten Entity.
-
-
-
-
-
-
-### Reprisal_QuestRestart (_QuestName)
-source/qsb.lua.html#6614
-
-Startet einen Quest neu.
-
-
-
-
-
-### Reprisal_QuestFailure (_QuestName)
-source/qsb.lua.html#6663
-
-Lässt einen Quest fehlschlagen.
-
-
-
-
-
-### Reprisal_QuestSuccess (_QuestName)
-source/qsb.lua.html#6712
-
-Wertet einen Quest als erfolgreich.
-
-
-
-
-
-### Reprisal_QuestActivate (_QuestName)
-source/qsb.lua.html#6761
-
-Triggert einen Quest.
-
-
-
-
-
-### Reprisal_QuestInterrupt (_QuestName)
-source/qsb.lua.html#6812
-
-Unterbricht einen Quest.
-
-
-
-
-
-### Reprisal_QuestForceInterrupt (_QuestName, _EndetQuests)
-source/qsb.lua.html#6869
-
-Unterbricht einen Quest, selbst wenn dieser noch nicht ausgelöst wurde.
-
-
-
-
-
-### Reprisal_CustomVariables (_Name, _Operator, _Value)
-source/qsb.lua.html#6958
-
-Ändert den Wert einer benutzerdefinierten Variable.
-
- Benutzerdefinierte Variablen können ausschließlich Zahlen sein. Nutze
- dieses Behavior bevor die Variable in einem Goal oder Trigger abgefragt
- wird, um sie zu initialisieren!
-
- <p>Operatoren</p>
- <ul>
- <li>= - Variablenwert wird auf den Wert gesetzt</li>
- <li>- - Variablenwert mit Wert Subtrahieren</li>
- <li>+ - Variablenwert mit Wert addieren</li>
- <li>* - Variablenwert mit Wert multiplizieren</li>
- <li>/ - Variablenwert mit Wert dividieren</li>
- <li>^ - Variablenwert mit Wert potenzieren</li>
- </ul>
-
-
-
-
-
-
-### Reprisal_MapScriptFunction (_Function)
-source/qsb.lua.html#7051
-
-Führt eine Funktion im Skript als Reprisal aus.
-
- Wird ein Funktionsname als String übergeben, wird die Funktion mit den
- Daten des Behavors und des zugehörigen Quest aufgerufen (Standard).
-
- Wird eine Funktionsreferenz angegeben, wird die Funktion zusammen mit allen
- optionalen Parametern aufgerufen, als sei es ein gewöhnlicher Aufruf im
- Skript.
- <pre> Reprisal_MapScriptFunction(ReplaceEntity, "block", Entities.XD_ScriptEntity);
- -- entspricht: ReplaceEntity("block", Entities.XD_ScriptEntity);</pre>
- <b>Achtung:</b> Nicht über den Assistenten verfügbar!
-
-
-
-
-
-
-### Reprisal_Technology (_PlayerID, _Lock, _Technology)
-source/qsb.lua.html#7110
-
-Erlaubt oder verbietet einem Spieler ein Recht.
-
-
-
-
-
-### Reprisal_Technology (_PlayerID, _Lock, _Technology)
-source/qsb.lua.html#7195
-
-Erlaubt oder verbietet einem Spieler ein Recht.
-
-
-
-
-
-### Trigger_PlayerDiscovered (_PlayerID)
-source/qsb.lua.html#10220
-
-Starte den Quest, wenn ein anderer Spieler entdeckt wurde.
-
- Ein Spieler ist dann entdeckt, wenn sein Heimatterritorium aufgedeckt wird.
-
-
-
-
-
-
-### Trigger_OnDiplomacy (_PlayerID, _State)
-source/qsb.lua.html#10259
-
-Starte den Quest, wenn zwischen dem Empfänger und der angegebenen Partei
- der geforderte Diplomatiestatus herrscht.
-
-
-
-
-
-### Trigger_OnNeedUnsatisfied (_PlayerID, _Need, _Amount)
-source/qsb.lua.html#10301
-
-Starte den Quest, sobald ein Bedürfnis nicht erfüllt wird.
-
-
-
-
-
-### Trigger_OnResourceDepleted (_ScriptName)
-source/qsb.lua.html#10362
-
-Startet den Quest, wenn die angegebene Mine erschöpft ist.
-
-
-
-
-
-### Trigger_OnAmountOfGoods (_PlayerID, _Type, _Amount)
-source/qsb.lua.html#10407
-
-Startet den Quest, sobald der angegebene Spieler eine Menge an Rohstoffen
- im Lagerhaus hat.
-
-
-
-
-
-### Trigger_OnQuestActive (_QuestName, _Time)
-source/qsb.lua.html#10478
-
-Startet den Quest, sobald ein anderer aktiv ist.
-
-
-
-
-
-### Trigger_OnQuestFailure (_QuestName, _Time)
-source/qsb.lua.html#10585
-
-Startet einen Quest, sobald ein anderer fehlschlägt.
-
-
-
-
-
-### Trigger_OnQuestNotTriggered (_QuestName)
-source/qsb.lua.html#10683
-
-Startet einen Quest, wenn ein anderer noch nicht ausgelöst wurde.
-
-
-
-
-
-### Trigger_OnQuestInterrupted (_QuestName, _Time)
-source/qsb.lua.html#10739
-
-Startet den Quest, sobald ein anderer unterbrochen wurde.
-
-
-
-
-
-### Trigger_OnQuestOver (_QuestName, _Time)
-source/qsb.lua.html#10841
-
-Startet den Quest, sobald ein anderer bendet wurde.
-
- Dabei ist das Resultat egal. Der Quest kann entweder erfolgreich beendet
- wurden oder fehlgeschlagen sein.
-
-
-
-
-
-
-### Trigger_OnQuestSuccess (_QuestName, _Time)
-source/qsb.lua.html#10940
-
-Startet den Quest, sobald ein anderer Quest erfolgreich abgeschlossen wurde.
-
-
-
-
-
-### Trigger_CustomVariables (_Name, _Relation, _Value)
-source/qsb.lua.html#11046
-
-Startet den Quest, wenn eine benutzerdefinierte Variable einen bestimmten
- Wert angenommen hat.
-
- Benutzerdefinierte Variablen müssen Zahlen sein. Bevor eine
- Variable in einem Goal abgefragt werden kann, muss sie zuvor mit
- Reprisal_CustomVariables oder Reward_CutsomVariables initialisiert
- worden sein.
-
-
-
-
-
-
-### Trigger_AlwaysActive ()
-source/qsb.lua.html#11132
-
-Startet den Quest sofort.
-
-
-
-
-
-### Trigger_OnMonth (_Month)
-source/qsb.lua.html#11160
-
-Startet den Quest im angegebenen Monat.
-
-
-
-
-
-### Trigger_OnMonsoon ()
-source/qsb.lua.html#11221
-
-Startet den Quest sobald der Monsunregen einsetzt.
-
- <b>Achtung:</b> Dieses Behavior ist nur für Reich des Ostens verfügbar.
-
-
-
-
-
-
-### Trigger_Time (_Time)
-source/qsb.lua.html#11258
-
-Startet den Quest sobald der Timer abgelaufen ist.
-
- Der Timer zählt immer vom Start der Map an.
-
-
-
-
-
-
-### Trigger_OnWaterFreezes ()
-source/qsb.lua.html#11293
-
-Startet den Quest sobald das Wasser gefriert.
-
-
-
-
-
-### Trigger_NeverTriggered ()
-source/qsb.lua.html#11328
-
-Startet den Quest niemals.
-
- Quests, für die dieser Trigger gesetzt ist, müssen durch einen anderen
- Quest über Reward_QuestActive oder Reprisal_QuestActive gestartet werden.
-
-
-
-
-
-
-### Trigger_OnAtLeastOneQuestFailure (_QuestName1, _QuestName2)
-source/qsb.lua.html#11359
-
-Startet den Quest, sobald wenigstens einer von zwei Quests fehlschlägt.
-
-
-
-
-
-### Trigger_OnAtLeastOneQuestSuccess (_QuestName1, _QuestName2)
-source/qsb.lua.html#11426
-
-Startet den Quest, sobald wenigstens einer von zwei Quests erfolgreich ist.
-
-
-
-
-
-### Trigger_OnAtLeastXOfYQuestsSuccess (_MinAmount, _QuestAmount, _Quest1, _Quest2, _Quest3, _Quest4, _Quest5)
-source/qsb.lua.html#11498
-
-Startet den Quest, sobald mindestens X von Y Quests erfolgreich sind.
-
-
-
-
-
-### Trigger_MapScriptFunction (_FunctionName)
-source/qsb.lua.html#11602
-
-Führt eine Funktion im Skript als Trigger aus.
-
- Die Funktion muss entweder true or false zurückgeben.
-
- Nur Skipt: Wird statt einem Funktionsnamen (String) eine Funktionsreferenz
- übergeben, werden alle weiteren Parameter an die Funktion weitergereicht.
-
-
-
-
-
-
-### Trigger_OnEffectDestroyed (_EffectName)
-source/qsb.lua.html#11659
-
-Startet den Quest, sobald ein Effekt zerstört wird oder verschwindet.
-
- <b>Achtung</b>: Das Behavior kann nur auf Effekte angewand werden, die
- über Effekt-Behavior erzeugt wurden.
-
-
-
-
-
-
-### QSB.ScriptingValue
-source/qsb.lua.html#12250
-
-Liste der unterstützten Scripting Values.
-
- <ul>
- <li><b>QSB.ScriptingValue.Destination.X</b><br>
- Gibt die Z-Koordinate des Bewegungsziels als Float zurück.</li>
- <li><b>QSB.ScriptingValue.Destination.Y</b><br>
- Gibt die Y-Koordinate des Bewegungsziels als Float zurück.</li>
- <li><b>QSB.ScriptingValue.Health</b><br>
- Setzt die Gesundheit eines Entity ohne Folgeaktionen zu triggern.</li>
- <li><b>QSB.ScriptingValue.Player</b><br>
- Setzt den Besitzer des Entity ohne Plausibelitätsprüfungen.</li>
- <li><b>QSB.ScriptingValue.Size</b><br>
- Setzt den Größenfaktor eines Entities als Float.</li>
- <li><b>QSB.ScriptingValue.Visible</b><br>
- Sichtbarkeit eines Entities abfragen (801280 == sichtbar)</li>
- <li><b>QSB.ScriptingValue.NPC</b><br>
- NPC-Flag eines Siedlers setzen (0 = inaktiv, 1 - 4 = aktiv)</li>
- </ul>
-
-
-
-
-
-### API.GetInteger (_Entity, _SV)
-source/qsb.lua.html#12263
-
-Gibt den Wert auf dem übergebenen Index für das Entity zurück.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> PlayerID = API.GetInteger(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Player);</pre>
-
-
-</ul>
-
-
-### API.GetFloat (_Entity, _SV)
-source/qsb.lua.html#12282
-
-Gibt den Wert auf dem übergebenen Index für das Entity zurück.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Size = API.GetFloat(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Size);</pre>
-
-
-</ul>
-
-
-### API.SetInteger (_Entity, _SV, _Value)
-source/qsb.lua.html#12302
-
-Setzt den Wert auf dem übergebenen Index für das Entity.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.SetInteger(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Player, <span class="number">2</span>);</pre>
-
-
-</ul>
-
-
-### API.SetFloat (_Entity, _SV, _Value)
-source/qsb.lua.html#12321
-
-Setzt den Wert auf dem übergebenen Index für das Entity.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.SetFloat(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Size, <span class="number">1.5</span>);</pre>
-
-
-</ul>
-
-
-### API.ConvertIntegerToFloat (_Value)
-source/qsb.lua.html#12339
-
-Konvertirert den Wert in eine Ganzzahl.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Converted = API.ConvertIntegerToFloat(Value)</pre>
-
-
-</ul>
-
-
-### API.ConvertFloatToInteger (_Value)
-source/qsb.lua.html#12353
-
-Konvertirert den Wert in eine Gleitkommazahl.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> Converted = API.ConvertFloatToInteger(Value)</pre>
-
-
-</ul>
-
-
-### API.DisableAutoSave (_Flag)
-source/qsb.lua.html#13197
-
-Deaktiviert das automatische Speichern der History Edition.
-
-
-
-
-
-### API.DisableSaving (_Flag)
-source/qsb.lua.html#13212
-
-Deaktiviert das Speichern des Spiels.
-
-
-
-
-
-### API.DisableLoading (_Flag)
-source/qsb.lua.html#13221
-
-Deaktiviert das Laden von Spielständen.
-
-
-
-
-
-### API.Localize (_Text)
-source/qsb.lua.html#13514
-
-Ermittelt den lokalisierten Text anhand der eingestellten Sprache der QSB.
-
- Wird ein normaler String übergeben, wird dieser sofort zurückgegeben.
- Bei einem Table mit einem passenden Sprach-Key (de, en, fr, ...) wird die
- entsprechende Sprache zurückgegeben. Sollte ein Nested Table übergeben
- werden, werden alle Texte innerhalb des Tables rekursiv übersetzt als Table
- zurückgegeben. Alle anderen Werte sind nicht in der Rückgabe enthalten.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #1: Table lokalisieren
-</span><span class="keyword">local</span> Text = API.Localize({de = <span class="string">"Deutsch"</span>, en = <span class="string">"English"</span>});
-<span class="comment">-- Rückgabe: "Deutsch"</span></pre></li>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #2: Mehrstufige (Nested) Tables
-</span><span class="comment">-- (Nested Tables sind in dem Fall mit Vorsicht zu genießen!)
-</span>API.Localize{{de = <span class="string">"Deutsch"</span>, en = <span class="string">"English"</span>}, {{<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">4</span>, de = <span class="string">"A"</span>, en = <span class="string">"B"</span>}}}
-<span class="comment">-- Rückgabe: {"Deutsch", {"A"}}</span></pre></li>
-
-
-</ul>
-
-
-### API.Note (_Text)
-source/qsb.lua.html#13533
-
-Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
- Bildschirm und ist nicht statisch.
-
- <i>Platzhalter werden automatisch im aufrufenden Environment ersetzt.</i><br>
- <i>Multilinguale Texte werden automatisch im aufrufenden Environment übersetzt.</i>
-
- <b>Hinweis:</b> Texte werden automatisch lokalisiert und Platzhalter ersetzt.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.Note(<span class="string">"Das ist eine flüchtige Information!"</span>);</pre>
-
-
-</ul>
-
-
-### API.StaticNote (_Text)
-source/qsb.lua.html#13557
-
-Schreibt eine Nachricht in das Debug Window.  Der Text erscheint links am
- Bildschirm und verbleibt dauerhaft am Bildschirm.
-
- <i>Platzhalter werden automatisch im aufrufenden Environment ersetzt.</i><br>
- <i>Multilinguale Texte werden automatisch im aufrufenden Environment übersetzt.</i>
-
- <b>Hinweis:</b> Texte werden automatisch lokalisiert und Platzhalter ersetzt.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.StaticNote(<span class="string">"Das ist eine dauerhafte Information!"</span>);</pre>
-
-
-</ul>
-
-
-### API.Message (_Text, _Sound)
-source/qsb.lua.html#13590
-
-Schreibt eine Nachricht unten in das Nachrichtenfenster.  Die Nachricht
- verschwindet nach einigen Sekunden.
-
- <i>Platzhalter werden automatisch im aufrufenden Environment ersetzt.</i><br>
- <i>Multilinguale Texte werden automatisch im aufrufenden Environment übersetzt.</i>
-
- <b>Hinweis:</b> Texte werden automatisch lokalisiert und Platzhalter ersetzt.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #1: Einfache Nachricht
-</span>API.Message(<span class="string">"Das ist eine Nachricht!"</span>);</pre></li>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #2: Nachricht und Ton
-</span>API.Message(<span class="string">"Das ist eine WERTVOLLE Nachricht!"</span>, <span class="string">"ui/menu_left_gold_pay"</span>);</pre></li>
-
-
-</ul>
-
-
-### API.ClearNotes ()
-source/qsb.lua.html#13615
-
-Löscht alle Nachrichten im Debug Window.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.ClearNotes();</pre>
-
-
-</ul>
-
-
-### API.ConvertPlaceholders (_Message)
-source/qsb.lua.html#13682
-
-Ersetzt alle Platzhalter im Text oder in der Table.
-
- Mögliche Platzhalter:
- <ul>
- <li>{n:xyz} - Ersetzt einen Skriptnamen mit dem zuvor gesetzten Wert.</li>
- <li>{t:xyz} - Ersetzt einen Typen mit dem zuvor gesetzten Wert.</li>
- <li>{v:xyz} - Ersetzt mit dem Inhalt der angegebenen Variable. Der Wert muss
- in der Umgebung vorhanden sein, in der er ersetzt wird.</li>
- </ul>
-
- Außerdem werden einige Standardfarben ersetzt.
- <pre>{COLOR}</pre>
- Ersetze {COLOR} in deinen Texten mit einer der gelisteten Farben.
-
- <table border="1">
- <tr><th><b>Platzhalter</b></th><th><b>Farbe</b></th><th><b>RGBA</b></th></tr>
-
- <tr><td>red</td>     <td>Rot</td>           <td>255,80,80,255</td></tr>
- <tr><td>blue</td>    <td>Blau</td>          <td>104,104,232,255</td></tr>
- <tr><td>yellow</td>  <td>Gelp</td>          <td>255,255,80,255</td></tr>
- <tr><td>green</td>   <td>Grün</td>          <td>80,180,0,255</td></tr>
- <tr><td>white</td>   <td>Weiß</td>          <td>255,255,255,255</td></tr>
- <tr><td>black</td>   <td>Schwarz</td>       <td>0,0,0,255</td></tr>
- <tr><td>grey</td>    <td>Grau</td>          <td>140,140,140,255</td></tr>
- <tr><td>azure</td>   <td>Azurblau</td>      <td>255,176,30,255</td></tr>
- <tr><td>orange</td>  <td>Orange</td>        <td>255,176,30,255</td></tr>
- <tr><td>amber</td>   <td>Bernstein</td>     <td>224,197,117,255</td></tr>
- <tr><td>violet</td>  <td>Violett</td>       <td>180,100,190,255</td></tr>
- <tr><td>pink</td>    <td>Rosa</td>          <td>255,170,200,255</td></tr>
- <tr><td>scarlet</td> <td>Scharlachrot</td>  <td>190,0,0,255</td></tr>
- <tr><td>magenta</td> <td>Magenta</td>       <td>190,0,89,255</td></tr>
- <tr><td>olive</td>   <td>Olivgrün</td>      <td>74,120,0,255</td></tr>
- <tr><td>sky</td>     <td>Himmelsblau</td>   <td>145,170,210,255</td></tr>
- <tr><td>tooltip</td> <td>Tooltip-Blau</td>  <td>51,51,120,255</td></tr>
- <tr><td>lucid</td>   <td>Transparent</td>   <td>0,0,0,0</td></tr>
- <tr><td>none</td>    <td>Standardfarbe</td> <td>(Abhängig vom Widget)</td></tr>
- </table>
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #1: Vordefinierte Farbe austauschen
-</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{scarlet}Dieser Text ist jetzt rot!"</span>);</pre></li>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #2: Skriptnamen austauschen
-</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{n:placeholder2} wurde ersetzt!"</span>);</pre></li>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #3: Typen austauschen
-</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{t:U_KnightHealing} wurde ersetzt!"</span>);</pre></li>
-
-
-<li><pre class="example"><span class="comment">-- Beispiel #4: Variable austauschen
-</span><span class="keyword">local</span> Replaced = API.ConvertPlaceholders(<span class="string">"{v:MyVariable.1.MyValue} wurde ersetzt!"</span>);</pre></li>
-
-
-</ul>
-
-
-### API.AddNamePlaceholder (_Name, _Replacement)
-source/qsb.lua.html#13710
-
-Fügt einen Platzhalter für den angegebenen Namen hinzu.
-
- Innerhalb des Textes wird der Plathalter wie folgt geschrieben:
- <pre>{n:SOME_NAME}</pre>
- SOME_NAME muss mit dem Namen ersetzt werden.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.AddNamePlaceholder(<span class="string">"Scriptname"</span>, <span class="string">"Horst"</span>);
-API.AddNamePlaceholder(<span class="string">"Scriptname"</span>, {de = <span class="string">"Kuchen"</span>, en = <span class="string">"Cake"</span>});</pre>
-
-
-</ul>
-
-
-### API.AddEntityTypePlaceholder (_Type, _Replacement)
-source/qsb.lua.html#13734
-
-Fügt einen Platzhalter für einen Entity-Typ hinzu.
-
- Innerhalb des Textes wird der Plathalter wie folgt geschrieben:
- <pre>{t:ENTITY_TYP}</pre>
- ENTITY_TYP muss mit einem Entity-Typ ersetzt werden. Der Typ wird ohne
- Entities. davor geschrieben.
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.AddNamePlaceholder(<span class="string">"U_KnightHealing"</span>, <span class="string">"Arroganze Ziege"</span>);
-API.AddNamePlaceholder(<span class="string">"B_Castle_SE"</span>, {de = <span class="string">"Festung des Bösen"</span>, en = <span class="string">"Fortress of Evil"</span>});</pre>
-
-
-</ul>
 
 

@@ -1,24 +1,31 @@
 # Module <code>qsb_2_npc</code>
-Der Held muss einen Nichtspielercharakter ansprechen.
- Es wird automatisch ein NPC erzeugt und überwacht, sobald der Quest
- aktiviert wurde. Ein NPC darf nicht auf geblocktem Gebiet stehen oder
- seine Enity-ID verändern.</p>
+Ermöglicht die Interaktion mit NPC-Charakteren.
+ Ein NPC ist ein Charakter, der durch den Helden eines Spielers angesprochen
+ werden kann. Auf das Ansprechen kann eine beliebige Aktion folgen. Mittels
+ einer Bedingung kann festgelegt werden, wer mit dem NPC sprechen kann und
+ unter welchen Umständen es nicht möglich ist.</p>
 
-<p> <b>Hinweis</b>: Jeder Siedler kann zu jedem Zeitpunkt nur <u>einen</u> NPC
- haben. Wird ein weiterer NPC zugewiesen, wird der alte überschrieben und
- der verknüpfte Quest funktioniert nicht mehr!
+<p> <b>Vorausgesetzte Module:</b>
+ <ul>
+ <li><a href="qsb.html">(0) Basismodul</a></li>
+ <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
+ </ul>
 
 ### QSB.ScriptEvents
-source/qsb_2_npc.lua.html#87
 
 Events, auf die reagiert werden kann.
+
+
+NpcInteraction
+
+
+  (Parameter: NpcEntityID, HeroEntityID)
 
 
 
 
 
 ### API.NpcCompose (_Data)
-source/qsb_2_npc.lua.html#179
 
 Erstellt einen neuen NPC für den angegebenen Siedler.
 
@@ -65,10 +72,22 @@ Erstellt einen neuen NPC für den angegebenen Siedler.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Definition des NPC
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -118,16 +137,27 @@ Erstellt einen neuen NPC für den angegebenen Siedler.
 
 
 ### API.NpcDispose (_Data)
-source/qsb_2_npc.lua.html#207
 
 Entfernt den NPC komplett vom Entity.  Das Entity bleibt dabei erhalten.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ NPC Table
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -137,8 +167,100 @@ Entfernt den NPC komplett vom Entity.  Das Entity bleibt dabei erhalten.
 </ul>
 
 
+### API.NpcIsActive (_Data)
+
+Prüft, ob der NPC gerade aktiv ist.
+
+
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ NPC Table
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">if</span> API.NpcIsActive(MyNpc) <span class="keyword">then</span></pre>
+
+
+</ul>
+
+
+### API.NpcTalkedTo (_Data, _Hero, _PlayerID)
+
+Prüft, ob ein NPC schon gesprochen hat und optional auch mit wem.
+
+
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+
+<pre><code> NPC Table
+</code></pre>
+
+
+
+_Hero
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> (Optional) Skriptname des Helden
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ (Optional) Spieler ID
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #1: Wurde mit NPC gesprochen
+</span><span class="keyword">if</span> API.NpcTalkedTo(MyNpc) <span class="keyword">then</span></pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #2: Spieler hat mit NPC gesprochen
+</span><span class="keyword">if</span> API.NpcTalkedTo(MyNpc, <span class="keyword">nil</span>, <span class="number">1</span>) <span class="keyword">then</span></pre></li>
+
+
+<li><pre class="example"><span class="comment">-- Beispiel #3: Held des Spielers hat mit NPC gesprochen
+</span><span class="keyword">if</span> API.NpcTalkedTo(MyNpc, <span class="string">"Marcus"</span>, <span class="number">1</span>) <span class="keyword">then</span></pre></li>
+
+
+</ul>
+
+
 ### API.NpcUpdate (_Data)
-source/qsb_2_npc.lua.html#283
 
 Aktualisiert die Daten des NPC.
 
@@ -189,10 +311,22 @@ Aktualisiert die Daten des NPC.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ NPC Table
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -209,50 +343,41 @@ API.NpcUpdate(MyNpc);</pre>
 </ul>
 
 
-### API.NpcIsActive (_Data)
-source/qsb_2_npc.lua.html#308
+### Goal_NPC (_NpcName, _HeroName)
 
-Prüft, ob der NPC gerade aktiv ist.
+Der Held muss einen Nichtspielercharakter ansprechen.
 
+ Es wird automatisch ein NPC erzeugt und überwacht, sobald der Quest
+ aktiviert wurde. Ein NPC darf nicht auf geblocktem Gebiet stehen oder
+ seine Enity-ID verändern.
 
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example"><span class="keyword">if</span> API.NpcIsActive(MyNpc) <span class="keyword">then</span></pre>
-
-
-</ul>
-
-
-### API.NpcTalkedTo (_Data, _Hero, _PlayerID)
-source/qsb_2_npc.lua.html#345
-
-Prüft, ob ein NPC schon gesprochen hat und optional auch mit wem.
+ <b>Hinweis</b>: Jeder Siedler kann zu jedem Zeitpunkt nur <u>einen</u> NPC
+ haben. Wird ein weiterer NPC zugewiesen, wird der alte überschrieben und
+ der verknüpfte Quest funktioniert nicht mehr!
 
 
 
+### Parameters:
 
 
-### Beispiel:
-<ul>
+_NpcName
 
 
-<li><pre class="example"><span class="comment">-- Beispiel #1: Wurde mit NPC gesprochen
-</span><span class="keyword">if</span> API.NpcTalkedTo(MyNpc) <span class="keyword">then</span></pre></li>
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
-<li><pre class="example"><span class="comment">-- Beispiel #2: Spieler hat mit NPC gesprochen
-</span><span class="keyword">if</span> API.NpcTalkedTo(MyNpc, <span class="keyword">nil</span>, <span class="number">1</span>) <span class="keyword">then</span></pre></li>
+  Skriptname des NPC
 
 
-<li><pre class="example"><span class="comment">-- Beispiel #3: Held des Spielers hat mit NPC gesprochen
-</span><span class="keyword">if</span> API.NpcTalkedTo(MyNpc, <span class="string">"Marcus"</span>, <span class="number">1</span>) <span class="keyword">then</span></pre></li>
+_HeroName
 
 
-</ul>
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ (optional) Skriptname des Helden
+
+
+
 
 

@@ -6,15 +6,47 @@ Stellt verschiedene Dialog- oder Textfenster zur Verfügung.
  </ul>
 
 ### API.DefineLanguage (_Shortcut, _Name, _Fallback)
-source/qsb_1_requester.lua.html#240
 
 Fügt eine neue Sprache zur Auswahl hinzu.
 
 
+### Parameters:
+
+
+_Shortcut
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Kürzel der Sprache (vgl. de, en, ...)
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code> Anzeigename der Sprache
+</code></pre>
+
+
+
+_Fallback
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Kürzel der Ausweichsprache
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -25,7 +57,6 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 
 
 ### API.DialogInfoBox (_PlayerID, _Title, _Text, _Action)
-source/qsb_1_requester.lua.html#81
 
 Öffnet einen Info-Dialog.  Sollte bereits ein Dialog zu sehen sein, wird
  der Dialog der Dialogwarteschlange hinzugefügt.
@@ -36,10 +67,52 @@ source/qsb_1_requester.lua.html#81
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ (Optional) Empfangender Spieler
+
+
+_Title
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code>Titel des Dialog
+</code></pre>
+
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Text des Dialog
+</code></pre>
+
+
+
+_Action
+
+
+   Funktionsreferenz
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -50,17 +123,28 @@ source/qsb_1_requester.lua.html#81
 
 
 ### API.DialogLanguageSelection (_PlayerID)
-source/qsb_1_requester.lua.html#201
 
 Öffnet den Dialog für die Auswahl der Sprache.  Deutsch, Englisch und
  Französisch sind vorkonfiguriert.
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ (optional) Nur für diesen Spieler anzeigen
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -74,7 +158,6 @@ source/qsb_1_requester.lua.html#201
 
 
 ### API.DialogRequestBox (_PlayerID, _Title, _Text, _Action, _OkCancel)
-source/qsb_1_requester.lua.html#123
 
 Öffnet einen Ja-Nein-Dialog.  Sollte bereits ein Dialog zu sehen sein, wird
  der Dialog der Dialogwarteschlange hinzugefügt.
@@ -87,10 +170,61 @@ source/qsb_1_requester.lua.html#123
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ (Optional) Empfangender Spieler
+
+
+_Title
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code>Titel des Dialog
+</code></pre>
+
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Text des Dialog
+</code></pre>
+
+
+
+_Action
+
+
+   Funktionsreferenz
+
+
+_OkCancel
+
+
+<span class="type">boolean</span>
+
+
+ Okay/Abbrechen statt Ja/Nein
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -104,7 +238,6 @@ API.DialogRequestBox(<span class="string">"Frage"</span>, <span class="string">"
 
 
 ### API.DialogSelectBox (_PlayerID, _Title, _Text, _Action, _List)
-source/qsb_1_requester.lua.html#167
 
 Öffnet einen Auswahldialog.  Sollte bereits ein Dialog zu sehen sein, wird
  der Dialog der Dialogwarteschlange hinzugefügt.
@@ -117,10 +250,55 @@ source/qsb_1_requester.lua.html#167
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ (Optional) Empfangender Spieler
+
+
+_Title
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Titel des Dialog
+
+
+_Text
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Text des Dialog
+
+
+_Action
+
+
+ Funktionsreferenz
+
+
+_List
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+   Liste der Optionen
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -135,7 +313,6 @@ API.DialogSelectBox(<span class="string">"Auswahl"</span>, <span class="string">
 
 
 ### API.TextWindow (_Caption, _Content, _PlayerID)
-source/qsb_1_requester.lua.html#44
 
 Öffnet ein einfaches Textfenster mit dem angegebenen Text.
 
@@ -148,10 +325,40 @@ source/qsb_1_requester.lua.html#44
 
 
 
+### Parameters:
+
+
+_Caption
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Titel des Fenster
+
+
+_Content
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Inhalt des Fenster
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Spieler, der das Fenster sieht
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 

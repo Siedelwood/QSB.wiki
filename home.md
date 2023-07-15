@@ -1,7 +1,5 @@
 # QSB Doku
 
-
-
 ## QSB-Dokumentation
 
 [QSB-Dokumentation](https://github.com/Siedelwood/QSB/wiki/qsb)

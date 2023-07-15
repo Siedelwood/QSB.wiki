@@ -15,7 +15,6 @@ Es können Schatztruhen und Ruinen mit Inhalten bestückt werden.
  </ul>
 
 ### API.CreateRandomChest (_Name, _Good, _Min, _Max, _Condition, _Action)
-source/qsb_4_iotreasure.lua.html#53
 
 Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
  des angegebenen Typs.
@@ -25,10 +24,82 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code>  Name der zu ersetzenden Script Entity
+</code></pre>
+
+
+
+_Good
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>  Warentyp
+</code></pre>
+
+
+
+_Min
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Mindestmenge
+</code></pre>
+
+
+
+_Max
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   (Optional) Maximalmenge
+</code></pre>
+
+
+
+_Condition
+
+
+<span class="type">number</span>
+
+
+ (Optional) Bedingung zur Aktivierung
+
+
+_Action
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>(Optional) Aktion nach Aktivierung
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -50,15 +121,26 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 
 
 ### API.CreateRandomGoldChest (_Name)
-source/qsb_4_iotreasure.lua.html#165
 
 Erstellt eine Schatztruhe mit einer zufälligen Menge Gold.
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name der zu ersetzenden Script Entity
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -69,7 +151,6 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge Gold.
 
 
 ### API.CreateRandomLuxuryChest (_Name)
-source/qsb_4_iotreasure.lua.html#211
 
 Erstellt eine Schatztruhe mit zufälligen Luxusgütern.
 
@@ -78,10 +159,22 @@ Erstellt eine Schatztruhe mit zufälligen Luxusgütern.
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name der zu ersetzenden Script Entity
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -92,7 +185,6 @@ Erstellt eine Schatztruhe mit zufälligen Luxusgütern.
 
 
 ### API.CreateRandomResourceChest (_Name)
-source/qsb_4_iotreasure.lua.html#188
 
 Erstellt eine Schatztruhe mit zufälligen Gütern.
 
@@ -101,10 +193,22 @@ Erstellt eine Schatztruhe mit zufälligen Gütern.
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Name der zu ersetzenden Script Entity
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -115,7 +219,6 @@ Erstellt eine Schatztruhe mit zufälligen Gütern.
 
 
 ### API.CreateRandomTreasure (_Name, _Good, _Min, _Max, _Condition, _Action)
-source/qsb_4_iotreasure.lua.html#119
 
 Erstellt ein beliebiges IO mit einer zufälligen Menge an Waren
  des angegebenen Typs.
@@ -125,10 +228,82 @@ Erstellt ein beliebiges IO mit einer zufälligen Menge an Waren
 
 
 
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code>  Name des Script Entity
+</code></pre>
+
+
+
+_Good
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>  Warentyp
+</code></pre>
+
+
+
+_Min
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Mindestmenge
+</code></pre>
+
+
+
+_Max
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   (Optional) Maximalmenge
+</code></pre>
+
+
+
+_Condition
+
+
+<span class="type">number</span>
+
+
+ (Optional) Bedingung zur Aktivierung
+
+
+_Action
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>(Optional) Aktion nach Aktivierung
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 

@@ -6,7 +6,6 @@ Ermöglicht die Steuerung der Laufstärke und Ausgabe von Sounds.
  </ul>
 
 ### API.Play2DSound (_Sound, _PlayerID)
-source/qsb_1_sound.lua.html#118
 
 Spielt einen 2D-Sound aus dem Spiel ab.
 
@@ -26,10 +25,28 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 
 
+### Parameters:
+
+
+_Sound
 
 
 
-### Beispiel:
+<pre><code>Pfad des Sound
+</code></pre>
+
+
+
+_PlayerID
+
+
+ (Optional) ID des menschlichen Spielers
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -40,7 +57,6 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 
 
 ### API.Play3DSound (_Sound, _X, _Y, _Z, _PlayerID)
-source/qsb_1_sound.lua.html#161
 
 Spielt einen 3D-Sound aus dem Spiel ab.
 
@@ -60,10 +76,55 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 
 
+### Parameters:
+
+
+_Sound
 
 
 
-### Beispiel:
+<pre><code>Pfad des Sound
+</code></pre>
+
+
+
+_X
+
+
+
+<pre><code>    X-Position des Sound
+</code></pre>
+
+
+
+_Y
+
+
+
+<pre><code>    Y-Position des Sound
+</code></pre>
+
+
+
+_Z
+
+
+
+<pre><code>    Z-Position des Sound
+</code></pre>
+
+
+
+_PlayerID
+
+
+ (Optional) ID des menschlichen Spielers
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -74,17 +135,28 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 
 
 ### API.PlayVoice (_File)
-source/qsb_1_sound.lua.html#329
 
 Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
  werden um Geräusche abzuspielen.
 
 
 
+### Parameters:
+
+
+_File
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Abzuspielende Datei
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -95,7 +167,6 @@ Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
 
 
 ### API.SoundRestore ()
-source/qsb_1_sound.lua.html#311
 
 Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
@@ -103,7 +174,7 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -114,7 +185,6 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
 
 ### API.SoundSave ()
-source/qsb_1_sound.lua.html#295
 
 Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
 
@@ -122,7 +192,7 @@ Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -133,7 +203,6 @@ Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
 
 
 ### API.SoundSetAtmoVolume (_Volume)
-source/qsb_1_sound.lua.html#257
 
 Setzt die Lautstärke der Umgebung.
 
@@ -142,10 +211,19 @@ Setzt die Lautstärke der Umgebung.
 
 
 
+### Parameters:
+
+
+_Volume
+
+
+ Lautstärke
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -156,7 +234,6 @@ Setzt die Lautstärke der Umgebung.
 
 
 ### API.SoundSetMusicVolume (_Volume)
-source/qsb_1_sound.lua.html#215
 
 Setzt die Lautstärke der Musik.
 
@@ -165,10 +242,19 @@ Setzt die Lautstärke der Musik.
 
 
 
+### Parameters:
+
+
+_Volume
+
+
+ Lautstärke
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -179,7 +265,6 @@ Setzt die Lautstärke der Musik.
 
 
 ### API.SoundSetUIVolume (_Volume)
-source/qsb_1_sound.lua.html#278
 
 Setzt die Lautstärke des Interface.
 
@@ -188,10 +273,19 @@ Setzt die Lautstärke des Interface.
 
 
 
+### Parameters:
+
+
+_Volume
+
+
+ Lautstärke
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -202,7 +296,6 @@ Setzt die Lautstärke des Interface.
 
 
 ### API.SoundSetVoiceVolume (_Volume)
-source/qsb_1_sound.lua.html#236
 
 Setzt die Lautstärke der Stimmen.
 
@@ -211,10 +304,19 @@ Setzt die Lautstärke der Stimmen.
 
 
 
+### Parameters:
+
+
+_Volume
+
+
+ Lautstärke
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -225,7 +327,6 @@ Setzt die Lautstärke der Stimmen.
 
 
 ### API.SoundSetVolume (_Volume)
-source/qsb_1_sound.lua.html#194
 
 Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
  anderen Laufstärkeregler.
@@ -235,10 +336,19 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 
 
+### Parameters:
+
+
+_Volume
+
+
+ Lautstärke
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -249,7 +359,6 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 
 
 ### API.StartEventPlaylist (_Playlist, _PlayerID)
-source/qsb_1_sound.lua.html#62
 
 Startet eine Playlist, welche als XML angegeben ist.
 
@@ -293,10 +402,25 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 
 
+### Parameters:
+
+
+_Playlist
+
+
+ Pfad zur Playlist
+
+
+_PlayerID
+
+
+ (Optional) ID des menschlichen Spielers
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -307,15 +431,29 @@ Startet eine Playlist, welche als XML angegeben ist.
 
 
 ### API.StopEventPlaylist (_Playlist, _PlayerID)
-source/qsb_1_sound.lua.html#83
 
 Beendet eine Event Playlist.
 
 
+### Parameters:
+
+
+_Playlist
+
+
+ Pfad zur Playlist
+
+
+_PlayerID
+
+
+ (Optional) ID des menschlichen Spielers
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -326,7 +464,6 @@ Beendet eine Event Playlist.
 
 
 ### API.StopVoice ()
-source/qsb_1_sound.lua.html#346
 
 Stoppt alle als Stimme abgespielten aktiven Sounds.
 
@@ -334,7 +471,7 @@ Stoppt alle als Stimme abgespielten aktiven Sounds.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 

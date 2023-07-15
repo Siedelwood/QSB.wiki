@@ -12,16 +12,20 @@ Stellt Minen bereit, die wie Ruinen aktiviert werden können.
  </ul>
 
 ### QSB.ScriptEvents
-source/qsb_4_iomines.lua.html#28
 
 Events, auf die reagiert werden kann.
+
+
+InteractiveMineDepleted
+
+
+  Eine ehemals interaktive Mine wurde ausgebeutet (Parameter: ScriptName)
 
 
 
 
 
 ### API.CreateIOIronMine (_Data)
-source/qsb_4_iomines.lua.html#125
 
 Erstelle eine verschüttete Eisenmine.
 
@@ -92,6 +96,18 @@ Erstelle eine verschüttete Eisenmine.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Datentabelle der Mine
+
+
 
 
 ### Verwandte Themen:
@@ -105,7 +121,7 @@ Erstelle eine verschüttete Eisenmine.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -136,7 +152,6 @@ Erstelle eine verschüttete Eisenmine.
 
 
 ### API.CreateIOStoneMine (_Data)
-source/qsb_4_iomines.lua.html#269
 
 Erstelle eine verschüttete Steinmine.
 
@@ -208,6 +223,18 @@ Erstelle eine verschüttete Steinmine.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Datentabelle der Mine
+
+
 
 
 ### Verwandte Themen:
@@ -221,7 +248,7 @@ Erstelle eine verschüttete Steinmine.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 

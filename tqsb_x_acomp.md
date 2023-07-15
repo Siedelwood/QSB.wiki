@@ -1,9 +1,33 @@
 # Module <code>tqsb_x_acomp</code>
-Die Kompatibilitätsfunktionen dienen dazu, dass die alte Schnittstelle der früheren QSB möglichst abgedeckt wird.
- <b>Hinweis</b>: Diese Funktionen sind derzeit nur in der qsb<em>comp.lua bzw qsb</em>comp.luac enthalten.
+Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
+ Ist der Hotkey bereits vorhanden, wird -1 zurückgegeben.</p>
+
+<p> <b>QSB:</b> API.AddShortcutEntry(_Key, _Description)
+
+### API.RemoveHotKey (_ID)
+
+Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
+
+ <b>QSB:</b> API.RemoveShortcutEntry(_ID)
+
+
+
+### Parameters:
+
+
+_ID
+
+
+<span class="type">number</span>
+
+
+ Index in Table
+
+
+
+
 
 ### API.AddSaveGameAction (_Function)
-source/tqsb_x_acomp.lua.html#26
 
 Registriert eine Funktion, die nach dem laden ausgeführt wird.
 
@@ -11,10 +35,22 @@ Registriert eine Funktion, die nach dem laden ausgeführt wird.
 
 
 
+### Parameters:
+
+
+_Function
+
+
+<span class="type">function</span>
+
+
+ Funktion, die ausgeführt werden soll
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -27,52 +63,7 @@ API.AddSaveGameAction(SaveGame)</pre>
 </ul>
 
 
-### API.Confront (_entity, _entityToLookAt)
-source/tqsb_x_acomp.lua.html#104
-
-Lässt zwei Entities sich gegenseitig anschauen.
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">API.Confront(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
-
-
-</ul>
-
-
-### API.EnsureScriptName (_EntityID)
-source/tqsb_x_acomp.lua.html#90
-
-Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
- Hat das Entity einen Namen, bleibt dieser unverändert und wird
- zurückgegeben.
-
- <b>QSB:</b> API.CreateEntityName(_EntityID)
- <b>Alias:</b> GiveEntityName
-
-
-
-
-
-
-### Beispiel:
-<ul>
-
-
-<pre class="example">Skriptname = API.EnsureScriptName(_EntityID)</pre>
-
-
-</ul>
-
-
 ### API.InstanceTable (_Source, _Dest)
-source/tqsb_x_acomp.lua.html#50
 
 Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
  nicht durch Zuweisungen kopiert werden. Verwende diese Funktion. Wenn ein
@@ -85,10 +76,31 @@ Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
 
 
 
+### Parameters:
+
+
+_Source
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Quelltabelle
+
+
+_Dest
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+   (optional) Zieltabelle
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -99,8 +111,120 @@ Copy = API.InstanceTable(Table)</pre>
 </ul>
 
 
+### API.TraverseTable (_Data, _Table)
+
+Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des Suchwerts wird als Erfolg gewertet. Es können praktisch alle Lua-Werte gesucht werden.
+
+ <b>QSB:</b> table.contains(_Data, _Table)
+ <b>Alias:</b> Inside
+
+
+
+### Parameters:
+
+
+_Data
+
+
+ Gesuchter Eintrag (multible Datentypen)
+
+
+_Table
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Tabelle, die durchquert wird
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
+<span class="keyword">local</span> Found = API.TraverseTable(<span class="number">3</span>, Table)</pre>
+
+
+</ul>
+
+
+### API.EnsureScriptName (_EntityID)
+
+Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
+ Hat das Entity einen Namen, bleibt dieser unverändert und wird
+ zurückgegeben.
+
+ <b>QSB:</b> API.CreateEntityName(_EntityID)
+ <b>Alias:</b> GiveEntityName
+
+
+
+### Parameters:
+
+
+_EntityID
+
+
+<span class="type">number</span>
+
+
+ Entity ID
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">Skriptname = API.EnsureScriptName(_EntityID)</pre>
+
+
+</ul>
+
+
+### API.Confront (_entity, _entityToLookAt)
+
+Lässt zwei Entities sich gegenseitig anschauen.
+
+
+### Parameters:
+
+
+_entity
+
+
+
+<pre><code>     Entity (Skriptname oder ID)
+</code></pre>
+
+
+
+_entityToLookAt
+
+
+ Ziel (Skriptname oder ID)
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.Confront(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
+
+
+</ul>
+
+
 ### API.LocateEntity (_Entity)
-source/tqsb_x_acomp.lua.html#124
 
 Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
  IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
@@ -111,10 +235,19 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 
+### Parameters:
+
+
+_Entity
+
+
+ Entity (Skriptname oder ID)
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -125,7 +258,6 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 
 
 ### API.RealTimeWait (_Waittime, _Action, ...)
-source/tqsb_x_acomp.lua.html#144
 
 Wartet die angebene Zeit in realen Sekunden und führt anschließend das
  Callback aus.  Die Ausführung erfolgt asynchron. Das bedeutet, dass das
@@ -137,11 +269,37 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend das
 
 
 
+### Parameters:
+
+
+_Waittime
+
+
+<span class="type">number</span>
+
+
+ Wartezeit in realen Sekunden
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+ Callback-Funktion
+
+
+...
+
+
+ Liste der Argumente
+
+
 
 
 
 ### API.Round (_Value, _DecimalDigits)
-source/tqsb_x_acomp.lua.html#161
 
 Rundet eine Dezimalzahl kaufmännisch ab.
 
@@ -152,11 +310,62 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 
 
+### Parameters:
+
+
+_Value
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code>     Zu rundender Wert
+</code></pre>
+
+
+
+_DecimalDigits
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Maximale Dezimalstellen
+
+
+
+
+
+### API.ValidatePosition (_Pos)
+
+Prüft, ob eine Positionstabelle eine gültige Position enthält.
+
+ Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
+ Das ist der Fall bei negativen Werten oder Werten, welche die Größe
+ der Welt übersteigen.
+
+ <b>QSB:</b> API.IsValidPosition(_Pos)
+ <p><b>Alias:</b> IsValidPosition</p>
+
+
+
+### Parameters:
+
+
+_Pos
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Positionstable {X= x, Y= y}
+
+
 
 
 
 ### API.StartEventJob (_EventType, _Function, ...)
-source/tqsb_x_acomp.lua.html#238
 
 Erzeugt einen neuen Event-Job.
 
@@ -173,78 +382,121 @@ Erzeugt einen neuen Event-Job.
 
 
 
+### Parameters:
+
+
+_EventType
+
+
+<span class="type">number</span>
+
+
+ Event-Typ
+
+
+_Function
+
+
+  Funktion (Funktionsreferenz oder String)
+
+
+...
 
 
 
-### API.TraverseTable (_Data, _Table)
-source/tqsb_x_acomp.lua.html#70
-
-Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des Suchwerts wird als Erfolg gewertet. Es können praktisch alle Lua-Werte gesucht werden.
-
- <b>QSB:</b> table.contains(_Data, _Table)
- <b>Alias:</b> Inside
+<pre><code>        Optionale Argumente des Job
+</code></pre>
 
 
 
 
 
 
-### Beispiel:
+### API.ActivateIO (_ScriptName, _State)
+
+Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
+
+ Der State bestimmt, ob es immer aktiviert werden kann, oder ob der Spieler
+ einen Helden benutzen muss. Wird der Parameter weggelassen, muss immer ein
+ Held das Objekt aktivieren.
+
+ <b>QSB:</b> API.ActivateIO(_ScriptName, _State)
+
+
+
+### Parameters:
+
+
+_ScriptName
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+  Skriptname des IO
+
+
+_State
+
+
+<span class="type">number</span>
+
+
+
+<pre><code>   Aktivierungszustand
+</code></pre>
+
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
-<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
-<span class="keyword">local</span> Found = API.TraverseTable(<span class="number">3</span>, Table)</pre>
+<pre class="example">API.ActivateIO(<span class="string">"Haus1"</span>, <span class="number">0</span>)
+API.ActivateIO(<span class="string">"Hut1"</span>)</pre>
 
 
 </ul>
 
 
-### API.ValidatePosition (_Pos)
-source/tqsb_x_acomp.lua.html#213
+### API.DeactivateIO (_ScriptName)
 
-Prüft, ob eine Positionstabelle eine gültige Position enthält.
+Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
+ aktiviert werden kann.
 
- Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
- Das ist der Fall bei negativen Werten oder Werten, welche die Größe
- der Welt übersteigen.
-
- <b>QSB:</b> API.IsValidPosition(_Pos)
- <p><b>Alias:</b> IsValidPosition</p>
+ <b>QSB:</b> API.DeactivateIO(_ScriptName)
 
 
 
+### Parameters:
 
 
+_ScriptName
 
-### API.AddHotKey (_Key, _Description)
-source/tqsb_x_acomp.lua.html#253
 
-Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
- Ist der Hotkey bereits vorhanden, wird -1 zurückgegeben.
 
- <b>QSB:</b> API.AddShortcutEntry(_Key, _Description)
+ Skriptname des IO
 
 
 
 
 
-
-### API.RemoveHotKey (_ID)
-source/tqsb_x_acomp.lua.html#265
-
-Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
-
- <b>QSB:</b> API.RemoveShortcutEntry(_ID)
+**Beispiel:**
+<ul>
 
 
+<pre class="example">API.DeactivateIO(<span class="string">"Hut1"</span>)</pre>
 
 
+</ul>
 
 
 ### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
-source/tqsb_x_acomp.lua.html#284
 
 Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
  sie als Liste zurück.
@@ -254,14 +506,175 @@ Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
 
 
 
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
 
 
 
-### Beispiel:
+<pre><code>PlayerID [0-8] oder -1 für alle
+</code></pre>
+
+
+
+_Category
+
+
+<span class="type">number</span>
+
+
+  Kategorie, der die Entities angehören
+
+
+_Territory
+
+
+<span class="type">number</span>
+
+
+ Zielterritorium
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
 <pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
+
+
+</ul>
+
+
+### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
+
+Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
+ der beiden möglichen Buttons verwendet wird.
+
+ Mit dieser Funktion können zwei ungenutzte Buttons im Gebäudemenu mit einer
+ Funktionalität versehen werden. Es obliegt dem Mapper für welche Gebäude
+ der Button angezeigt wird und welche Funktion er hat. Es ist nicht möglich
+ Kosten im Tooltip anzuzeigen.
+
+ Jeder Button kann immer nur mit einer Aktion versehen werden. Soll die
+ Aktion für verschiedene Gebäudetypen unterschiedlich sein, muss in der
+ Aktion eine Fallunterscheidung durchgeführt werden.
+
+ Ein optionaler Button benötigt immer drei Funktionen:
+ <ul>
+ <li>Action: Steuert, was der Button tut.</li>
+ <li>Tooltip: Steuert, welcher Beschreibungstext angezeigt wird.</li>
+ <li>Update: Steuert, wann und wie der Button angezeigt wird.</li>
+ </ul>
+ Alle drei Funktionen erhalten die ID des Buttons und die ID des Gebäudes,
+ das gerade selektiert ist.
+
+ <b>QSB:</b> API.AddBuildingButton(_Action, _Tooltip, _Update)
+
+
+
+### Parameters:
+
+
+_Index
+
+
+<span class="type">number</span>
+
+
+ Index des Buttons
+
+
+_Action
+
+
+<span class="type">function</span>
+
+
+ Aktion des Buttons
+
+
+_Tooltip
+
+
+<span class="type">function</span>
+
+
+ Tooltip Control
+
+
+_Update
+
+
+<span class="type">function</span>
+
+
+ Button Update
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Aktion
+</span><span class="keyword">function</span> ExampleButtonAction(_WidgetID, _BuildingID)
+    GUI.AddNote(<span class="string">"Hier passiert etwas!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Tooltip
+</span><span class="keyword">function</span> ExampleButtonTooltip(_WidgetID, _BuildingID)
+    UserSetTextNormal(<span class="string">"Beschreibung"</span>, <span class="string">"Das ist die Beschreibung!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Update
+</span><span class="keyword">function</span> ExampleButtonUpdate(_WidgetID, _BuildingID)
+    SetIcon(_WidgetID, {<span class="number">1</span>, <span class="number">1</span>});
+<span class="keyword">end</span>
+
+<span class="comment">-- Beispiel für einen einfachen Button, der immer angezeigt wird, das Bild
+</span><span class="comment">-- eines Apfels trägt und eine Nachricht anzeigt.
+</span>API.AddCustomBuildingButton(<span class="number">1</span>, ExampleButtonAction, ExampleButtonTooltip, ExampleButtonUpdate);</pre>
+
+
+</ul>
+
+
+### API.RemoveCustomBuildingButton (_Index)
+
+Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
+
+ <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
+
+
+
+### Parameters:
+
+
+_Index
+
+
+<span class="type">number</span>
+
+
+ Index des Buttons
+
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
+</span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
 
 
 </ul>

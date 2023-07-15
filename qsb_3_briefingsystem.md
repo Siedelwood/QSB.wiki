@@ -1,59 +1,96 @@
 # Module <code>qsb_3_briefingsystem</code>
-Fügt Behavior zur Steuerung von Briefings hinzu.
+Ermöglicht Briefings für verschiedene Verwendungszwecke.
+ Briefings dienen zur Darstellung von Dialogen oder zur näheren Erleuterung
+ der aktuellen Spielsituation. Mit Multiple Choice können dem Spieler mehrere
+ Auswahlmöglichkeiten gegeben, multiple Handlungsstränge gestartet
+ oder Menüstrukturen abgebildet werden. Mittels Sprüngen und Leerseiten
+ kann innerhalb des Multiple Choice Briefings navigiert werden.</p>
 
-
-
-
-### Reprisal_Briefing (_Name, _Briefing)
-source/qsb_3_briefingsystem.lua.html#20
-
-Ruft die Funktion auf und startet das enthaltene Briefing.
-
- Jedes Briefing braucht einen eindeutigen Namen!
-
-
-
-
-
-
-### Reward_Briefing (_Name, _Briefing)
-source/qsb_3_briefingsystem.lua.html#78
-
-Ruft die Funktion auf und startet das enthaltene Briefing.
-
- Jedes Briefing braucht einen eindeutigen Namen!
-
-
-
-
-
-
-### Trigger_Briefing (_Name, _PlayerID, _Waittime)
-source/qsb_3_briefingsystem.lua.html#105
-
-Prüft, ob ein Briefing beendet ist und startet dann den Quest.
-
-
-
-
+<p> <b>Vorausgesetzte Module:</b>
+ <ul>
+ <li><a href="qsb.html">(0) Basismodul</a></li>
+ <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
+ <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
+ </ul>
 
 ### QSB.ScriptEvents
-source/qsb_3_briefingsystem.lua.html#204
 
 Events, auf die reagiert werden kann.
+
+
+BriefingStarted
+
+
+
+<pre><code>       Ein Briefing beginnt (Parameter: PlayerID, BriefingTable)
+</code></pre>
+
+
+
+BriefingEnded
+
+
+
+<pre><code>         Ein Briefing endet (Parameter: PlayerID, BriefingTable)
+</code></pre>
+
+
+
+BriefingPageShown
+
+
+
+<pre><code>     Ein Briefing endet (Parameter: PlayerID, PageIndex)
+</code></pre>
+
+
+
+BriefingSkipButtonPressed
+
+
+ Der Spieler überspringt eine Seite (Parameter: PlayerID)
+
+
+BriefingOptionSelected
+
+
+
+<pre><code>Eine Multiple Choice Option wurde ausgewählt (Parameter: PlayerID, OptionID)
+</code></pre>
+
+
+
+BriefingLeftClick
+
+
+
+<pre><code>     Left Mouse wurde während des Briefings gedrückt (Parameter: PlayerID)
+</code></pre>
+
 
 
 
 
 
 ### API.AddBriefingPages (_Briefing)
-source/qsb_3_briefingsystem.lua.html#508
 
 Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
  Briefing.  Diese Funktion muss vor dem Start eines Briefing aufgerufen werden,
  damit Seiten gebunden werden können. Je nach Bedarf können Rückgaben von
  rechts nach links weggelassen werden.
 
+
+
+### Parameters:
+
+
+_Briefing
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Briefing Definition
 
 
 
@@ -69,7 +106,7 @@ Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -83,16 +120,26 @@ Erzeugt die Funktionen zur Erstellung von Seiten und Animationen in einem
 
 
 ### API.IsBriefingActive (_PlayerID)
-source/qsb_3_briefingsystem.lua.html#483
 
 Prüft ob für den Spieler gerade ein Briefing aktiv ist.
+
+
+### Parameters:
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
 
 
 
 
 
 ### API.StartBriefing (_Briefing, _Name, _PlayerID)
-source/qsb_3_briefingsystem.lua.html#431
 
 Startet ein Briefing.
 
@@ -212,10 +259,43 @@ Startet ein Briefing.
 
 
 
+### Parameters:
+
+
+_Briefing
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Definition des Briefing
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
 
 
 
-### Beispiel:
+<pre><code> Name des Briefing
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ Empfänger des Briefing
+
+
+
+
+
+**Beispiel:**
 <ul>
 
 
@@ -326,7 +406,6 @@ Startet ein Briefing.
 
 
 ### AP (_Data)
-source/qsb_3_briefingsystem.lua.html#816
 
 Erzeugt eine neue Seite für das Briefing.
 
@@ -500,10 +579,22 @@ Erzeugt eine neue Seite für das Briefing.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Daten der Seite
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -567,7 +658,6 @@ Erzeugt eine neue Seite für das Briefing.
 
 
 ### ASP (...)
-source/qsb_3_briefingsystem.lua.html#901
 
 Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
@@ -631,10 +721,19 @@ Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
 
 
+### Parameters:
+
+
+...
+
+
+ Daten der Seite
 
 
 
-### Beispiel:
+
+
+**Beispiel:**
 <ul>
 
 
@@ -655,5 +754,110 @@ Erzeugt eine neue Seite für das Briefing in Kurzschreibweise.
 
 
 </ul>
+
+
+### Reprisal_Briefing (_Name, _Briefing)
+
+Ruft die Funktion auf und startet das enthaltene Briefing.
+
+ Jedes Briefing braucht einen eindeutigen Namen!
+
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Bezeichner des Briefing
+
+
+_Briefing
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Funktionsname als String
+
+
+
+
+
+### Reward_Briefing (_Name, _Briefing)
+
+Ruft die Funktion auf und startet das enthaltene Briefing.
+
+ Jedes Briefing braucht einen eindeutigen Namen!
+
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+   Bezeichner des Briefing
+
+
+_Briefing
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+ Funktionsname als String
+
+
+
+
+
+### Trigger_Briefing (_Name, _PlayerID, _Waittime)
+
+Prüft, ob ein Briefing beendet ist und startet dann den Quest.
+
+
+### Parameters:
+
+
+_Name
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a>
+
+
+
+<pre><code> Bezeichner des Briefing
+</code></pre>
+
+
+
+_PlayerID
+
+
+<span class="type">number</span>
+
+
+ ID des Spielers
+
+
+_Waittime
+
+
+<span class="type">number</span>
+
+
+ (optional) Wartezeit in Sekunden
+
+
+
 
 

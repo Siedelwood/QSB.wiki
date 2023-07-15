@@ -63,16 +63,32 @@ Aufträge können über das Skript erstellt werden.
  </ul>
 
 ### QSB.SegmentResult
-source/qsb_2_quest.lua.html#79
 
 Die Abschlussarten eines Quest Segment.
+
+
+Success
+
+
+ Phase muss erfolgreich abgeschlossen werden.
+
+
+Failure
+
+
+ Phase muss fehlschlagen.
+
+
+Ignore
+
+
+  Erfolg und Misserfolg werden geleichermaßen akzeptiert.
 
 
 
 
 
 ### API.CreateNestedQuest (_Data)
-source/qsb_2_quest.lua.html#212
 
 Erstellt einen verschachtelten Auftrag.
 
@@ -107,6 +123,18 @@ Erstellt einen verschachtelten Auftrag.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Daten des Quest
+
+
 
 
 ### Verwandte Themen:
@@ -123,7 +151,7 @@ Erstellt einen verschachtelten Auftrag.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
@@ -172,7 +200,6 @@ Erstellt einen verschachtelten Auftrag.
 
 
 ### API.CreateQuest (_Data)
-source/qsb_2_quest.lua.html#122
 
 Erstellt einen Quest.
 
@@ -199,6 +226,18 @@ Erstellt einen Quest.
 
 
 
+### Parameters:
+
+
+_Data
+
+
+<a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a>
+
+
+ Questdefinition
+
+
 
 
 ### Verwandte Themen:
@@ -212,7 +251,7 @@ Erstellt einen Quest.
 
 
 
-### Beispiel:
+**Beispiel:**
 <ul>
 
 
