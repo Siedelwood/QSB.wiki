@@ -296,6 +296,8 @@ Blendet einen Text Zeichen für Zeichen ein.
                <span class="string">" et accusam et justo duo dolores et ea rebum. Stet clita"</span>..
                <span class="string">" kasd gubergren, no sea takimata sanctus est Lorem ipsum"</span>..
                <span class="string">" dolor sit amet."</span>,
+    Color = { R = <span class="number">0</span>, G = <span class="number">0</span>, B = <span class="number">66</span> }, <span class="comment">-- A = 255 statt Opacity möglich
+</span>    Opacity = <span class="number">255</span>,
     Callback = <span class="keyword">function</span>(_Data)
         <span class="comment">-- Hier kann was passieren
 </span>    <span class="keyword">end</span>

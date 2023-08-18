@@ -1,12 +1,14 @@
 # Module <code>tqsb_x_acomp</code>
-Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
- Ist der Hotkey bereits vorhanden, wird -1 zurückgegeben.</p>
+Die Kompatibilitätsfunktionen dienen dazu, dass die alte Schnittstelle der früheren QSB möglichst abgedeckt wird.
+ <b>Hinweis</b>: Diese Funktionen sind derzeit nur in der qsb<em>comp.lua bzw qsb</em>comp.luac enthalten.
+### API.ActivateIO (_ScriptName, _State)
+Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 
-<p> <b>QSB:</b> API.AddShortcutEntry(_Key, _Description)
-### API.RemoveHotKey (_ID)
-Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
+ Der State bestimmt, ob es immer aktiviert werden kann, oder ob der Spieler
+ einen Helden benutzen muss. Wird der Parameter weggelassen, muss immer ein
+ Held das Objekt aktivieren.
 
- <b>QSB:</b> API.RemoveShortcutEntry(_ID)
+ <b>QSB:</b> API.ActivateIO(_ScriptName, _State)
 
 
 
@@ -14,9 +16,21 @@ Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _ID | <span class="type">number</span> |  Index in Table |
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Skriptname des IO |
+| _State | <span class="type">number</span> |        Aktivierungszustand |
 
 
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.ActivateIO(<span class="string">"Haus1"</span>, <span class="number">0</span>)
+API.ActivateIO(<span class="string">"Hut1"</span>)</pre>
+
+
+</ul>
 
 
 ### API.AddSaveGameAction (_Function)
@@ -48,31 +62,17 @@ API.AddSaveGameAction(SaveGame)</pre>
 </ul>
 
 
-### API.InstanceTable (_Source, _Dest)
-Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
- nicht durch Zuweisungen kopiert werden. Verwende diese Funktion. Wenn ein
- Ziel angegeben wird, ist die zurückgegebene Table eine Vereinigung der 2
- angegebenen Tables.
- Die Funktion arbeitet rekursiv.
-
- <b>QSB:</b> table.copy(_Source, _Dest)
- <b>Alias:</b> CopyTableRecursive
-
+### API.Confront (_entity, _entityToLookAt)
+Lässt zwei Entities sich gegenseitig anschauen.
 
 
 **Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Source | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Quelltabelle |
-| _Dest | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    (optional) Zieltabelle |
+| _entity |  |          Entity (Skriptname oder ID) |
+| _entityToLookAt |  |  Ziel (Skriptname oder ID) |
 
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Kopie der Tabelle |
 
 
 
@@ -80,18 +80,17 @@ Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
 <ul>
 
 
-<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
-Copy = API.InstanceTable(Table)</pre>
+<pre class="example">API.Confront(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
 
 
 </ul>
 
 
-### API.TraverseTable (_Data, _Table)
-Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des Suchwerts wird als Erfolg gewertet. Es können praktisch alle Lua-Werte gesucht werden.
+### API.DeactivateIO (_ScriptName)
+Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
+ aktiviert werden kann.
 
- <b>QSB:</b> table.contains(_Data, _Table)
- <b>Alias:</b> Inside
+ <b>QSB:</b> API.DeactivateIO(_ScriptName)
 
 
 
@@ -99,15 +98,8 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Data |  |  Gesuchter Eintrag (multible Datentypen) |
-| _Table | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Tabelle, die durchquert wird |
+| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des IO |
 
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Wert gefunden |
 
 
 
@@ -115,8 +107,7 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 <ul>
 
 
-<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
-<span class="keyword">local</span> Found = API.TraverseTable(<span class="number">3</span>, Table)</pre>
+<pre class="example">API.DeactivateIO(<span class="string">"Hut1"</span>)</pre>
 
 
 </ul>
@@ -157,17 +148,31 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
 </ul>
 
 
-### API.Confront (_entity, _entityToLookAt)
-Lässt zwei Entities sich gegenseitig anschauen.
+### API.InstanceTable (_Source, _Dest)
+Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
+ nicht durch Zuweisungen kopiert werden. Verwende diese Funktion. Wenn ein
+ Ziel angegeben wird, ist die zurückgegebene Table eine Vereinigung der 2
+ angegebenen Tables.
+ Die Funktion arbeitet rekursiv.
+
+ <b>QSB:</b> table.copy(_Source, _Dest)
+ <b>Alias:</b> CopyTableRecursive
+
 
 
 **Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _entity |  |          Entity (Skriptname oder ID) |
-| _entityToLookAt |  |  Ziel (Skriptname oder ID) |
+| _Source | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Quelltabelle |
+| _Dest | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |    (optional) Zieltabelle |
 
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Kopie der Tabelle |
 
 
 
@@ -175,7 +180,8 @@ Lässt zwei Entities sich gegenseitig anschauen.
 <ul>
 
 
-<pre class="example">API.Confront(<span class="string">"Hakim"</span>, <span class="string">"Alandra"</span>)</pre>
+<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
+Copy = API.InstanceTable(Table)</pre>
 
 
 </ul>
@@ -270,33 +276,6 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 
 
-### API.ValidatePosition (_Pos)
-Prüft, ob eine Positionstabelle eine gültige Position enthält.
-
- Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
- Das ist der Fall bei negativen Werten oder Werten, welche die Größe
- der Welt übersteigen.
-
- <b>QSB:</b> API.IsValidPosition(_Pos)
- <p><b>Alias:</b> IsValidPosition</p>
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Pos | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Positionstable {X= x, Y= y} |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">boolean</span> | Position ist valide |
-
-
-
 ### API.StartEventJob (_EventType, _Function, ...)
 Erzeugt einen neuen Event-Job.
 
@@ -330,14 +309,11 @@ Erzeugt einen neuen Event-Job.
 
 
 
-### API.ActivateIO (_ScriptName, _State)
-Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
+### API.TraverseTable (_Data, _Table)
+Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des Suchwerts wird als Erfolg gewertet. Es können praktisch alle Lua-Werte gesucht werden.
 
- Der State bestimmt, ob es immer aktiviert werden kann, oder ob der Spieler
- einen Helden benutzen muss. Wird der Parameter weggelassen, muss immer ein
- Held das Objekt aktivieren.
-
- <b>QSB:</b> API.ActivateIO(_ScriptName, _State)
+ <b>QSB:</b> table.contains(_Data, _Table)
+ <b>Alias:</b> Inside
 
 
 
@@ -345,9 +321,15 @@ Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |   Skriptname des IO |
-| _State | <span class="type">number</span> |        Aktivierungszustand |
+| _Data |  |  Gesuchter Eintrag (multible Datentypen) |
+| _Table | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Tabelle, die durchquert wird |
 
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Wert gefunden |
 
 
 
@@ -355,18 +337,22 @@ Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 <ul>
 
 
-<pre class="example">API.ActivateIO(<span class="string">"Haus1"</span>, <span class="number">0</span>)
-API.ActivateIO(<span class="string">"Hut1"</span>)</pre>
+<pre class="example">Table = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, {a = <span class="keyword">true</span>}}
+<span class="keyword">local</span> Found = API.TraverseTable(<span class="number">3</span>, Table)</pre>
 
 
 </ul>
 
 
-### API.DeactivateIO (_ScriptName)
-Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
- aktiviert werden kann.
+### API.ValidatePosition (_Pos)
+Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
- <b>QSB:</b> API.DeactivateIO(_ScriptName)
+ Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
+ Das ist der Fall bei negativen Werten oder Werten, welche die Größe
+ der Welt übersteigen.
+
+ <b>QSB:</b> API.IsValidPosition(_Pos)
+ <p><b>Alias:</b> IsValidPosition</p>
 
 
 
@@ -374,19 +360,56 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _ScriptName | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Skriptname des IO |
+| _Pos | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Positionstable {X= x, Y= y} |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Position ist valide |
 
 
 
+### API.AddHotKey (_Key, _Description)
+Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
 
-**Beispiel:**
-<ul>
+ Ist der Hotkey bereits vorhanden, wird -1 zurückgegeben.
+
+ <b>QSB:</b> API.AddShortcutEntry(_Key, _Description)
 
 
-<pre class="example">API.DeactivateIO(<span class="string">"Hut1"</span>)</pre>
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Key | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Tastenkombination |
+| _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Beschreibung des Hotkey |
 
 
-</ul>
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Index oder Fehlercode |
+
+
+
+### API.RemoveHotKey (_ID)
+Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
+
+ <b>QSB:</b> API.RemoveShortcutEntry(_ID)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _ID | <span class="type">number</span> |  Index in Table |
+
+
 
 
 ### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
