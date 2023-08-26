@@ -14,6 +14,7 @@ Ermöglicht, Entities suchen und auf bestimmte Ereignisse reagieren.
  </ul>
 
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
