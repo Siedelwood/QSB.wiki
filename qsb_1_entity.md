@@ -12,6 +12,7 @@ Ermöglicht, Entities suchen und auf bestimmte Ereignisse reagieren.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
+
 ### QSB.ScriptEvents
 Events, auf die reagiert werden kann.
 
