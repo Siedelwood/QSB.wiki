@@ -9,7 +9,9 @@ Ermöglicht mit interaktiven Objekten Baustellen zu setzen.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_2_Objects.QSB_2_Objects.html">(2) Interaktive Objekte</a></li>
  </ul>
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -19,7 +21,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.CreateIOBuildingSite (_Data)
+
 Erzeugt eine Baustelle eines beliebigen Gebäudetyps an der Position.
 
  Diese Baustelle kann durch einen Helden aktiviert werden. Dann wird ein

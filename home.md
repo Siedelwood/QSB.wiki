@@ -98,6 +98,6 @@ Vorsicht: Die hier aufgeführten Funktionen sind nur dann in der QSB enthalten, 
 
 Im folgenden wird noch die Dokumentation der Addons aufgelistet. Diese werden von den jeweiligen Erstellern gepflegt und werden nicht von dem QSB-Team geprüft. Bei problemen mit diesen Addons bitte an den Ersteller wenden.
 
-[Addon (1) SingleButtons](https://github.com/Siedelwood/QSB/wiki/qsb_x_addon_1_singlebuttons)
+[Addon (1) ChainedQuests](https://github.com/Siedelwood/QSB/wiki/qsb_jelumar_addon_1_chainedquests)
  
  

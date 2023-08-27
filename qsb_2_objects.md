@@ -31,7 +31,9 @@ Erweitert die Möglichkeiten für die interaktiven Objekte.
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  </ul>
+
 ### API.DisposeObject (_ScriptName)
+
 Zerstört die Interation mit dem Objekt.
 
  <b>Hinweis</b>: Das Entity selbst wird nicht zerstört.
@@ -70,7 +72,9 @@ Zerstört die Interation mit dem Objekt.
 </ul>
 
 
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -83,7 +87,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.InteractiveObjectActivate (_ScriptName, _State, ...)
+
 Aktiviert ein Interaktives Objekt, sodass es von den Spielern
  aktiviert werden kann.
 
@@ -106,7 +112,9 @@ Aktiviert ein Interaktives Objekt, sodass es von den Spielern
 
 
 
+
 ### API.InteractiveObjectDeactivate (_ScriptName, ...)
+
 Deaktiviert ein interaktives Objekt, sodass es nicht mehr von den Spielern
  benutzt werden kann.
 
@@ -124,7 +132,9 @@ Deaktiviert ein interaktives Objekt, sodass es nicht mehr von den Spielern
 
 
 
+
 ### API.InteractiveObjectSetQuestName (_Key, _Text)
+
 Erzeugt eine Beschriftung für Custom Objects.
 
  Im Questfenster werden die Namen von Custom Objects als ungesetzt angezeigt.
@@ -157,7 +167,9 @@ Erzeugt eine Beschriftung für Custom Objects.
 </ul>
 
 
+
 ### API.ResetObject (_ScriptName)
+
 Setzt das interaktive Objekt zurück.  Dadurch verhält es sich, wie vor der
  Aktivierung durch den Spieler.
 
@@ -201,7 +213,9 @@ Setzt das interaktive Objekt zurück.  Dadurch verhält es sich, wie vor der
 </ul>
 
 
+
 ### API.SetupObject (_Description)
+
 Erzeugt ein einfaches interaktives Objekt.
 
  Dabei können alle Entities als interaktive Objekte behandelt werden, nicht
@@ -379,7 +393,9 @@ Erzeugt ein einfaches interaktives Objekt.
 </ul>
 
 
+
 ### Goal_ActivateSeveralObjects (_Object1, _Object2, _Object3, _Object4)
+
 Der Spieler muss bis zu 4 interaktive Objekte benutzen.
 
 

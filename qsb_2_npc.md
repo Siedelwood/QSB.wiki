@@ -10,7 +10,9 @@ Ermöglicht die Interaktion mit NPC-Charakteren.
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  </ul>
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -20,7 +22,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.NpcCompose (_Data)
+
 Erstellt einen neuen NPC für den angegebenen Siedler.
 
  Mögliche Einstellungen für den NPC:
@@ -130,7 +134,9 @@ Erstellt einen neuen NPC für den angegebenen Siedler.
 </ul>
 
 
+
 ### API.NpcDispose (_Data)
+
 Entfernt den NPC komplett vom Entity.  Das Entity bleibt dabei erhalten.
 
 
@@ -154,7 +160,9 @@ Entfernt den NPC komplett vom Entity.  Das Entity bleibt dabei erhalten.
 </ul>
 
 
+
 ### API.NpcIsActive (_Data)
+
 Prüft, ob der NPC gerade aktiv ist.
 
 
@@ -183,7 +191,9 @@ Prüft, ob der NPC gerade aktiv ist.
 </ul>
 
 
+
 ### API.NpcTalkedTo (_Data, _Hero, _PlayerID)
+
 Prüft, ob ein NPC schon gesprochen hat und optional auch mit wem.
 
 
@@ -217,7 +227,9 @@ Prüft, ob ein NPC schon gesprochen hat und optional auch mit wem.
 </ul>
 
 
+
 ### API.NpcUpdate (_Data)
+
 Aktualisiert die Daten des NPC.
 
  Mögliche Einstellungen für den NPC:
@@ -293,7 +305,9 @@ API.NpcUpdate(MyNpc);</pre>
 </ul>
 
 
+
 ### Goal_NPC (_NpcName, _HeroName)
+
 Der Held muss einen Nichtspielercharakter ansprechen.
 
  Es wird automatisch ein NPC erzeugt und überwacht, sobald der Quest

@@ -4,7 +4,9 @@ Stellt verschiedene Dialog- oder Textfenster zur Verfügung.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
+
 ### API.DefineLanguage (_Shortcut, _Name, _Fallback)
+
 Fügt eine neue Sprache zur Auswahl hinzu.
 
 
@@ -29,7 +31,9 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 </ul>
 
 
+
 ### API.DialogInfoBox (_PlayerID, _Title, _Text, _Action)
+
 Öffnet einen Info-Dialog.  Sollte bereits ein Dialog zu sehen sein, wird
  der Dialog der Dialogwarteschlange hinzugefügt.
 
@@ -61,7 +65,9 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 </ul>
 
 
+
 ### API.DialogLanguageSelection (_PlayerID)
+
 Öffnet den Dialog für die Auswahl der Sprache.  Deutsch, Englisch und
  Französisch sind vorkonfiguriert.
 
@@ -89,7 +95,9 @@ Fügt eine neue Sprache zur Auswahl hinzu.
 </ul>
 
 
+
 ### API.DialogRequestBox (_PlayerID, _Title, _Text, _Action, _OkCancel)
+
 Öffnet einen Ja-Nein-Dialog.  Sollte bereits ein Dialog zu sehen sein, wird
  der Dialog der Dialogwarteschlange hinzugefügt.
 
@@ -127,7 +135,9 @@ API.DialogRequestBox(<span class="string">"Frage"</span>, <span class="string">"
 </ul>
 
 
+
 ### API.DialogSelectBox (_PlayerID, _Title, _Text, _Action, _List)
+
 Öffnet einen Auswahldialog.  Sollte bereits ein Dialog zu sehen sein, wird
  der Dialog der Dialogwarteschlange hinzugefügt.
 
@@ -166,7 +176,9 @@ API.DialogSelectBox(<span class="string">"Auswahl"</span>, <span class="string">
 </ul>
 
 
+
 ### API.TextWindow (_Caption, _Content, _PlayerID)
+
 Öffnet ein einfaches Textfenster mit dem angegebenen Text.
 
  Die Länge des Textes ist nicht beschränkt. Überschreitet der Text die

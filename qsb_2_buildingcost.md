@@ -7,7 +7,9 @@ Dieses Modul ermöglicht es die Kosten für den Bau und Ausbau von Gebäuden anz
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.qsb_1_entity.qsb_1_entity.html">(1) Entitätensteuerung</a></li>
  </ul>
+
 ### BCS
+
 Upgradelevel für die Gebäudekosten
 
 | Name | Typ | Beschreibung |
@@ -19,7 +21,9 @@ Upgradelevel für die Gebäudekosten
 
 
 
+
 ### BCS.EditBuildingCosts (_UpgradeCategory, _Amount1, _Good2, _Amount2, _AddToBaseCost)
+
 Überschreibt die Baukosten eines Gebäudes
 
 
@@ -59,7 +63,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.EditFestivalCosts (_Factor1, _Good2, _Factor2)
+
 Überschreibt die Kosten für Feste
 
 
@@ -87,7 +93,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.EditPalisadeCosts (_Factor1, _Good2, _Factor2)
+
 Überschreibt die Baukosten der Palisaden
 
 
@@ -115,7 +123,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.EditRoadCosts (_Factor1, _Good2, _Factor2)
+
 Überschreibt die Baukosten der Straßen
 
 
@@ -143,7 +153,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.EditTrailCosts (_Good1, _Factor1, _Good2, _Factor2)
+
 Überschreibt die Baukosten der Wege
 
 
@@ -172,7 +184,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.EditUpgradeCosts (_UpgradeCategory, _Level, _Good1, _Amount1, _Good2, _Amount2)
+
 Überschreibt die Ausbaukosten eines Gebäudes für eingegebenes Level
 
 
@@ -213,7 +227,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.EditWallCosts (_Factor1, _Good2, _Factor2)
+
 Überschreibt die Baukosten der Mauern
 
 
@@ -241,7 +257,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.SetConstructionAddedGoodDiscountFunction (_Function, _CanBeZero)
+
 Übergibt eine Rabattfunktion für die Kosten des zweiten Rohstoffs für den Bauen von Gebäuden.
  Diese gelten nur für angepasste Baukosten und können nicht mehr zurückgenommen werden.
 
@@ -281,7 +299,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.SetConstructionCosts (_Building, _Amount1, _Good2, _Amount2, _AddToBaseCost)
+
 Überschreibt die Baukosten eines Gebäudes
  Hier muss beachtet werden, dass der erste Kostenparameter zusätzliche Kosten für den ersten Rohstoff darstellen und nicht den neuen Kostenwert
 
@@ -322,7 +342,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.SetConstructionOriginalGoodDiscountFunction (_Function, _CanBeZero)
+
 Übergibt eine Rabattfunktion für die Zusatzkosten auf den Originalrohstoff beim den Bau von Gebäuden.
  Diese gelten nur für angepasste Baukosten und können nicht mehr zurückgenommen werden.
 
@@ -362,7 +384,9 @@ Upgradelevel für die Gebäudekosten
 </ul>
 
 
+
 ### BCS.SetCountGoodsOnMarketplace (_Flag)
+
 Sollen Güter auf dem Marktplatz betrachtet werden?
 
 
@@ -386,7 +410,9 @@ Sollen Güter auf dem Marktplatz betrachtet werden?
 </ul>
 
 
+
 ### BCS.SetHakimUpgradeDiscount (_Discount)
+
 Gibt an welchen Rabatt Hakim auf das Ausbauen von Gebäuden erhält
 
 
@@ -420,7 +446,9 @@ Gibt an welchen Rabatt Hakim auf das Ausbauen von Gebäuden erhält
 </ul>
 
 
+
 ### BCS.SetKnockDownFactor (_Factor1, _Factor2)
+
 Setzt den Rückerstattungssatz beim Abriß von Gebäuden
 
 
@@ -445,7 +473,9 @@ Setzt den Rückerstattungssatz beim Abriß von Gebäuden
 </ul>
 
 
+
 ### BCS.SetRefundCityGoods (_Flag)
+
 Sollen Stadtgüter zurückerstattet werden?
 
 
@@ -469,7 +499,9 @@ Sollen Stadtgüter zurückerstattet werden?
 </ul>
 
 
+
 ### BCS.SetUpgradeCosts (_Building, _Level, _Good1, _Amount1, _Good2, _Amount2)
+
 Überschreibt die Ausbaukosten eines Gebäudes für eingegebenes Level
 
 
@@ -510,7 +542,9 @@ Sollen Stadtgüter zurückerstattet werden?
 </ul>
 
 
+
 ### BCS.SetUpgradeDiscountFunction (_Function, _CanBeZero)
+
 Übergibt eine Rabattfunktion für den Ausbau von Gebäuden.
  Diese gelten nur für angepasste Ausbaukosten und können nicht mehr zurückgenommen werden.
 
@@ -550,7 +584,9 @@ Sollen Stadtgüter zurückerstattet werden?
 </ul>
 
 
+
 ### Reward_EditBuildingConstructionCosts (_upgradeCategory, _Controlled)
+
 Setzt neue Baukosten eines Gebäudes über das BCS.
 
 
@@ -564,7 +600,9 @@ Setzt neue Baukosten eines Gebäudes über das BCS.
 
 
 
+
 ### Reward_EditBuildingUpgradeCosts (_upgradeCategory, _Controlled)
+
 Setzt neue Ausbaukosten eines Gebäudes über das BCS.
 
 

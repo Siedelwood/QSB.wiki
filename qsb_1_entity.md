@@ -35,7 +35,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.CommenceEntitySearch (_Filter)
+
 Führt eine benutzerdefinierte Suche nach Entities aus.
 
  <b>Achtung</b>: Die Reihenfolge der Abfragen im Filter hat direkten
@@ -86,7 +88,9 @@ Führt eine benutzerdefinierte Suche nach Entities aus.
 </ul>
 
 
+
 ### API.SearchEntities (_PlayerID, _WithoutDefeatResistant)
+
 Findet <u>alle</u> Entities.
 
 
@@ -129,7 +133,9 @@ Findet <u>alle</u> Entities.
 </ul>
 
 
+
 ### API.SearchEntitiesByScriptname (_Pattern)
+
 Findet alle Entities deren Skriptname das Suchwort enthält.
 
 
@@ -169,7 +175,9 @@ Findet alle Entities deren Skriptname das Suchwort enthält.
 </ul>
 
 
+
 ### API.SearchEntitiesOfCategoryInArea (_Area, _Position, _Category, _PlayerID)
+
 Findet alle Entities der Kategorie in einem Gebiet.
 
 
@@ -211,7 +219,9 @@ Findet alle Entities der Kategorie in einem Gebiet.
 </ul>
 
 
+
 ### API.SearchEntitiesOfCategoryInTerritory (_Territory, _Category, _PlayerID)
+
 Findet alle Entities der Kategorie in einem Territorium.
 
 
@@ -252,7 +262,9 @@ Findet alle Entities der Kategorie in einem Territorium.
 </ul>
 
 
+
 ### API.SearchEntitiesOfTypeInArea (_Area, _Position, _Type, _PlayerID)
+
 Findet alle Entities des Typs in einem Gebiet.
 
 
@@ -294,7 +306,9 @@ Findet alle Entities des Typs in einem Gebiet.
 </ul>
 
 
+
 ### API.SearchEntitiesOfTypeInTerritory (_Territory, _Type, _PlayerID)
+
 Findet alle Entities des Typs in einem Territorium.
 
 
@@ -335,7 +349,9 @@ Findet alle Entities des Typs in einem Territorium.
 </ul>
 
 
+
 ### API.ThiefDisableCathedralEffect (_Flag)
+
 Deaktiviert die Standardaktion wenn ein Dieb in eine Kirche eindringt.
 
  <b>Hinweis</b>: Wird die Standardaktion deaktiviert, stielt der Dieb
@@ -365,7 +381,9 @@ Deaktiviert die Standardaktion wenn ein Dieb in eine Kirche eindringt.
 </ul>
 
 
+
 ### API.ThiefDisableCisternEffect (_Flag)
+
 Deaktiviert die Standardaktion wenn ein Dieb einen Brunnen sabotiert.
 
  <b>Hinweis</b>: Brunnen können nur im Addon gebaut und sabotiert werden.
@@ -394,7 +412,9 @@ Deaktiviert die Standardaktion wenn ein Dieb einen Brunnen sabotiert.
 </ul>
 
 
+
 ### API.ThiefDisableStorehouseEffect (_Flag)
+
 Deaktiviert die Standardaktion wenn ein Dieb in ein Lagerhaus eindringt.
 
  <b>Hinweis</b>: Wird die Standardaktion deaktiviert, stielt der Dieb

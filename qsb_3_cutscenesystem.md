@@ -12,7 +12,9 @@ Ermöglicht die Verwendung von echten Kameraflügen.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_1_GuiEffects.QSB_1_GuiEffects.html">(1) Anzeigeeffekte</a></li>
  </ul>
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -26,7 +28,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.AddCutscenePages (_Cutscene)
+
 Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
  Funktion muss vor dem Start einer Cutscene aufgerufen werden, damit Seiten
  gebunden werden können.
@@ -58,7 +62,9 @@ Erzeugt die Funktion zur Erstellung von Flights in einer Cutscene.  Diese
 </ul>
 
 
+
 ### API.IsCutsceneActive (_PlayerID)
+
 Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
 
 
@@ -77,7 +83,9 @@ Prüft ob für den Spieler gerade eine Cutscene aktiv ist.
 
 
 
+
 ### API.StartCutscene (_Cutscene, _Name, _PlayerID)
+
 Startet eine Cutscene.
 
  Die Funktion bekommt ein Table mit der Definition der Cutscene, wenn sie
@@ -168,7 +176,9 @@ Startet eine Cutscene.
 </ul>
 
 
+
 ### AP (_Data)
+
 Erzeugt einen neuen Flight für die Cutscene.
 
  <p>(→ Beispiel #1)</p>
@@ -277,7 +287,9 @@ Erzeugt einen neuen Flight für die Cutscene.
 </ul>
 
 
+
 ### Reprisal_Cutscene (_Name, _Cutscene)
+
 Ruft die Funktion auf und startet das enthaltene Cutscene.
 
  Jede Cutscene braucht einen eindeutigen Namen!
@@ -290,11 +302,13 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 |---|---|---|
 | _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |    Bezeichner des Cutscene |
 | _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Funktionsname als String |
+
 
 
 
 
 ### Reward_Cutscene (_Name, _Cutscene)
+
 Ruft die Funktion auf und startet das enthaltene Cutscene.
 
  Jede Cutscene braucht einen eindeutigen Namen!
@@ -311,7 +325,9 @@ Ruft die Funktion auf und startet das enthaltene Cutscene.
 
 
 
+
 ### Trigger_Cutscene (_Name, _PlayerID, _Waittime)
+
 Prüft, ob ein Cutscene beendet ist und startet dann den Quest.
 
 

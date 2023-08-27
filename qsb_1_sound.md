@@ -4,7 +4,9 @@ Ermöglicht die Steuerung der Laufstärke und Ausgabe von Sounds.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
+
 ### API.Play2DSound (_Sound, _PlayerID)
+
 Spielt einen 2D-Sound aus dem Spiel ab.
 
  Ein 2D-Sound ist nicht positionsgebunden und ist immer zu hören, egal an
@@ -43,7 +45,9 @@ Spielt einen 2D-Sound aus dem Spiel ab.
 </ul>
 
 
+
 ### API.Play3DSound (_Sound, _X, _Y, _Z, _PlayerID)
+
 Spielt einen 3D-Sound aus dem Spiel ab.
 
  Ein 3D-Sound wird an einer bestimmten Position abgespielt und ist nur in
@@ -85,7 +89,9 @@ Spielt einen 3D-Sound aus dem Spiel ab.
 </ul>
 
 
+
 ### API.PlayVoice (_File)
+
 Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
  werden um Geräusche abzuspielen.
 
@@ -110,7 +116,9 @@ Gibt eine MP3-Datei als Stimme wieder.  Diese Funktion kann auch benutzt
 </ul>
 
 
+
 ### API.SoundRestore ()
+
 Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 
 
@@ -127,7 +135,9 @@ Stellt den Sound wieder her, sofern ein Backup erstellt wurde.
 </ul>
 
 
+
 ### API.SoundSave ()
+
 Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
 
 
@@ -144,7 +154,9 @@ Erstellt ein Backup der Soundeinstellungen, wenn noch keins erstellt wurde.
 </ul>
 
 
+
 ### API.SoundSetAtmoVolume (_Volume)
+
 Setzt die Lautstärke der Umgebung.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -171,7 +183,9 @@ Setzt die Lautstärke der Umgebung.
 </ul>
 
 
+
 ### API.SoundSetMusicVolume (_Volume)
+
 Setzt die Lautstärke der Musik.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -198,7 +212,9 @@ Setzt die Lautstärke der Musik.
 </ul>
 
 
+
 ### API.SoundSetUIVolume (_Volume)
+
 Setzt die Lautstärke des Interface.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -225,7 +241,9 @@ Setzt die Lautstärke des Interface.
 </ul>
 
 
+
 ### API.SoundSetVoiceVolume (_Volume)
+
 Setzt die Lautstärke der Stimmen.
 
  <b>Hinweis:</b> Es wird automatisch ein Backup der Einstellungen angelegt
@@ -252,7 +270,9 @@ Setzt die Lautstärke der Stimmen.
 </ul>
 
 
+
 ### API.SoundSetVolume (_Volume)
+
 Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
  anderen Laufstärkeregler.
 
@@ -280,7 +300,9 @@ Setzt die allgemeine Lautstärke.  Die allgemeine Lautstärke beeinflusst alle
 </ul>
 
 
+
 ### API.StartEventPlaylist (_Playlist, _PlayerID)
+
 Startet eine Playlist, welche als XML angegeben ist.
 
  Eine als XML definierte Playlist wird nicht als Voice abgespielt sondern
@@ -343,7 +365,9 @@ Startet eine Playlist, welche als XML angegeben ist.
 </ul>
 
 
+
 ### API.StopEventPlaylist (_Playlist, _PlayerID)
+
 Beendet eine Event Playlist.
 
 
@@ -367,7 +391,9 @@ Beendet eine Event Playlist.
 </ul>
 
 
+
 ### API.StopVoice ()
+
 Stoppt alle als Stimme abgespielten aktiven Sounds.
 
 

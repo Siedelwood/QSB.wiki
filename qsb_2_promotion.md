@@ -183,7 +183,9 @@ Buffs.Buff_FoodDiversity,
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  </ul>
 
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -194,7 +196,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.CanKnightBePromoted (_PlayerID, _KnightTitle)
+
 Prüft, ob der Spieler befördert werden kann.
 
 
@@ -206,9 +210,17 @@ Prüft, ob der Spieler befördert werden kann.
 | _KnightTitle | <span class="type">number</span> |  Nächster Titel |
 
 
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">boolean</span> | Ritter kann befördert werden |
+
+
 
 
 ### InitKnightTitleTables ()
+
 Diese Funktion muss entweder in der QSB modifiziert oder sowohl im globalen
  als auch im lokalen Skript überschrieben werden.  Ideal ist laden des
  angepassten Skriptes als separate Datei. Bei Modifikationen muss das Schema

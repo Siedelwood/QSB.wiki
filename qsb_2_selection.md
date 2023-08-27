@@ -17,7 +17,9 @@ Die Optionen für selektierte Einheiten können individualisiert werden.
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  </ul>
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -27,7 +29,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.DisableReleaseSiegeEngines (_Flag)
+
 Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 
 
@@ -50,7 +54,9 @@ Deaktiviert oder aktiviert das Entlassen von Kriegsmaschinen.
 </ul>
 
 
+
 ### API.DisableReleaseSoldiers (_Flag)
+
 Deaktiviert oder aktiviert das Entlassen von Soldaten.
 
 
@@ -73,7 +79,9 @@ Deaktiviert oder aktiviert das Entlassen von Soldaten.
 </ul>
 
 
+
 ### API.DisableReleaseThieves (_Flag)
+
 Deaktiviert oder aktiviert das Entlassen von Dieben.
 
 
@@ -96,7 +104,9 @@ Deaktiviert oder aktiviert das Entlassen von Dieben.
 </ul>
 
 
+
 ### API.GetSelectedEntities (_PlayerID)
+
 Gibt alle selektierten Entities zurück.
 
 
@@ -125,7 +135,9 @@ Gibt alle selektierten Entities zurück.
 </ul>
 
 
+
 ### API.GetSelectedEntity (_PlayerID)
+
 Gibt die ID des selektierten Entity zurück.
 
  Wenn mehr als ein Entity selektiert sind, wird das erste Entity
@@ -158,7 +170,9 @@ Gibt die ID des selektierten Entity zurück.
 </ul>
 
 
+
 ### API.IsEntityInSelection (_Entity, _PlayerID)
+
 Prüft ob das Entity selektiert ist.
 
 

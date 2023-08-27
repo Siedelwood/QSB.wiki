@@ -1,7 +1,9 @@
 # Module <code>tqsb_x_acomp</code>
 Die Kompatibilitätsfunktionen dienen dazu, dass die alte Schnittstelle der früheren QSB möglichst abgedeckt wird.
  <b>Hinweis</b>: Diese Funktionen sind derzeit nur in der qsb<em>comp.lua bzw qsb</em>comp.luac enthalten.
+
 ### API.ActivateIO (_ScriptName, _State)
+
 Aktiviert ein interaktives Objekt, sodass es benutzt werden kann.
 
  Der State bestimmt, ob es immer aktiviert werden kann, oder ob der Spieler
@@ -33,7 +35,9 @@ API.ActivateIO(<span class="string">"Hut1"</span>)</pre>
 </ul>
 
 
+
 ### API.AddSaveGameAction (_Function)
+
 Registriert eine Funktion, die nach dem laden ausgeführt wird.
 
  <b>Alias</b>: AddOnSaveGameLoadedAction
@@ -62,7 +66,9 @@ API.AddSaveGameAction(SaveGame)</pre>
 </ul>
 
 
+
 ### API.Confront (_entity, _entityToLookAt)
+
 Lässt zwei Entities sich gegenseitig anschauen.
 
 
@@ -86,7 +92,9 @@ Lässt zwei Entities sich gegenseitig anschauen.
 </ul>
 
 
+
 ### API.DeactivateIO (_ScriptName)
+
 Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
  aktiviert werden kann.
 
@@ -113,7 +121,30 @@ Deaktiviert ein Interaktives Objekt, sodass es nicht mehr vom Spieler
 </ul>
 
 
+
+### API.DisableAutomaticQuickSave (_Flag)
+
+Aktiviert oder deaktiviert die automatische Speicherung der History Edition.
+
+ <b>Hinweis</b>: Diese Funktion hat keinen Effekt beim Originalspiel. Nur die
+ History Edition erzeugt automatische Spielstände.
+
+ <b>QSB:</b> API.DisableAutoSave(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  HE Quicksave deaktivieren |
+
+
+
+
+
 ### API.EnsureScriptName (_EntityID)
+
 Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
  Hat das Entity einen Namen, bleibt dieser unverändert und wird
  zurückgegeben.
@@ -148,7 +179,9 @@ Gibt dem Entity einen eindeutigen Skriptnamen und gibt ihn zurück.
 </ul>
 
 
+
 ### API.InstanceTable (_Source, _Dest)
+
 Kopiert eine komplette Table und gibt die Kopie zurück.  Tables können
  nicht durch Zuweisungen kopiert werden. Verwende diese Funktion. Wenn ein
  Ziel angegeben wird, ist die zurückgegebene Table eine Vereinigung der 2
@@ -187,7 +220,9 @@ Copy = API.InstanceTable(Table)</pre>
 </ul>
 
 
+
 ### API.LocateEntity (_Entity)
+
 Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
  IDs verwendet werden. Wenn das Entity nicht gefunden wird, wird eine
  Tabelle mit XYZ = 0 zurückgegeben.
@@ -222,7 +257,9 @@ Lokalisiert ein Entity auf der Map.  Es können sowohl Skriptnamen als auch
 </ul>
 
 
+
 ### API.RealTimeWait (_Waittime, _Action, ...)
+
 Wartet die angebene Zeit in realen Sekunden und führt anschließend das
  Callback aus.  Die Ausführung erfolgt asynchron. Das bedeutet, dass das
  Skript weiterläuft.
@@ -250,7 +287,9 @@ Wartet die angebene Zeit in realen Sekunden und führt anschließend das
 
 
 
+
 ### API.Round (_Value, _DecimalDigits)
+
 Rundet eine Dezimalzahl kaufmännisch ab.
 
  <b>Hinweis</b>: Es wird manuell gerundet um den Rundungsfehler in der
@@ -276,7 +315,9 @@ Rundet eine Dezimalzahl kaufmännisch ab.
 
 
 
+
 ### API.StartEventJob (_EventType, _Function, ...)
+
 Erzeugt einen neuen Event-Job.
 
  <b>Hinweis</b>: Nur wenn ein Event Job mit dieser Funktion gestartet wird,
@@ -309,7 +350,9 @@ Erzeugt einen neuen Event-Job.
 
 
 
+
 ### API.TraverseTable (_Data, _Table)
+
 Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des Suchwerts wird als Erfolg gewertet. Es können praktisch alle Lua-Werte gesucht werden.
 
  <b>QSB:</b> table.contains(_Data, _Table)
@@ -344,7 +387,9 @@ Sucht in einer eindimensionalen Table nach einem Wert.  Das erste Auftreten des 
 </ul>
 
 
+
 ### API.ValidatePosition (_Pos)
+
 Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
  Eine Position ist Ungültig, wenn sie sich nicht auf der Welt befindet.
@@ -371,7 +416,28 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 
+
+### API.GetControllingPlayer ()
+
+Gibt die ID des kontrollierenden Spielers zurück.  Der erste als menschlich
+ definierte Spieler wird als kontrollierender Spieler angenommen.
+
+ <p><b>Alias:</b> PlayerGetPlayerID</p>
+
+
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | PlayerID |
+
+
+
+
 ### API.AddHotKey (_Key, _Description)
+
 Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
 
  Ist der Hotkey bereits vorhanden, wird -1 zurückgegeben.
@@ -396,7 +462,448 @@ Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
 
 
 
+
+### API.InterfaceGetPlayerName (_PlayerID)
+
+Gibt den Namen des Spielers zurück.
+
+ <b>QSB:</b> API.GetPlayerName(_PlayerID)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des Spielers |
+
+
+
+
+### API.InterfaceGetTerritoryName (_TerritoryID)
+
+Gibt den Namen des Territoriums zurück.
+
+ <b>QSB:</b> API.GetTerritoryName(_TerritoryID)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _TerritoryID | <span class="type">number</span> |  ID des Territoriums |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des Territorium |
+
+
+
+
+### API.InterfaceHideBuildMenu (_Flag)
+
+Versteckt das Baumenü oder blendet es ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideBuildMenu(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideBuyTerritory (_Flag)
+
+Versteckt den Button zum Territorienkauf oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideBuyTerritory(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideDiplomacyMenu (_Flag)
+
+Versteckt den Button des Diplomatiemenü oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideDiplomacyMenu(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideKnightAbility (_Flag)
+
+Versteckt den Button der Heldenfähigkeit oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideKnightAbility(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideKnightButton (_Flag)
+
+Versteckt den Button zur Heldenselektion oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideKnightButton(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideMinimap (_Flag)
+
+Graut die Minimap aus oder macht sie wieder verwendbar.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideMinimap(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideProductionMenu (_Flag)
+
+Versteckt den Button des Produktionsmenü oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideProductionMenu(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideSelectionButton (_Flag)
+
+Versteckt den Button zur Selektion des Militärs oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideSelectionButton(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideToggleMinimap (_Flag)
+
+Versteckt den Umschaltknopf der Minimap oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideToggleMinimap(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceHideWeatherMenu (_Flag)
+
+Versteckt den Button des Wettermenüs oder blendet ihn ein.
+
+ <p><b>Hinweis:</b> Diese Änderung bleibt auch nach dem Laden eines Spielstandes
+ aktiv und muss explizit zurückgenommen werden!</p>
+
+ <b>QSB:</b> API.HideWeatherMenu(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Widget versteckt |
+
+
+
+
+
+### API.InterfaceSetIcon (_WidgetID, _Coordinates, _Size, _Name)
+
+Setzt einen Icon aus einer benutzerdefinierten Icon Matrix.
+
+ Es wird also die Grafik eines Button oder Icon mit einer neuen Grafik
+ ausgetauscht.
+
+ Dabei müssen die Quellen nach gui_768, gui_920 und gui_1080 in der
+ entsprechenden Größe gepackt werden. Die Ordner liegen in graphics/textures.
+ Jede Map muss einen eigenen eindeutigen Namen für jede Grafik verwenden.
+
+ <u>Größen:</u>
+ Die Gesamtgröße ergibt sich aus der Anzahl der Buttons und der Pixelbreite
+ für die jeweilige Grö0e. z.B. 64 Buttons -> Größe * 8 x Größe * 8
+ <ul>
+ <li>768: 41x41</li>
+ <li>960: 52x52</li>
+ <li>1200: 64x64</li>
+ </ul>
+
+ <u>Namenskonvention:</u>
+ Die Namenskonvention wird durch das Spiel vorgegeben. Je nach Größe sind
+ die Namen der Matrizen erweitert mit .png, big.png und verybig.png. Du
+ gibst also niemals die Dateiendung mit an!
+ <ul>
+ <li>Für normale Icons: _Name .. .png</li>
+ <li>Für große Icons: _Name .. big.png</li>
+ <li>Für riesige Icons: _Name .. verybig.png</li>
+ </ul>
+
+ <b>QSB:</b> API.SetIcon(_WidgetID, _Coordinates, _Size, _Name)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _WidgetID | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Widgetpfad oder ID |
+| _Coordinates | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Koordinaten |
+| _Size | <span class="type">number</span> |  Größe des Icon |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name der Icon Matrix |
+
+
+
+
+
+### API.InterfaceSetPlayerColor (_PlayerID, _Color, _Logo, _Pattern)
+
+Setzt eine andere Spielerfarbe.
+
+ <b>QSB:</b> API.SetPlayerColor(_PlayerID, _Color, _Logo, _Pattern)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Color | <span class="type">number</span> |  Spielerfarbe |
+| _Logo | <span class="type">number</span> |  Logo (optional) |
+| _Pattern | <span class="type">number</span> |  Pattern (optional) |
+
+
+
+
+
+### API.InterfaceSetPlayerName (_PlayerID, _Name)
+
+Gibt dem Spieler einen neuen Namen.
+
+ <b>QSB:</b> API.SetPlayerName(_PlayerID, _Name)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Name | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Spielers |
+
+
+
+
+
+### API.InterfaceSetPlayerPortrait (_PlayerID, _Portrait)
+
+Setzt das Portrait eines Spielers.
+
+ Dabei gibt es 3 verschiedene Varianten:
+ <ul>
+ <li>Wenn _Portrait nicht gesetzt wird, wird das Portrait des Primary
+ Knight genommen.</li>
+ <li>Wenn _Portrait ein existierendes Entity ist, wird anhand des Typs
+ das Portrait bestimmt.</li>
+ <li>Wenn _Portrait der Modellname eines Portrait ist, wird der Wert
+ als Portrait gesetzt.</li>
+ </ul>
+
+ Wenn kein Portrait bestimmt werden kann, wird H_NPC_Generic_Trader verwendet.
+
+ <b>QSB:</b> API.SetPlayerPortrait(_PlayerID, _Portrait)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  ID des Spielers |
+| _Portrait | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Models |
+
+
+
+
+
+### API.InterfaceSetTooltipCosts (_Title, _Text, _DisabledText, _Costs, _InSettlement)
+
+Ändert den Beschreibungstext und die Kosten eines Button.
+
+ Wichtig ist zu beachten, dass diese Funktion in der Update-Funktion des
+ Button oder Icon ausgeführt werden muss.
+
+ <b>QSB:</b> API.SetTooltipCosts(_Title, _Text, _DisabledText, _Costs, _InSettlement)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |         Titel des Tooltip |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Text des Tooltip |
+| _DisabledText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Textzusatz wenn inaktiv |
+| _Costs | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |         Kostentabelle |
+| _InSettlement | <span class="type">boolean</span> |  Kosten in Siedlung suchen |
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="tqsb_x_acomp.html#API.InterfaceSetTooltipNormal">API.InterfaceSetTooltipNormal</a>
+
+
+</ul>
+
+
+
+
+### API.InterfaceSetTooltipNormal (_Title, _Text, _DisabledText)
+
+Ändert den Beschreibungstext eines Button oder eines Icon.
+
+ Wichtig ist zu beachten, dass diese Funktion in der Update-Funktion des
+ Button oder Icon ausgeführt werden muss.
+
+ Die Funktion kann auch mit deutsch/english lokalisierten Tabellen als
+ Text gefüttert werden. In diesem Fall wird der deutsche Text genommen,
+ wenn es sich um eine deutsche Spielversion handelt. Andernfalls wird
+ immer der englische Text verwendet.
+
+ <b>QSB:</b> API.SetTooltipNormal(_Title, _Text, _DisabledText)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Title | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |         Titel des Tooltip |
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |          Text des Tooltip |
+| _DisabledText | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Textzusatz wenn inaktiv |
+
+
+
+
+
 ### API.RemoveHotKey (_ID)
+
 Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
  <b>QSB:</b> API.RemoveShortcutEntry(_ID)
@@ -412,12 +919,13 @@ Entfernt eine Beschreibung eines selbst gewählten Hotkeys.
 
 
 
-### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
-Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
- sie als Liste zurück.
 
- <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
- <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
+### API.SpeedLimitSet (_Limit)
+
+Diese Funktion setzt die maximale Spielgeschwindigkeit bis zu der das Spiel
+ beschleunigt werden kann.
+
+ <b>QSB:</b> API.SetSpeedLimit(_Limit)
 
 
 
@@ -425,24 +933,98 @@ Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
-| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
-| _Territory | <span class="type">number</span> |  Zielterritorium |
+| _Limit | <span class="type">number</span> |  Obergrenze für Spielgeschwindigkeit |
 
 
 
 
-**Beispiel:**
-<ul>
+
+### API.SetCattleBabyMode (_Flag)
+
+Aktiviert oder deaktiviert den "Baby Mode" für Kühe.
+
+ Ist der Modus aktiv, werden neu gekaufte Tiere mit 40% ihrer Große erzeugt
+ und wachseln allmählich heran. Dies ist nur kosmetisch und hat keinen
+ Einfluss auf ihre Funktion.
+
+ <b>QSB:</b> API.ConfigureCattleBreeding(_Data)
 
 
-<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Baby Mode aktivieren/deaktivieren |
 
 
-</ul>
+
+
+
+### API.SetSheepBabyMode (_Flag)
+
+Aktiviert oder deaktiviert den "Baby Mode" für Schafe.
+
+ Ist der Modus aktiv, werden neu gekaufte Tiere mit 40% ihrer Große erzeugt
+ und wachseln allmählich heran. Dies ist nur kosmetisch und hat keinen
+ Einfluss auf ihre Funktion.
+
+ <b>QSB:</b> API.ConfigureSheepBreeding(_Data)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Baby Mode aktivieren/deaktivieren |
+
+
+
+
+
+### API.UseBreedCattle (_Flag)
+
+Erlaube oder verbiete dem Spieler Kühe zu züchten.
+
+ Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
+
+ <b>QSB:</b> API.ActivateCattleBreeding(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Kuhzucht aktiv/inaktiv |
+
+
+
+
+
+### API.UseBreedSheeps (_Flag)
+
+Erlaube oder verbiete dem Spieler Schafe zu züchten.
+
+ Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
+
+ <b>QSB:</b> API.ActivateSheepBreeding(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Schafzucht aktiv/inaktiv |
+
+
+
 
 
 ### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
+
 Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
  der beiden möglichen Buttons verwendet wird.
 
@@ -505,7 +1087,9 @@ Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
 </ul>
 
 
+
 ### API.RemoveCustomBuildingButton (_Index)
+
 Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
 
  <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
@@ -527,6 +1111,38 @@ Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
 
 <pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
 </span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
+
+
+</ul>
+
+
+
+### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
+
+Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
+ sie als Liste zurück.
+
+ <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
+ <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
+| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
+| _Territory | <span class="type">number</span> |  Zielterritorium |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
 
 
 </ul>

@@ -13,7 +13,9 @@ Es können Schatztruhen und Ruinen mit Inhalten bestückt werden.
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(1) Anzeigekontrolle</a></li>
  <li><a href="modules.QSB_2_Objects.QSB_2_Objects.html">(2) Interaktive Objekte</a></li>
  </ul>
+
 ### API.CreateRandomChest (_Name, _Good, _Min, _Max, _Condition, _Action)
+
 Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
  des angegebenen Typs.
 
@@ -57,7 +59,9 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 </ul>
 
 
+
 ### API.CreateRandomGoldChest (_Name)
+
 Erstellt eine Schatztruhe mit einer zufälligen Menge Gold.
 
 
@@ -80,7 +84,9 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge Gold.
 </ul>
 
 
+
 ### API.CreateRandomLuxuryChest (_Name)
+
 Erstellt eine Schatztruhe mit zufälligen Luxusgütern.
 
  Luxusgüter können seien: Salz, Farben (, Edelsteine, Musikinstrumente
@@ -107,7 +113,9 @@ Erstellt eine Schatztruhe mit zufälligen Luxusgütern.
 </ul>
 
 
+
 ### API.CreateRandomResourceChest (_Name)
+
 Erstellt eine Schatztruhe mit zufälligen Gütern.
 
  Güter können seien: Eisen, Fisch, Fleisch, Getreide, Holz,
@@ -134,7 +142,9 @@ Erstellt eine Schatztruhe mit zufälligen Gütern.
 </ul>
 
 
+
 ### API.CreateRandomTreasure (_Name, _Good, _Min, _Max, _Condition, _Action)
+
 Erstellt ein beliebiges IO mit einer zufälligen Menge an Waren
  des angegebenen Typs.
 

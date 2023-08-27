@@ -7,7 +7,9 @@ Erlaubt es Notizen zu einem Quest hinzuzufügen.
  <li><a href="modules.QSB_1_Requester.QSB_1_Requester.html">(1) Requester</a></li>
  <li><a href="modules.QSB_2_Quest.QSB_2_Quest.html">(2) Aufträge</a></li>
  </ul>
+
 ### QSB.JournalEntryNameToQuestName
+
 Stellt Behavior bereit um die Tagebuchfunktion über den Assistenten nutzbar
  zu machen.
 
@@ -15,7 +17,9 @@ Stellt Behavior bereit um die Tagebuchfunktion über den Assistenten nutzbar
 
 
 
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -26,7 +30,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.AddJournalEntryToQuest (_ID, _Quest)
+
 Fügt einen Tagebucheintrag zu einem Quest hinzu.
 
 
@@ -50,7 +56,9 @@ Fügt einen Tagebucheintrag zu einem Quest hinzu.
 </ul>
 
 
+
 ### API.AllowNotesForQuest (_Quest, _Flag)
+
 Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 
  <b>Hinweis</b>: Die Zusatzinformationen müssen für den Quest aktiv sein.
@@ -80,7 +88,9 @@ Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 </ul>
 
 
+
 ### API.AlterJournalEntry (_ID, _Text)
+
 Ändert den Text einer Zusatzinformation.
 
  <b>Hinweis</b>: Der neue Text bezieht sich auf den Eintrag mit der ID. Ist
@@ -111,7 +121,9 @@ Aktiviert die Möglichkeit, selbst Notizen zu schreiben.
 </ul>
 
 
+
 ### API.CreateJournalEntry (_Text)
+
 Fugt eine Zusatzinformation für diesen Quests hinzu.
 
  <b>Hinweis</b>: Die erzeugte ID ist immer eindeutig für alle Einträge,
@@ -150,7 +162,9 @@ Fugt eine Zusatzinformation für diesen Quests hinzu.
 </ul>
 
 
+
 ### API.DeleteJournalEntry (_ID)
+
 Entfernt einen Eintrag aus den Zusatzinformationen.
 
  <b>Hinweis</b>: Ein Eintrag wird niemals wirklich gelöscht, sondern nur
@@ -177,7 +191,9 @@ Entfernt einen Eintrag aus den Zusatzinformationen.
 </ul>
 
 
+
 ### API.HighlightJournalEntry (_ID, _Important)
+
 Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
  setzt ihn zurück.
 
@@ -207,7 +223,9 @@ Hebt einen Eintrag aus den Zusatzinformationen als wichtig hervor oder
 </ul>
 
 
+
 ### API.RemoveJournalEntryFromQuest (_ID, _Quest)
+
 Entfernt einen Tagebucheintrag von einem Quest.
 
 
@@ -231,7 +249,9 @@ Entfernt einen Tagebucheintrag von einem Quest.
 </ul>
 
 
+
 ### API.RestoreJournalEntry (_ID)
+
 Stellt einen gelöschten Eintrag in den Zusatzinformationen wieder her.
 
 
@@ -254,7 +274,9 @@ Stellt einen gelöschten Eintrag in den Zusatzinformationen wieder her.
 </ul>
 
 
+
 ### API.ShowJournalForQuest (_Quest, _Flag)
+
 Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
  übergebenen Quest.
 
@@ -289,7 +311,9 @@ Aktiviert oder Deaktiviert die Verfügbarkeit der Zusatzinformationen für den
 </ul>
 
 
+
 ### Reprisal_JournaHighlight (_QuestName, _EntryName, _Highlighted)
+
 Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 
@@ -304,7 +328,9 @@ Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 
 
+
 ### Reprisal_JournalEnable (_QuestName, _Active)
+
 Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 
@@ -318,7 +344,9 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 
 
+
 ### Reprisal_JournalRemove (_QuestName, _EntryName)
+
 Entfernt einen Tagebucheintrag von einem Quest.
 
 
@@ -332,7 +360,9 @@ Entfernt einen Tagebucheintrag von einem Quest.
 
 
 
+
 ### Reprisal_JournalWrite (_QuestName, _EntryName, _EntryText)
+
 Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 
 
@@ -347,7 +377,9 @@ Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 
 
 
+
 ### Reward_JournaHighlight (_QuestName, _EntryName, _Highlighted)
+
 Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 
@@ -362,7 +394,9 @@ Hebt einen Eintrag im Tagebuch hervor oder setzt ihn auf normal zurück.
 
 
 
+
 ### Reward_JournalEnable (_QuestName, _Active)
+
 Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 
@@ -376,7 +410,9 @@ Zeigt das Tagebuch für einen Quest an oder versteckt es.
 
 
 
+
 ### Reward_JournalRemove (_QuestName, _EntryName)
+
 Entfernt einen Tagebucheintrag von einem Quest.
 
 
@@ -390,7 +426,9 @@ Entfernt einen Tagebucheintrag von einem Quest.
 
 
 
+
 ### Reward_JournalWrite (_QuestName, _EntryName, _EntryText)
+
 Schreibt einen Tagebucheintrag zu dem angegebenen Quest.
 
 

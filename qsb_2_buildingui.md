@@ -5,7 +5,9 @@ Ermöglicht es zusätzliche Buttons im Gebäudemenü platzieren.
  <li><a href="qsb.html">(0) Basismodul</a></li>
  <li><a href="modules.QSB_1_GuiControl.QSB_1_GuiControl.html">(0) Anzeigesteuerung</a></li>
  </ul>
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -19,7 +21,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.AddBuildingButton (_Action, _Tooltip, _Update)
+
 Fügt einen allgemeinen Gebäudeschalter hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -78,7 +82,9 @@ Fügt einen allgemeinen Gebäudeschalter hinzu.
 </ul>
 
 
+
 ### API.AddBuildingButtonAtPosition (_X, _Y, _Action, _Tooltip, _Update)
+
 Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -143,7 +149,9 @@ Fügt einen allgemeinen Gebäudeschalter an der Position hinzu.
 </ul>
 
 
+
 ### API.AddBuildingButtonByEntity (_ScriptName, _Action, _Tooltip, _Update)
+
 Fügt einen Gebäudeschalter für das Entity hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -181,7 +189,9 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 
+
 ### API.AddBuildingButtonByEntityAtPosition (_ScriptName, _X, _Y, _Action, _Tooltip, _Update)
+
 Fügt einen Gebäudeschalter für das Entity hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -221,7 +231,9 @@ Fügt einen Gebäudeschalter für das Entity hinzu.
 
 
 
+
 ### API.AddBuildingButtonByType (_Type, _Action, _Tooltip, _Update)
+
 Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -259,7 +271,9 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 
+
 ### API.AddBuildingButtonByTypeAtPosition (_Type, _X, _Y, _Action, _Tooltip, _Update)
+
 Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
  Einem Gebäude können maximal 6 Buttons zugewiesen werden! Auf diese Weise
@@ -299,7 +313,9 @@ Fügt einen Gebäudeschalter für den Entity-Typ hinzu.
 
 
 
+
 ### API.DropBuildingButton (_ID)
+
 Entfernt einen allgemeinen Gebäudeschalter.
 
 
@@ -322,7 +338,9 @@ Entfernt einen allgemeinen Gebäudeschalter.
 </ul>
 
 
+
 ### API.DropBuildingButtonFromEntity (_ScriptName, _ID)
+
 Entfernt einen Gebäudeschalter vom benannten Gebäude.
 
 
@@ -346,7 +364,9 @@ Entfernt einen Gebäudeschalter vom benannten Gebäude.
 </ul>
 
 
+
 ### API.DropBuildingButtonFromType (_Type, _ID)
+
 Entfernt einen Gebäudeschalter vom Gebäudetypen.
 
 
@@ -365,6 +385,167 @@ Entfernt einen Gebäudeschalter vom Gebäudetypen.
 
 
 <pre class="example">API.DropBuildingButtonFromType(Entities.B_Bakery, SpecialButtonID);</pre>
+
+
+</ul>
+
+
+
+### API.SetDowngradeCosts (_Amount)
+
+Setze die Kosten für den Rückbau von Gebäuden
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Amount | <span class="type">number</span> |  Setze Kosten für den Rückbau von Gebäuden |
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb_2_buildingui.html#API.AddBuildingButton">API.AddBuildingButton</a>
+
+
+</ul>
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Downgrade Kosten auf 50 Gold setzen
+</span>API.SetDowngradeCosts(<span class="number">50</span>)
+<span class="comment">-- Downgrade Kosten zurücksetzen
+</span>API.SetDowngradeCosts(<span class="number">0</span>)</pre>
+
+
+</ul>
+
+
+
+### API.UseDowngrade (_Flag)
+
+Aktiviere oder deaktiviere Rückbau bei Stadt- und Rohstoffgebäuden.  Die
+ Rückbaufunktion erlaubt es dem Spieler bei Stadt- und Rohstoffgebäude
+ der Stufe 2 und 3 jeweils eine Stufe zu zerstören. Der überflüssige
+ Arbeiter wird entlassen.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Downgrade nutzen |
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb_2_buildingui.html#API.AddBuildingButton">API.AddBuildingButton</a>
+
+
+</ul>
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Downgrade nutzen
+</span>API.UseDowngrade(<span class="keyword">true</span>)
+<span class="comment">-- Downgrade deaktivieren
+</span>API.UseDowngrade(<span class="keyword">false</span>)</pre>
+
+
+</ul>
+
+
+
+### API.UseSingleReserve (_Flag)
+
+Aktiviert oder deaktiviert die Single Reserve Buttons.  Single Reserve ermöglicht
+ das Anhalten des Verbrauchs eines Gebäudetyps.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Single Reserve nutzen |
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb_2_buildingui.html#API.AddBuildingButton">API.AddBuildingButton</a>
+
+
+</ul>
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Single Reserve nutzen
+</span>API.UseSingleReserve(<span class="keyword">true</span>)
+<span class="comment">-- Single Reserve deaktivieren
+</span>API.UseSingleReserve(<span class="keyword">false</span>)</pre>
+
+
+</ul>
+
+
+
+### API.UseSingleStop (_Flag)
+
+Aktiviert oder deaktiviert die Single Stop Buttons.  Single Stop ermöglicht
+ das Anhalten eines einzelnen Betriebes, anstelle des Anhaltens aller
+ Betriebe des gleichen Typs.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Single Stop nutzen |
+
+
+
+### Verwandte Themen:
+<ul>
+
+
+<a href="qsb_2_buildingui.html#API.AddBuildingButton">API.AddBuildingButton</a>
+
+
+</ul>
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Single Stop nutzen
+</span>API.UseSingleStop(<span class="keyword">true</span>)
+<span class="comment">-- Single Stop deaktivieren
+</span>API.UseSingleStop(<span class="keyword">false</span>)</pre>
 
 
 </ul>

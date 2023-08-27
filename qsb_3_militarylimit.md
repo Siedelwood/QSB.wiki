@@ -7,7 +7,9 @@ Dieses Modul ermöglicht es das Soldatenlimit eines Spielers frei festzulegen.
  <ul>
  <li><a href="qsb.html">(0) Basismodul</a></li>
  </ul>
+
 ### QSB.ScriptEvents
+
 Events, auf die reagiert werden kann.
 
 | Name | Typ | Beschreibung |
@@ -19,7 +21,9 @@ Events, auf die reagiert werden kann.
 
 
 
+
 ### API.GetPlayerSoldierLimit (_PlayerID)
+
 Gibt das aktuelle Soldatenlimit des Spielers zurück.
 
 
@@ -48,7 +52,9 @@ Gibt das aktuelle Soldatenlimit des Spielers zurück.
 </ul>
 
 
+
 ### API.SetPlayerSoldierLimit (_PlayerID, _Function)
+
 Setzt die Funktion zur Berechnung des Soldatenlimit.
 
  Wird die Funktion nil gesetzt, wird der Standard in Abhängigkeit der
