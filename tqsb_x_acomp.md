@@ -417,6 +417,72 @@ Prüft, ob eine Positionstabelle eine gültige Position enthält.
 
 
 
+### API.AddFlights (_Cutscene)
+
+Erzeugt die Funktionen zur Erstellung von Flights in einer Cutsceme und
+ bindet sie an die Cutscene.  Diese Funktion muss vor dem Start einer
+ Cutscene aufgerufen werden um Flights hinzuzufügen.
+ <ul>
+ <li><a href="#AF">AF</a></li>
+ </ul>
+
+ <b>Alias</b>: AddFlights
+
+ <b>QSB:</b> API.AddCutscenePages(_Cutscene)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene Definition |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">function</span> | <a href="#AF">AF</a> |
+
+
+
+
+### API.CutsceneStart (_Cutscene)
+
+Startet eine Cutscene.
+
+ Die einzelnen Flights einer Cutscene werden als CS-Dateien definiert.
+
+ Eine Cutscene besteht aus den einzelnen Kameraflügen, also Flights, und
+ speziellen Feldern, mit denen weitere Einstellungen gemacht werden können.
+ Siehe dazu auch das Briefing System für einen Vergleich.
+
+ Die Funktion gibt die ID der Cutscene zurück, mit der geprüft werden kann,
+ ob die Cutscene beendet ist.
+
+ <b>Alias</b>: StartCutscene
+
+ <b>QSB:</b> API.StartCutscene(_Cutscene, _Name, _PlayerID)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene table |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Cutscene |
+
+
+
+
 ### API.GetControllingPlayer ()
 
 Gibt die ID des kontrollierenden Spielers zurück.  Der erste als menschlich
@@ -1111,6 +1177,74 @@ Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
 
 <pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
 </span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
+
+
+</ul>
+
+
+
+### API.TravelingSalesmanCreate (_Description)
+
+Erstellt einen fahrender Händler mit zufälligen Angeboten.
+
+ Soll immer das selbe angeboten werden, darf es nur genauso viele Angebote
+ geben, wie als Maximum gesetzt wird.
+
+ Es kann mehr als einen fahrender Händler auf der Map geben.
+
+ <h5>Angebote</h5>
+ Es können Waren, Soldaten oder Entertainer angeboten werden. Aus allen
+ definierten Angeboten werden zufällig Angebote in der angegebenen Mange
+ ausgesucht und gesetzt.
+
+ <h5>Routen</h5>
+ Um die Route anzugeben, wird ein Name eingegeben. Es werden alle fortlaufend
+ nummerierte Punkte mit diesem Namen gesucht. Alternativ kann auch eine
+ Liste von Punkten angegeben werden. Es muss mindestens 2 Punkte geben.
+
+ <b>Alias</b>: TravelingSalesmanActivate
+
+ <b>QSB:</b> API.InitHarbor(_PlayerID, ...)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des Händlers |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> TraderDescription = {
+    PlayerID   = <span class="number">2</span>,       <span class="comment">-- Partei des Hafen
+</span>    Path       = <span class="string">"SH2WP"</span>, <span class="comment">-- Pfad (auch als Table einzelner Punkte möglich)
+</span>    Duration   = <span class="number">150</span>,     <span class="comment">-- Ankerzeit in Sekunden (Standard: 360)
+</span>    Interval   = <span class="number">3</span>,       <span class="comment">-- Monate zwischen zwei Anfarten (Standard: 2)
+</span>    OfferCount = <span class="number">4</span>,       <span class="comment">-- Anzahl Angebote (1 bis 4) (Standard: 4)
+</span>    NoIce      = <span class="keyword">true</span>,    <span class="comment">-- Schiff kommt nicht im Winter (Standard: false)
+</span>    Offers = {
+        <span class="comment">-- Angebot, Menge
+</span>        {<span class="string">"G_Gems"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Iron"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Beer"</span>, <span class="number">2</span>},
+        {<span class="string">"G_Stone"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Sheep"</span>, <span class="number">1</span>},
+        {<span class="string">"G_Cheese"</span>, <span class="number">2</span>},
+        {<span class="string">"G_Milk"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Grain"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Broom"</span>, <span class="number">2</span>},
+        {<span class="string">"U_CatapultCart"</span>, <span class="number">1</span>},
+        {<span class="string">"U_MilitarySword"</span>, <span class="number">3</span>},
+        {<span class="string">"U_MilitaryBow"</span>, <span class="number">3</span>}
+    },
+};
+API.TravelingSalesmanCreate(TraderDescription);</pre>
 
 
 </ul>

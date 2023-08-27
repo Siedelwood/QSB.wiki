@@ -14,7 +14,7 @@ Es können Schatztruhen und Ruinen mit Inhalten bestückt werden.
  <li><a href="modules.QSB_2_Objects.QSB_2_Objects.html">(2) Interaktive Objekte</a></li>
  </ul>
 
-### API.CreateRandomChest (_Name, _Good, _Min, _Max, _Condition, _Action)
+### API.CreateRandomChest (_Name, _Good, _Min, _Max, _Action, _Condition)
 
 Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
  des angegebenen Typs.
@@ -32,8 +32,8 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 | _Good | <span class="type">number</span> |       Warentyp |
 | _Min | <span class="type">number</span> |        Mindestmenge |
 | _Max | <span class="type">number</span> |        (Optional) Maximalmenge |
-| _Condition | <span class="type">number</span> |  (Optional) Bedingung zur Aktivierung |
 | _Action | <span class="type">number</span> |     (Optional) Aktion nach Aktivierung |
+| _Condition | <span class="type">number</span> |  (Optional) Bedingung zur Aktivierung |
 
 
 
@@ -47,13 +47,11 @@ Erstellt eine Schatztruhe mit einer zufälligen Menge an Waren
 
 
 <li><pre class="example"><span class="comment">-- Bepspiel #2: Truhe mit Aktion
-</span><span class="comment">-- Wird die Bedingung weggelassen, tritt die Aktion an ihre Stelle
 </span>API.CreateRandomChest(<span class="string">"well1"</span>, Goods.G_Gems, <span class="number">100</span>, <span class="number">300</span>, MyActionFunction);</pre></li>
 
 
 <li><pre class="example"><span class="comment">-- Bepspiel #3: Truhe mit Bedingung
-</span><span class="comment">-- Wenn eine Bedingung gebraucht wird, muss eine Aktion angegeben werden.
-</span>API.CreateRandomChest(<span class="string">"well1"</span>, Goods.G_Gems, <span class="number">100</span>, <span class="number">300</span>, MyConditionFunction, MyActionFunction);</pre></li>
+</span>API.CreateRandomChest(<span class="string">"well1"</span>, Goods.G_Gems, <span class="number">100</span>, <span class="number">300</span>, MyActionFunction, MyConditionFunction);</pre></li>
 
 
 </ul>

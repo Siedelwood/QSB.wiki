@@ -66,3 +66,29 @@ Erzeugt eine Questkette.  Diese Quests werden alle in Folge ausgeführt, wobei d
 </ul>
 
 
+
+### API.SetChainedQuestsDefaultDelay (_Delay)
+
+Bestimmt die Wartezeit zum Start der nächsten Quest in der Questkette
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Delay | <span class="type">number</span> |  Wartezeit zur nächsten Quest der Kette |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Quests in einer Questkette sollen immer sofort nach der letzten starten
+</span>API.SetChainedQuestsDefaultDelay(<span class="number">0</span>) </pre>
+
+
+</ul>
+
+
