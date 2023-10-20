@@ -44,6 +44,9 @@ Aktiviert oder deaktiviert den erweiterten Zoom.
 
 Fokusiert die Kamera auf dem Entity.
 
+ Alias: SetCameraToEntity
+
+
 
 **Parameter:**
 
