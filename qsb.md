@@ -1988,7 +1988,7 @@ Liste der unterstützten Scripting Values.
  <li><b>QSB.ScriptingValue.Health</b><br>
  Setzt die Gesundheit eines Entity ohne Folgeaktionen zu triggern.</li>
  <li><b>QSB.ScriptingValue.Player</b><br>
- Setzt den Besitzer des Entity ohne Plausibelitätsprüfungen.</li>
+ Setzt den Besitzer des Entity ohne Plausibilitätsprüfungen.</li>
  <li><b>QSB.ScriptingValue.Size</b><br>
  Setzt den Größenfaktor eines Entities als Float.</li>
  <li><b>QSB.ScriptingValue.Visible</b><br>
