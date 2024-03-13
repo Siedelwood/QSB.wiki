@@ -372,6 +372,23 @@ Gibt oder entzieht einem KI-Spieler die Kontrolle über ein Entity.
 
 
 
+### Reward_InitTradePost (...)
+
+Erstellt einen Handelsposten.
+
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| ... |  |  |
+
+
+
+
+
 ### Reward_MoveToPosition (_ScriptName, _Destination, _Distance, _Angle)
 
 Bewegt einen Siedler relativ zu einem Zielpunkt.
