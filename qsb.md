@@ -1797,7 +1797,7 @@ Deaktiviert das Speichern des Spiels.
 
 ### API.ConvertFloatToInteger (_Value)
 
-Konvertirert den Wert in eine Gleitkommazahl.
+Konvertiert den Wert in eine Ganzzahl.
 
 
 **Parameter:**
@@ -1828,21 +1828,21 @@ Konvertirert den Wert in eine Gleitkommazahl.
 
 ### API.ConvertIntegerToFloat (_Value)
 
-Konvertirert den Wert in eine Ganzzahl.
+Konvertiert den Wert in eine Gleitkommazahl.
 
 
 **Parameter:**
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Value | <span class="type">number</span> |  Gleitkommazahl |
+| _Value | <span class="type">number</span> |  Ganzzahl |
 
 
 **Rückgabe:**
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | Konvertierte Ganzzahl |
+| <span class="type">number</span> | Konvertierte Gleitkommazahl |
 
 
 
@@ -1851,6 +1851,99 @@ Konvertirert den Wert in eine Ganzzahl.
 
 
 <pre class="example"><span class="keyword">local</span> Converted = API.ConvertIntegerToFloat(Value)</pre>
+
+
+</ul>
+
+
+
+### API.GetEntityModel (_Entity)
+
+Gibt das Model der Entität zurück.
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |  Entity (Scriptname oder ID) |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Model der Entität |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Model = API.GetEntityModel(<span class="string">"Scriptname"</span>)</pre>
+
+
+</ul>
+
+
+
+### API.GetEntityPlayer (_Entity)
+
+Gibt den Besitzer des Entity zurück.
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Scriptname des Entity |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Besitzer des Entity |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> PlayerID = API.GetEntityPlayer(<span class="string">"Scriptname"</span>)</pre>
+
+
+</ul>
+
+
+
+### API.GetEntityScale (_Entity)
+
+Gibt den Größenfaktor des Entity zurück.
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |  Entity (Scriptname oder ID) |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Größenfaktor des Entity |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> Scale = API.GetEntityScale(<span class="string">"Scriptname"</span>)</pre>
 
 
 </ul>
@@ -1915,6 +2008,60 @@ Gibt den Wert auf dem übergebenen Index für das Entity zurück.
 
 
 <pre class="example"><span class="keyword">local</span> PlayerID = API.GetInteger(<span class="string">"HansWurst"</span>, QSB.ScriptingValue.Player);</pre>
+
+
+</ul>
+
+
+
+### API.SetEntityPlayer (_Entity, _PlayerID)
+
+Setzt den Besitzer des Entity.
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |   Entity (Scriptname oder ID) |
+| _PlayerID | <span class="type">number</span> |  ID des Besitzers |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SetEntityPlayer(<span class="string">"Scriptname"</span>, <span class="number">3</span>)</pre>
+
+
+</ul>
+
+
+
+### API.SetEntityScale (_Entity, _Scale)
+
+Setzt die Größe des Entity.  Wenn es sich um einen Siedler handelt, wird
+ versucht einen neuen Speedfactor zu setzen.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |  Entity (Scriptname oder ID) |
+| _Scale | <span class="type">number</span> |  Neuer Größenfaktor |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.SetEntityScale(<span class="string">"Scriptname"</span>, <span class="number">1.5</span>)</pre>
 
 
 </ul>
@@ -1992,7 +2139,9 @@ Liste der unterstützten Scripting Values.
  <li><b>QSB.ScriptingValue.Size</b><br>
  Setzt den Größenfaktor eines Entities als Float.</li>
  <li><b>QSB.ScriptingValue.Visible</b><br>
- Sichtbarkeit eines Entities abfragen (801280 == sichtbar)</li>
+ Sichtbarkeit eines Entities abfragen. (801280 == sichtbar)</li>
+ <li><b>QSB.ScriptingValue.Model</b><br>
+ Wenn ein Model gesetzt ist, wird dieses zurückgegeben.</li>
  <li><b>QSB.ScriptingValue.NPC</b><br>
  NPC-Flag eines Siedlers setzen (0 = inaktiv, 1 - 4 = aktiv)</li>
  </ul>
