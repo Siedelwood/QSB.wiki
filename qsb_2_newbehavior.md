@@ -108,7 +108,7 @@ Der Spieler muss eine Anzahl an Gegenständen finden, die bei den angegebenen
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Positions | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Präfix aller durchnummerierten Enttities |
+| _Positions | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Präfix aller durchnummerierten Entities |
 | _Model | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |      Model für alle Gegenstände |
 | _Distance | <span class="type">number</span> |   Aktivierungsdistanz (0 = Default = 300) |
 

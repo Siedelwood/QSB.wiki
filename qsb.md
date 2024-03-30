@@ -4901,8 +4901,6 @@ Zerstört einen über ein Behavior erzeugten Effekt.
 
 Ein benanntes Entity wird entfernt.
 
- <b>Hinweis</b>: Das Entity wird durch ein XD_ScriptEntity ersetzt. Es
- behält Name, Besitzer und Ausrichtung.
 
 
 
