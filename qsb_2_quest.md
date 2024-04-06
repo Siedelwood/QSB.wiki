@@ -259,3 +259,156 @@ Erstellt einen Quest.
 </ul>
 
 
+
+### API.CreateQuestDialog (_Messages)
+
+Erzeugt aus einer Table mit Daten eine Reihe von Nachrichten, die nach
+ einander angezeigt werden.
+
+ Dabei sind die eingestellten Wartezeiten in Echtzeit gemessen. Somit ist es
+ egal, wie hoch die Spielgeschwindigkeit ist. Die Dialoge warten alle
+ automatisch 12 Sekunden, wenn nichts anderes eingestellt wird.
+
+ Ein Dialog kann als Nachfolge auf einen Quest oder einen anderen Dialog
+ erzeugt werden, indem Ancestor gleich dem Questnamen gesetzt wird. Die
+ Wartezeit ist automatisch 0 Sekunden. Will man eine andere Wartezeit,
+ so muss Delay gesetzt werden.
+
+ Diese Funktion ist geeignet um längere Quest-Dialoge zu konfigurieren!
+
+ <b>Alias</b>: QuestDialog
+
+ Einzelne Parameter pro Eintrag:
+ <ul>
+ <li>Anzeigetext der Nachricht</li>
+ <li>PlayerID des Sender der Nachricht</li>
+ <li>PlayerID des Empfängers der Nachricht</li>
+ <li>Wartezeit zur vorangegangenen Nachricht</li>
+ <li>Action-Funktion der Nachricht</li>
+ </ul>
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Messages | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Liste der anzuzeigenden Nachrichten |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | Name des letzten Quest</li> |
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> | Namensliste der Quests</li> |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.CreateQuestDialog{
+    Name = <span class="string">"DialogName"</span>,
+    Ancestor = <span class="string">"SomeQuestName"</span>,
+    Delay = <span class="number">12</span>,
+
+    {<span class="string">"Hallo, wie geht es dir?"</span>, <span class="number">4</span>, <span class="number">1</span>, <span class="number">8</span>},
+    {<span class="string">"Mir geht es gut, wie immer!"</span>, <span class="number">1</span>, <span class="number">1</span>, <span class="number">8</span>, SomeCallbackFunction},
+    {<span class="string">"Das ist doch schön."</span>, <span class="number">4</span>, <span class="number">1</span>, <span class="number">8</span>},
+};</pre>
+
+
+</ul>
+
+
+
+### API.CreateQuestMessage (_Text, _Sender, _Receiver, _AncestorWt, _Callback, _Ancestor)
+
+Erzeugt eine Nachricht im Questfenster.
+
+ Der Quest wird immer nach Ablauf der Wartezeit nach
+ Abschluss des Ancestor Quest gestartet bzw. unmittelbar, wenn es keinen
+ Ancestor Quest gibt. Das Callback ist eine Funktion, die zur Anzeigezeit
+ des Quests ausgeführt wird.
+
+ Alle Paramater sind optional und können von rechts nach links weggelassen
+ oder mit nil aufgefüllt werden.
+
+ <b>Alias</b>: QuestMessage
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Text | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |         Anzeigetext der Nachricht |
+| _Sender | <span class="type">number</span> |       Sender der Nachricht |
+| _Receiver | <span class="type">number</span> |     Receiver der Nachricht |
+| _AncestorWt | <span class="type">number</span> |   Wartezeit |
+| _Callback | <span class="type">function</span> |     Callback |
+| _Ancestor | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |     Vorgänger-Quest |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> | QuestName |
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example">API.CreateQuestMessage(<span class="string">"Das ist ein Text"</span>, <span class="number">4</span>, <span class="number">1</span>);</pre>
+
+
+</ul>
+
+
+
+### API.InterruptQuestDialog (_Dialog)
+
+Unterbricht einen laufenden oder noch nicht gestarteten Quest-Dialog.
+
+ Die Funktion kann entweder anhand eines Dialognamen den Dialog zurücksetzen
+ oder direkt die Table der erzeugten Quests annehmen.
+
+ <b>Alias</b>: QuestDialogInterrupt
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Dialog der abgebrochen wird |
+
+
+
+
+
+### API.RestartQuestDialog (_Dialog)
+
+Setzt einen Quest-Dialog zurück sodass er erneut gestartet werden kann.
+
+ Die Funktion kann entweder anhand eines Dialognamen den Dialog zurücksetzen
+ oder direkt die Table der erzeugten Quests annehmen.
+
+ <b>Alias</b>: QuestDialogRestart
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Dialog | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Dialog der neu gestartet wird |
+
+
+
+
