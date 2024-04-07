@@ -101,6 +101,6 @@ Im folgenden wird noch die Dokumentation der Addons aufgelistet. Diese werden vo
 [Addon (2) HuntableLifestock](https://github.com/Siedelwood/QSB/wiki/qsb_eisenmonoxid_addon_2_huntablelifestock)
  
  
-[Addon (1) Questketten](https://github.com/Siedelwood/QSB/wiki/qsb_jelumar_addon_1_chainedquests)
+[Addon (3) Questketten](https://github.com/Siedelwood/QSB/wiki/qsb_jelumar_addon_1_chainedquests)
  
  
