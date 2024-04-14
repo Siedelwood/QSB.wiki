@@ -48,6 +48,30 @@ Der Spieler muss mindestens den angegebenen Ruf erreichen.  Der Ruf muss
 
 
 
+### Goal_Decide (_Text, _Title, _Labels)
+
+Lässt den Spieler zwischen zwei Antworten wählen.
+
+ Dabei kann zwischen den Labels Ja/Nein und Ok/Abbrechen gewählt werden.
+
+ <b>Hinweis:</b> Es können nur geschlossene Fragen gestellt werden. Dialoge
+ müssen also immer mit Ja oder Nein beantwortbar sein oder auf Okay und
+ Abbrechen passen.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Text |  |    Fenstertext |
+| _Title |  |   Fenstertitel |
+| _Labels |  |  Label der Buttons |
+
+
+
+
+
 ### Goal_DestroySoldiers (_PlayerA, _PlayerB, _Amount)
 
 Ein beliebiger Spieler muss Soldaten eines anderen Spielers zerstören.
