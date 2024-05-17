@@ -219,6 +219,25 @@ Prüft, ob der Spieler befördert werden kann.
 
 
 
+### API.UnlockTitleForPlayer (_PlayerID, _KnightTitle)
+
+Diese Funktion ermöglicht das sichere Entsperren eines gesperrten Titels.
+
+ <p><b>Alias:</b> UnlockTitleForPlayer</p>
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  Zielpartei |
+| _KnightTitle | <span class="type">number</span> |  Titel zum Entsperren |
+
+
+
+
+
 ### InitKnightTitleTables ()
 
 Diese Funktion muss entweder in der QSB modifiziert oder sowohl im globalen
