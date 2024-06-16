@@ -62,6 +62,58 @@ Aufträge können über das Skript erstellt werden.
  <li><a href="modules.QSB_1_Requester.QSB_1_Requester.html">(1) Requester</a></li>
  </ul>
 
+### QuestLog.GetQuestTypeCaption (_QuestType, _Quest)
+
+Returns the caption of the quest in the quest log.
+
+ This overwrite allows to define custom string tables instead of the
+ scheme dictated by the game.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestType |  |  integer Type of quest |
+| _Quest |  |  table Quest |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| - | string Text String table text |
+
+
+
+
+### Wrapped_GetStringTableText (_QuestIndex, _MessageKey)
+
+Returns the string table text of the quest.
+
+ This overwrite allows to define custom string tables instead of the
+ scheme dictated by the game.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _QuestIndex |  |  integer Index of quest |
+| _MessageKey |  |  string String table key of message |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| - | string Text String table text |
+
+
+
+
 ### QSB.SegmentResult
 
 Die Abschlussarten eines Quest Segment.
@@ -277,6 +329,11 @@ Erzeugt aus einer Table mit Daten eine Reihe von Nachrichten, die nach
  Diese Funktion ist geeignet um längere Quest-Dialoge zu konfigurieren!
 
  <b>Alias</b>: QuestDialog
+
+ <b>Wichtiger Hinweis</b>
+ Da es bei der Nutzung dieser Funktion zu dem Fehler mit dem Meldungsstau kommen
+ kann, wird hier empfohlen eher das Dialog System zu verwendet, da es dort nicht
+ dazu kommen kann..
 
  Einzelne Parameter pro Eintrag:
  <ul>
