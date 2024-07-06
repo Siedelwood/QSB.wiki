@@ -511,3 +511,19 @@ Diese Funktion muss entweder in der QSB modifiziert oder sowohl im globalen
 </ul>
 
 
+
+### ModuleKnightTitleRequirements.Global:UnlockTitleForPlayer (_PlayerID, _KnightTitle)
+
+Entsperrt einen gesperrten Titel für den Spieler.
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |  Zielpartei |
+| _KnightTitle | <span class="type">number</span> |  Titel zum Entsperren |
+
+
+
+
