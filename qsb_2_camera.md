@@ -64,7 +64,7 @@ Fokusiert die Kamera auf dem Entity.
 
 
 <pre class="example"><span class="comment">-- Zentriert die Kamera über dem Entity mit dem Skriptnamen "HansWurst".
-</span>API.FocusCameraOnKnight(<span class="string">"HansWurst"</span>, -<span class="number">45</span>, <span class="number">0.2</span>);</pre>
+</span>API.FocusCameraOnEntity(<span class="string">"HansWurst"</span>, -<span class="number">45</span>, <span class="number">0.2</span>);</pre>
 
 
 </ul>

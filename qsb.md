@@ -1863,6 +1863,17 @@ Deaktiviert das automatische Speichern der History Edition.
 
 
 
+**Beispiel:**
+<ul>
+
+
+<pre class="example">HE-Quicksave deaktivieren: API.DisableAutomaticQuickSave(<span class="keyword">true</span>)&lt;br&gt;
+HE-Quicksave aktivieren: API.DisableAutomaticQuickSave(<span class="keyword">false</span>)</pre>
+
+
+</ul>
+
+
 
 ### API.DisableLoading (_Flag)
 

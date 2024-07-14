@@ -1,33 +1,22 @@
 # Module <code>tqsb_x_acomp</code>
-Fügt einen optionalen Gebäudeschalter hinzu.
- Der Index bestimmt, welcher
- der beiden möglichen Buttons verwendet wird.</p>
+Gibt die ID des kontrollierenden Spielers zurück.
+ Der erste als menschlich
+ definierte Spieler wird als kontrollierender Spieler angenommen.</p>
 
-<p> Mit dieser Funktion können zwei ungenutzte Buttons im Gebäudemenu mit einer
- Funktionalität versehen werden. Es obliegt dem Mapper für welche Gebäude
- der Button angezeigt wird und welche Funktion er hat. Es ist nicht möglich
- Kosten im Tooltip anzuzeigen.</p>
+<p> <p><b>Alias:</b> PlayerGetPlayerID</p>
 
-<p> Jeder Button kann immer nur mit einer Aktion versehen werden. Soll die
- Aktion für verschiedene Gebäudetypen unterschiedlich sein, muss in der
- Aktion eine Fallunterscheidung durchgeführt werden.</p>
+### API.AddFlights (_Cutscene)
 
-<p> Ein optionaler Button benötigt immer drei Funktionen:
+Erzeugt die Funktionen zur Erstellung von Flights in einer Cutsceme und
+ bindet sie an die Cutscene.  Diese Funktion muss vor dem Start einer
+ Cutscene aufgerufen werden um Flights hinzuzufügen.
  <ul>
- <li>Action: Steuert, was der Button tut.</li>
- <li>Tooltip: Steuert, welcher Beschreibungstext angezeigt wird.</li>
- <li>Update: Steuert, wann und wie der Button angezeigt wird.</li>
+ <li><a href="#AF">AF</a></li>
  </ul>
- Alle drei Funktionen erhalten die ID des Buttons und die ID des Gebäudes,
- das gerade selektiert ist.</p>
 
-<p> <b>QSB:</b> API.AddBuildingButton(_Action, _Tooltip, _Update)
+ <b>Alias</b>: AddFlights
 
-### API.RemoveCustomBuildingButton (_Index)
-
-Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
-
- <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
+ <b>QSB:</b> API.AddCutscenePages(_Cutscene)
 
 
 
@@ -35,50 +24,34 @@ Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Index | <span class="type">number</span> |  Index des Buttons |
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene Definition |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">function</span> | <a href="#AF">AF</a> |
 
 
 
 
-**Beispiel:**
-<ul>
+### API.CutsceneStart (_Cutscene)
 
+Startet eine Cutscene.
 
-<pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
-</span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
+ Die einzelnen Flights einer Cutscene werden als CS-Dateien definiert.
 
+ Eine Cutscene besteht aus den einzelnen Kameraflügen, also Flights, und
+ speziellen Feldern, mit denen weitere Einstellungen gemacht werden können.
+ Siehe dazu auch das Briefing System für einen Vergleich.
 
-</ul>
+ Die Funktion gibt die ID der Cutscene zurück, mit der geprüft werden kann,
+ ob die Cutscene beendet ist.
 
+ <b>Alias</b>: StartCutscene
 
-
-### API.UseBreedSheeps (_Flag)
-
-Erlaube oder verbiete dem Spieler Schafe zu züchten.
-
- Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
-
- <b>QSB:</b> API.ActivateSheepBreeding(_Flag)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Flag | <span class="type">boolean</span> |  Schafzucht aktiv/inaktiv |
-
-
-
-
-
-### API.UseBreedCattle (_Flag)
-
-Erlaube oder verbiete dem Spieler Kühe zu züchten.
-
- Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
-
- <b>QSB:</b> API.ActivateCattleBreeding(_Flag)
+ <b>QSB:</b> API.StartCutscene(_Cutscene, _Name, _PlayerID)
 
 
 
@@ -86,52 +59,14 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Flag | <span class="type">boolean</span> |  Kuhzucht aktiv/inaktiv |
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene table |
 
 
+**Rückgabe:**
 
-
-
-### API.SetSheepBabyMode (_Flag)
-
-Aktiviert oder deaktiviert den "Baby Mode" für Schafe.
-
- Ist der Modus aktiv, werden neu gekaufte Tiere mit 40% ihrer Große erzeugt
- und wachseln allmählich heran. Dies ist nur kosmetisch und hat keinen
- Einfluss auf ihre Funktion.
-
- <b>QSB:</b> API.ConfigureSheepBreeding(_Data)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Flag | <span class="type">boolean</span> |  Baby Mode aktivieren/deaktivieren |
-
-
-
-
-
-### API.SetCattleBabyMode (_Flag)
-
-Aktiviert oder deaktiviert den "Baby Mode" für Kühe.
-
- Ist der Modus aktiv, werden neu gekaufte Tiere mit 40% ihrer Große erzeugt
- und wachseln allmählich heran. Dies ist nur kosmetisch und hat keinen
- Einfluss auf ihre Funktion.
-
- <b>QSB:</b> API.ConfigureCattleBreeding(_Data)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Flag | <span class="type">boolean</span> |  Baby Mode aktivieren/deaktivieren |
-
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Cutscene |
 
 
 
@@ -639,21 +574,280 @@ Setzt das Portrait eines Spielers.
 
 
 
-### API.GetControllingPlayer ()
+### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
 
-Gibt die ID des kontrollierenden Spielers zurück.  Der erste als menschlich
- definierte Spieler wird als kontrollierender Spieler angenommen.
+Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
+ sie als Liste zurück.
 
- <p><b>Alias:</b> PlayerGetPlayerID</p>
+ <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
+ <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
+| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
+| _Territory | <span class="type">number</span> |  Zielterritorium |
 
 
 
 
-**Rückgabe:**
+**Beispiel:**
+<ul>
 
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | PlayerID |
+
+<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
+
+
+</ul>
+
+
+
+### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
+
+Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
+ der beiden möglichen Buttons verwendet wird.
+
+ Mit dieser Funktion können zwei ungenutzte Buttons im Gebäudemenu mit einer
+ Funktionalität versehen werden. Es obliegt dem Mapper für welche Gebäude
+ der Button angezeigt wird und welche Funktion er hat. Es ist nicht möglich
+ Kosten im Tooltip anzuzeigen.
+
+ Jeder Button kann immer nur mit einer Aktion versehen werden. Soll die
+ Aktion für verschiedene Gebäudetypen unterschiedlich sein, muss in der
+ Aktion eine Fallunterscheidung durchgeführt werden.
+
+ Ein optionaler Button benötigt immer drei Funktionen:
+ <ul>
+ <li>Action: Steuert, was der Button tut.</li>
+ <li>Tooltip: Steuert, welcher Beschreibungstext angezeigt wird.</li>
+ <li>Update: Steuert, wann und wie der Button angezeigt wird.</li>
+ </ul>
+ Alle drei Funktionen erhalten die ID des Buttons und die ID des Gebäudes,
+ das gerade selektiert ist.
+
+ <b>QSB:</b> API.AddBuildingButton(_Action, _Tooltip, _Update)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Index | <span class="type">number</span> |  Index des Buttons |
+| _Action | <span class="type">function</span> |  Aktion des Buttons |
+| _Tooltip | <span class="type">function</span> |  Tooltip Control |
+| _Update | <span class="type">function</span> |  Button Update |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Aktion
+</span><span class="keyword">function</span> ExampleButtonAction(_WidgetID, _BuildingID)
+    GUI.AddNote(<span class="string">"Hier passiert etwas!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Tooltip
+</span><span class="keyword">function</span> ExampleButtonTooltip(_WidgetID, _BuildingID)
+    UserSetTextNormal(<span class="string">"Beschreibung"</span>, <span class="string">"Das ist die Beschreibung!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Update
+</span><span class="keyword">function</span> ExampleButtonUpdate(_WidgetID, _BuildingID)
+    SetIcon(_WidgetID, {<span class="number">1</span>, <span class="number">1</span>});
+<span class="keyword">end</span>
+
+<span class="comment">-- Beispiel für einen einfachen Button, der immer angezeigt wird, das Bild
+</span><span class="comment">-- eines Apfels trägt und eine Nachricht anzeigt.
+</span>API.AddCustomBuildingButton(<span class="number">1</span>, ExampleButtonAction, ExampleButtonTooltip, ExampleButtonUpdate);</pre>
+
+
+</ul>
+
+
+
+### API.RemoveCustomBuildingButton (_Index)
+
+Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
+
+ <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Index | <span class="type">number</span> |  Index des Buttons |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
+</span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
+
+
+</ul>
+
+
+
+### API.TravelingSalesmanCreate (_Description)
+
+Erstellt einen fahrender Händler mit zufälligen Angeboten.
+
+ Soll immer das selbe angeboten werden, darf es nur genauso viele Angebote
+ geben, wie als Maximum gesetzt wird.
+
+ Es kann mehr als einen fahrender Händler auf der Map geben.
+
+ <h5>Angebote</h5>
+ Es können Waren, Soldaten oder Entertainer angeboten werden. Aus allen
+ definierten Angeboten werden zufällig Angebote in der angegebenen Mange
+ ausgesucht und gesetzt.
+
+ <h5>Routen</h5>
+ Um die Route anzugeben, wird ein Name eingegeben. Es werden alle fortlaufend
+ nummerierte Punkte mit diesem Namen gesucht. Alternativ kann auch eine
+ Liste von Punkten angegeben werden. Es muss mindestens 2 Punkte geben.
+
+ <b>Alias</b>: TravelingSalesmanActivate
+
+ <b>QSB:</b> API.InitHarbor(_PlayerID, ...)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des Händlers |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="keyword">local</span> TraderDescription = {
+    PlayerID   = <span class="number">2</span>,       <span class="comment">-- Partei des Hafen
+</span>    Path       = <span class="string">"SH2WP"</span>, <span class="comment">-- Pfad (auch als Table einzelner Punkte möglich)
+</span>    Duration   = <span class="number">150</span>,     <span class="comment">-- Ankerzeit in Sekunden (Standard: 360)
+</span>    Interval   = <span class="number">3</span>,       <span class="comment">-- Monate zwischen zwei Anfarten (Standard: 2)
+</span>    OfferCount = <span class="number">4</span>,       <span class="comment">-- Anzahl Angebote (1 bis 4) (Standard: 4)
+</span>    NoIce      = <span class="keyword">true</span>,    <span class="comment">-- Schiff kommt nicht im Winter (Standard: false)
+</span>    Offers = {
+        <span class="comment">-- Angebot, Menge
+</span>        {<span class="string">"G_Gems"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Iron"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Beer"</span>, <span class="number">2</span>},
+        {<span class="string">"G_Stone"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Sheep"</span>, <span class="number">1</span>},
+        {<span class="string">"G_Cheese"</span>, <span class="number">2</span>},
+        {<span class="string">"G_Milk"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Grain"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Broom"</span>, <span class="number">2</span>},
+        {<span class="string">"U_CatapultCart"</span>, <span class="number">1</span>},
+        {<span class="string">"U_MilitarySword"</span>, <span class="number">3</span>},
+        {<span class="string">"U_MilitaryBow"</span>, <span class="number">3</span>}
+    },
+};
+API.TravelingSalesmanCreate(TraderDescription);</pre>
+
+
+</ul>
+
+
+
+### API.UseBreedSheeps (_Flag)
+
+Erlaube oder verbiete dem Spieler Schafe zu züchten.
+
+ Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
+
+ <b>QSB:</b> API.ActivateSheepBreeding(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Schafzucht aktiv/inaktiv |
+
+
+
+
+
+### API.UseBreedCattle (_Flag)
+
+Erlaube oder verbiete dem Spieler Kühe zu züchten.
+
+ Die Zucht wird immer synchron für alle Spieler erlaubt oder verboten.
+
+ <b>QSB:</b> API.ActivateCattleBreeding(_Flag)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Kuhzucht aktiv/inaktiv |
+
+
+
+
+
+### API.SetSheepBabyMode (_Flag)
+
+Aktiviert oder deaktiviert den "Baby Mode" für Schafe.
+
+ Ist der Modus aktiv, werden neu gekaufte Tiere mit 40% ihrer Große erzeugt
+ und wachseln allmählich heran. Dies ist nur kosmetisch und hat keinen
+ Einfluss auf ihre Funktion.
+
+ <b>QSB:</b> API.ConfigureSheepBreeding(_Data)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Baby Mode aktivieren/deaktivieren |
+
+
+
+
+
+### API.SetCattleBabyMode (_Flag)
+
+Aktiviert oder deaktiviert den "Baby Mode" für Kühe.
+
+ Ist der Modus aktiv, werden neu gekaufte Tiere mit 40% ihrer Große erzeugt
+ und wachseln allmählich heran. Dies ist nur kosmetisch und hat keinen
+ Einfluss auf ihre Funktion.
+
+ <b>QSB:</b> API.ConfigureCattleBreeding(_Data)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Flag | <span class="type">boolean</span> |  Baby Mode aktivieren/deaktivieren |
+
 
 
 
@@ -1072,167 +1266,12 @@ Aktiviert oder deaktiviert die automatische Speicherung der History Edition.
 
 
 
-
-### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
-
-Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
- sie als Liste zurück.
-
- <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
- <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
-| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
-| _Territory | <span class="type">number</span> |  Zielterritorium |
-
-
-
-
 **Beispiel:**
 <ul>
 
 
-<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
-
-
-</ul>
-
-
-
-### API.AddFlights (_Cutscene)
-
-Erzeugt die Funktionen zur Erstellung von Flights in einer Cutsceme und
- bindet sie an die Cutscene.  Diese Funktion muss vor dem Start einer
- Cutscene aufgerufen werden um Flights hinzuzufügen.
- <ul>
- <li><a href="#AF">AF</a></li>
- </ul>
-
- <b>Alias</b>: AddFlights
-
- <b>QSB:</b> API.AddCutscenePages(_Cutscene)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene Definition |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">function</span> | <a href="#AF">AF</a> |
-
-
-
-
-### API.CutsceneStart (_Cutscene)
-
-Startet eine Cutscene.
-
- Die einzelnen Flights einer Cutscene werden als CS-Dateien definiert.
-
- Eine Cutscene besteht aus den einzelnen Kameraflügen, also Flights, und
- speziellen Feldern, mit denen weitere Einstellungen gemacht werden können.
- Siehe dazu auch das Briefing System für einen Vergleich.
-
- Die Funktion gibt die ID der Cutscene zurück, mit der geprüft werden kann,
- ob die Cutscene beendet ist.
-
- <b>Alias</b>: StartCutscene
-
- <b>QSB:</b> API.StartCutscene(_Cutscene, _Name, _PlayerID)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene table |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | ID der Cutscene |
-
-
-
-
-### API.TravelingSalesmanCreate (_Description)
-
-Erstellt einen fahrender Händler mit zufälligen Angeboten.
-
- Soll immer das selbe angeboten werden, darf es nur genauso viele Angebote
- geben, wie als Maximum gesetzt wird.
-
- Es kann mehr als einen fahrender Händler auf der Map geben.
-
- <h5>Angebote</h5>
- Es können Waren, Soldaten oder Entertainer angeboten werden. Aus allen
- definierten Angeboten werden zufällig Angebote in der angegebenen Mange
- ausgesucht und gesetzt.
-
- <h5>Routen</h5>
- Um die Route anzugeben, wird ein Name eingegeben. Es werden alle fortlaufend
- nummerierte Punkte mit diesem Namen gesucht. Alternativ kann auch eine
- Liste von Punkten angegeben werden. Es muss mindestens 2 Punkte geben.
-
- <b>Alias</b>: TravelingSalesmanActivate
-
- <b>QSB:</b> API.InitHarbor(_PlayerID, ...)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des Händlers |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> TraderDescription = {
-    PlayerID   = <span class="number">2</span>,       <span class="comment">-- Partei des Hafen
-</span>    Path       = <span class="string">"SH2WP"</span>, <span class="comment">-- Pfad (auch als Table einzelner Punkte möglich)
-</span>    Duration   = <span class="number">150</span>,     <span class="comment">-- Ankerzeit in Sekunden (Standard: 360)
-</span>    Interval   = <span class="number">3</span>,       <span class="comment">-- Monate zwischen zwei Anfarten (Standard: 2)
-</span>    OfferCount = <span class="number">4</span>,       <span class="comment">-- Anzahl Angebote (1 bis 4) (Standard: 4)
-</span>    NoIce      = <span class="keyword">true</span>,    <span class="comment">-- Schiff kommt nicht im Winter (Standard: false)
-</span>    Offers = {
-        <span class="comment">-- Angebot, Menge
-</span>        {<span class="string">"G_Gems"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Iron"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Beer"</span>, <span class="number">2</span>},
-        {<span class="string">"G_Stone"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Sheep"</span>, <span class="number">1</span>},
-        {<span class="string">"G_Cheese"</span>, <span class="number">2</span>},
-        {<span class="string">"G_Milk"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Grain"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Broom"</span>, <span class="number">2</span>},
-        {<span class="string">"U_CatapultCart"</span>, <span class="number">1</span>},
-        {<span class="string">"U_MilitarySword"</span>, <span class="number">3</span>},
-        {<span class="string">"U_MilitaryBow"</span>, <span class="number">3</span>}
-    },
-};
-API.TravelingSalesmanCreate(TraderDescription);</pre>
+<pre class="example">HE-Quicksave deaktivieren: API.DisableAutomaticQuickSave(<span class="keyword">true</span>)&lt;br&gt;
+HE-Quicksave aktivieren: API.DisableAutomaticQuickSave(<span class="keyword">false</span>)</pre>
 
 
 </ul>
