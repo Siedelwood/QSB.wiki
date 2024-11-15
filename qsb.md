@@ -539,7 +539,7 @@ Konstanten der Spielversionen
 
 
 
-### API.ActivateDebugMode (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell)
+### API.ActivateDebugMode (_CheckAtRun, _TraceQuests, _DevelopingCheats, _DevelopingShell, _LogLevel)
 
 Aktiviert oder deaktiviert Optionen des Debug Mode.
 
@@ -667,6 +667,7 @@ Aktiviert oder deaktiviert Optionen des Debug Mode.
 | _TraceQuests | <span class="type">boolean</span> |       Quest Trace an/aus |
 | _DevelopingCheats | <span class="type">boolean</span> |  Cheats an/aus |
 | _DevelopingShell | <span class="type">boolean</span> |   Eingabeaufforderung an/aus |
+| _LogLevel | <span class="type">numbern</span> |          Loggt informationen aus dem Script je größer die Zahl desto mehr unbedeutende Infos werden geloggt |
 
 
 
