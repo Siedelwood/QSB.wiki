@@ -815,6 +815,8 @@ Erstellt einen fahrender Händler mit zufälligen Angeboten.
 </span>    Interval   = <span class="number">3</span>,       <span class="comment">-- Monate zwischen zwei Anfarten (Standard: 2)
 </span>    OfferCount = <span class="number">4</span>,       <span class="comment">-- Anzahl Angebote (1 bis 4) (Standard: 4)
 </span>    NoIce      = <span class="keyword">true</span>,    <span class="comment">-- Schiff kommt nicht im Winter (Standard: false)
+</span>    OldHarbor  = <span class="keyword">true</span>,     <span class="comment">-- Optional, Angebote werden mit Verlassen des Schiffs wieder entfernt (Standard: false)
+</span>    Name       = <span class="string">"Route1"</span>, <span class="comment">-- Optional, Pro Hafen kann nur eine Route diesen Namen haben. Wird zum Entfernen und Verändern von Routen benutzt.
 </span>    Offers = {
         <span class="comment">-- Angebot, Menge
 </span>        {<span class="string">"G_Gems"</span>, <span class="number">5</span>},
