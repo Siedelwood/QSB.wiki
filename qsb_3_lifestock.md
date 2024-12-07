@@ -50,8 +50,8 @@ Erlaube oder verbiete dem Spieler Kühe zu züchten.
 <ul>
 
 
-<pre class="example"><span class="comment">-- Es können keine Kühe gezüchtet werden
-</span>API.ActivateCattleBreeding(<span class="keyword">false</span>);</pre>
+<pre class="example"><span class="comment">-- Kuhaufzucht ist erlaubt
+</span>API.ActivateSheepBreeding(<span class="keyword">true</span>);</pre>
 
 
 </ul>
@@ -70,7 +70,7 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Flag | <span class="type">boolean</span> |  Schafzucht aktiv/inaktiv |
+| _Flag | <span class="type">boolean</span> |  Schafszucht aktiv/inaktiv |
 
 
 
@@ -79,8 +79,8 @@ Erlaube oder verbiete dem Spieler Schafe zu züchten.
 <ul>
 
 
-<pre class="example"><span class="comment">-- Schafsaufzucht ist erlaubt
-</span>API.ActivateSheepBreeding(<span class="keyword">true</span>);</pre>
+<pre class="example"><span class="comment">-- Es können keine Schafe gezüchtet werden
+</span>API.ActivateCattleBreeding(<span class="keyword">false</span>);</pre>
 
 
 </ul>
