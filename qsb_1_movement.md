@@ -179,6 +179,8 @@ Bewegt ein Entity relativ zu einer Position.
  Das Ziel gilt als erreicht, sobald sich das Entity nicht mehr bewegt. Dann
  wird das Event QSB.ScriptEvents.EntityArrived geworfen.
 
+<p><b>Alias:</b> API.MoveToPosition</p>
+
 
 
 **Parameter:**

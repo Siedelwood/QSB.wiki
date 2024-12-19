@@ -4,6 +4,25 @@ Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
  <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
  <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
 
+### API.SetEntityOrientation (_Entity, _Orientation)
+
+Setzt die Ausrichtung des Entity.
+
+ <b>Alias</b>: SetOrientation
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |   Entity (Scriptname oder ID) |
+| _Orientation | <span class="type">number</span> |  Neue Ausrichtung |
+
+
+
+
+
 ### API.UseBreedSheeps (_Flag)
 
 Erlaube oder verbiete dem Spieler Schafe zu züchten.
