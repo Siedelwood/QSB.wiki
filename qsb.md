@@ -4548,6 +4548,42 @@ Der Spieler muss eine bestimmte Menge einer Ware erreichen.
 
 
 
+### Goal_GoodTributeClaim (_Territory, _PlayerID, _Cost, _Periode, _Time, _StartMsg, _SuccessMsg, _FailMsg, _HowOften, _OtherOwner, _Abort)
+
+Erlaubt es dem Spieler ein Territorium zu "mieten".
+
+ Zerstört der Spieler den Außenposten, schlägt der Quest fehl und das
+ Territorium wird an den Vermieter übergeben. Wenn der Spieler die Pacht
+ nicht bezahlt, geht der Besitz an den Vermieter über.
+
+ Die Zeit zum Bezahlen des Tributes muss immer kleiner sein als die
+ Wiederholungsperiode.
+
+ <b>Hinweis</b>: Je mehr Zeit sich der Spieler lässt um den Tribut zu
+ begleichen, desto mehr wird sich der Start der nächsten Periode verzögern.
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Territory |  |   Name des Territorium |
+| _PlayerID |  |    PlayerID des Zahlungsanforderer |
+| _Cost |  |        Menge an Gold |
+| _Periode |  |     Zahlungsperiode in Sekunden |
+| _Time |  |        Zeitbegrenzung in Sekunden |
+| _StartMsg |  |    Vorschlagnachricht |
+| _SuccessMsg |  |  Erfolgsnachricht |
+| _FailMsg |  |     Fehlschlagnachricht |
+| _HowOften |  |    Anzahl an Zahlungen (0 = endlos) |
+| _OtherOwner |  |  Eroberung durch Dritte beendet Quest |
+| _Abort |  |       Nach nichtbezahlen abbrechen |
+
+
+
+
+
 ### Goal_InstantFailure ()
 
 Der Quest schlägt sofort fehl.
