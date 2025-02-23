@@ -2996,7 +2996,7 @@ Bestimmt den Winkel zwischen zwei Punkten.  Es können Entity-IDs,
 
 
 
-### API.GetCirclePosition (_Target, _Distance, _Angle)
+### API.GetCirclePosition (_Target, _Distance, _Angle, __BuildingRealPos)
 
 Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
 
@@ -3005,9 +3005,10 @@ Gibt eine Position auf einer Kreisbahn um einen Punkt zurück.
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Target |  |           Entity oder Position |
-| _Distance | <span class="type">number</span> |         Entfernung um das Zentrum |
-| _Angle | <span class="type">number</span> |            Winkel auf dem Kreis |
+| _Target |  |              Entity oder Position |
+| _Distance | <span class="type">number</span> |            Entfernung um das Zentrum |
+| _Angle | <span class="type">number</span> |               Winkel auf dem Kreis |
+| __BuildingRealPos | <span class="type">bool</span> |    Optional: Gebäudemitte statt Gebäudeeingang |
 
 
 **Rückgabe:**
