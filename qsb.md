@@ -2596,6 +2596,30 @@ Setzt die Gesundheit des Entity.  Optional kann die Gesundheit relativ zur
 
 ### API.GetEntityHealth (_Entity)
 
+Gibt die absolute Gesundheit des Entity zurück.
+
+ <b>Alias</b>: GetHealth
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |  Entity (Scriptname oder ID) |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | Aktuelle Gesundheit |
+
+
+
+
+### API.GetEntityRelativeHealth (_Entity)
+
 Gibt die relative Gesundheit des Entity zurück.
 
  <b>Hinweis</b>: Der Wert wird als Prozentwert zurückgegeben. Das bedeutet,
@@ -2614,7 +2638,7 @@ Gibt die relative Gesundheit des Entity zurück.
 
 | Typ | Beschreibung |
 |---|---|
-| <span class="type">number</span> | Aktuelle Gesundheit |
+| <span class="type">number</span> | Aktuelle Gesundheit in Prozent |
 
 
 
