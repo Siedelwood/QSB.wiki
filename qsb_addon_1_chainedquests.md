@@ -1,4 +1,4 @@
-# Module <code>qsb_jelumar_addon_1_chainedquests</code>
+# Module <code>qsb_addon_1_chainedquests</code>
 Dieses Addon erlaubt es Questketten zu erzeugen
  <b>Vorausgesetzte Module:</b>
  <ul>

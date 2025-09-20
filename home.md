@@ -98,12 +98,18 @@ Vorsicht: Die hier aufgeführten Funktionen sind nur dann in der QSB enthalten, 
 
 Im folgenden wird noch die Dokumentation der Addons aufgelistet. Diese werden von den jeweiligen Erstellern gepflegt und werden nicht von dem QSB-Team geprüft. Bei problemen mit diesen Addons bitte an den Ersteller wenden.
 
-[Addon (1) EMXHookLibrary](https://github.com/Siedelwood/QSB/wiki/qsb_eisenmonoxid_addon_1_emxhooklibrary)
+[Addon (3) Questketten](https://github.com/Siedelwood/QSB/wiki/qsb_addon_1_chainedquests)
  
  
-[Addon (2) HuntableLifestock](https://github.com/Siedelwood/QSB/wiki/qsb_eisenmonoxid_addon_2_huntablelifestock)
+[Addon (1) EMXHookLibrary](https://github.com/Siedelwood/QSB/wiki/qsb_addon_1_emxhooklibrary)
  
  
-[Addon (3) Questketten](https://github.com/Siedelwood/QSB/wiki/qsb_jelumar_addon_1_chainedquests)
+[Addon (1) Roter Prinz](https://github.com/Siedelwood/QSB/wiki/qsb_addon_1_redprince)
+ 
+ 
+[Addon (2) Böse Helden](https://github.com/Siedelwood/QSB/wiki/qsb_addon_2_evilheroes)
+ 
+ 
+[Addon (2) HuntableLifestock](https://github.com/Siedelwood/QSB/wiki/qsb_addon_2_huntablelifestock)
  
  

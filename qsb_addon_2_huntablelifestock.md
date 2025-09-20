@@ -1,4 +1,4 @@
-# Module <code>qsb_eisenmonoxid_addon_2_huntablelifestock</code>
+# Module <code>qsb_addon_2_huntablelifestock</code>
 Dieses Addon erlaubt es Jägern Weidetiere zu jagen
  <b>Vorausgesetzte Module:</b>
  <ul>
