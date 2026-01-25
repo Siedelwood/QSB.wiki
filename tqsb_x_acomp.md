@@ -1,9 +1,144 @@
 # Module <code>tqsb_x_acomp</code>
-Gibt die ID des kontrollierenden Spielers zurück.
- Der erste als menschlich
- definierte Spieler wird als kontrollierender Spieler angenommen.</p>
+Erzeugt die Funktionen zur Erstellung von Flights in einer Cutsceme und
+ bindet sie an die Cutscene.
+ Diese Funktion muss vor dem Start einer
+ Cutscene aufgerufen werden um Flights hinzuzufügen.
+ <ul>
+ <li><a href="#AF">AF</a></li>
+ </ul></p>
 
-<p> <p><b>Alias:</b> PlayerGetPlayerID</p>
+<p> <b>Alias</b>: AddFlights</p>
+
+<p> <b>QSB:</b> API.AddCutscenePages(_Cutscene)
+
+### API.CutsceneStart (_Cutscene)
+
+Startet eine Cutscene.
+
+ Die einzelnen Flights einer Cutscene werden als CS-Dateien definiert.
+
+ Eine Cutscene besteht aus den einzelnen Kameraflügen, also Flights, und
+ speziellen Feldern, mit denen weitere Einstellungen gemacht werden können.
+ Siehe dazu auch das Briefing System für einen Vergleich.
+
+ Die Funktion gibt die ID der Cutscene zurück, mit der geprüft werden kann,
+ ob die Cutscene beendet ist.
+
+ <b>Alias</b>: StartCutscene
+
+ <b>QSB:</b> API.StartCutscene(_Cutscene, _Name, _PlayerID)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene table |
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | ID der Cutscene |
+
+
+
+
+### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
+
+Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
+ der beiden möglichen Buttons verwendet wird.
+
+ Mit dieser Funktion können zwei ungenutzte Buttons im Gebäudemenu mit einer
+ Funktionalität versehen werden. Es obliegt dem Mapper für welche Gebäude
+ der Button angezeigt wird und welche Funktion er hat. Es ist nicht möglich
+ Kosten im Tooltip anzuzeigen.
+
+ Jeder Button kann immer nur mit einer Aktion versehen werden. Soll die
+ Aktion für verschiedene Gebäudetypen unterschiedlich sein, muss in der
+ Aktion eine Fallunterscheidung durchgeführt werden.
+
+ Ein optionaler Button benötigt immer drei Funktionen:
+ <ul>
+ <li>Action: Steuert, was der Button tut.</li>
+ <li>Tooltip: Steuert, welcher Beschreibungstext angezeigt wird.</li>
+ <li>Update: Steuert, wann und wie der Button angezeigt wird.</li>
+ </ul>
+ Alle drei Funktionen erhalten die ID des Buttons und die ID des Gebäudes,
+ das gerade selektiert ist.
+
+ <b>QSB:</b> API.AddBuildingButton(_Action, _Tooltip, _Update)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Index | <span class="type">number</span> |  Index des Buttons |
+| _Action | <span class="type">function</span> |  Aktion des Buttons |
+| _Tooltip | <span class="type">function</span> |  Tooltip Control |
+| _Update | <span class="type">function</span> |  Button Update |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Aktion
+</span><span class="keyword">function</span> ExampleButtonAction(_WidgetID, _BuildingID)
+    GUI.AddNote(<span class="string">"Hier passiert etwas!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Tooltip
+</span><span class="keyword">function</span> ExampleButtonTooltip(_WidgetID, _BuildingID)
+    UserSetTextNormal(<span class="string">"Beschreibung"</span>, <span class="string">"Das ist die Beschreibung!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Update
+</span><span class="keyword">function</span> ExampleButtonUpdate(_WidgetID, _BuildingID)
+    SetIcon(_WidgetID, {<span class="number">1</span>, <span class="number">1</span>});
+<span class="keyword">end</span>
+
+<span class="comment">-- Beispiel für einen einfachen Button, der immer angezeigt wird, das Bild
+</span><span class="comment">-- eines Apfels trägt und eine Nachricht anzeigt.
+</span>API.AddCustomBuildingButton(<span class="number">1</span>, ExampleButtonAction, ExampleButtonTooltip, ExampleButtonUpdate);</pre>
+
+
+</ul>
+
+
+
+### API.RemoveCustomBuildingButton (_Index)
+
+Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
+
+ <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Index | <span class="type">number</span> |  Index des Buttons |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
+</span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
+
+
+</ul>
+
+
 
 ### API.UseBreedSheeps (_Flag)
 
@@ -89,18 +224,47 @@ Aktiviert oder deaktiviert den "Baby Mode" für Kühe.
 
 
 
-### API.AddFlights (_Cutscene)
+### API.GetControllingPlayer ()
 
-Erzeugt die Funktionen zur Erstellung von Flights in einer Cutsceme und
- bindet sie an die Cutscene.  Diese Funktion muss vor dem Start einer
- Cutscene aufgerufen werden um Flights hinzuzufügen.
- <ul>
- <li><a href="#AF">AF</a></li>
- </ul>
+Gibt die ID des kontrollierenden Spielers zurück.  Der erste als menschlich
+ definierte Spieler wird als kontrollierender Spieler angenommen.
 
- <b>Alias</b>: AddFlights
+ <p><b>Alias:</b> PlayerGetPlayerID</p>
 
- <b>QSB:</b> API.AddCutscenePages(_Cutscene)
+
+
+
+**Rückgabe:**
+
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | PlayerID |
+
+
+
+
+### API.TravelingSalesmanCreate (_Description)
+
+Erstellt einen fahrender Händler mit zufälligen Angeboten.
+
+ Soll immer das selbe angeboten werden, darf es nur genauso viele Angebote
+ geben, wie als Maximum gesetzt wird.
+
+ Es kann mehr als einen fahrender Händler auf der Map geben.
+
+ <h5>Angebote</h5>
+ Es können Waren, Soldaten oder Entertainer angeboten werden. Aus allen
+ definierten Angeboten werden zufällig Angebote in der angegebenen Mange
+ ausgesucht und gesetzt.
+
+ <h5>Routen</h5>
+ Um die Route anzugeben, wird ein Name eingegeben. Es werden alle fortlaufend
+ nummerierte Punkte mit diesem Namen gesucht. Alternativ kann auch eine
+ Liste von Punkten angegeben werden. Es muss mindestens 2 Punkte geben.
+
+ <b>Alias</b>: TravelingSalesmanActivate
+
+ <b>QSB:</b> API.InitHarbor(_PlayerID, ...)
 
 
 
@@ -108,50 +272,44 @@ Erzeugt die Funktionen zur Erstellung von Flights in einer Cutsceme und
 
 | Name | Typ | Beschreibung |
 |---|---|---|
-| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene Definition |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">function</span> | <a href="#AF">AF</a> |
+| _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des Händlers |
 
 
 
 
-### API.CutsceneStart (_Cutscene)
-
-Startet eine Cutscene.
-
- Die einzelnen Flights einer Cutscene werden als CS-Dateien definiert.
-
- Eine Cutscene besteht aus den einzelnen Kameraflügen, also Flights, und
- speziellen Feldern, mit denen weitere Einstellungen gemacht werden können.
- Siehe dazu auch das Briefing System für einen Vergleich.
-
- Die Funktion gibt die ID der Cutscene zurück, mit der geprüft werden kann,
- ob die Cutscene beendet ist.
-
- <b>Alias</b>: StartCutscene
-
- <b>QSB:</b> API.StartCutscene(_Cutscene, _Name, _PlayerID)
+**Beispiel:**
+<ul>
 
 
+<pre class="example"><span class="keyword">local</span> TraderDescription = {
+    PlayerID   = <span class="number">2</span>,       <span class="comment">-- Partei des Hafen
+</span>    Path       = <span class="string">"SH2WP"</span>, <span class="comment">-- Pfad (auch als Table einzelner Punkte möglich)
+</span>    Duration   = <span class="number">150</span>,     <span class="comment">-- Ankerzeit in Sekunden (Standard: 360)
+</span>    Interval   = <span class="number">3</span>,       <span class="comment">-- Monate zwischen zwei Anfarten (Standard: 2)
+</span>    OfferCount = <span class="number">4</span>,       <span class="comment">-- Anzahl Angebote (1 bis 4) (Standard: 4)
+</span>    NoIce      = <span class="keyword">true</span>,    <span class="comment">-- Schiff kommt nicht im Winter (Standard: false)
+</span>    OldHarbor  = <span class="keyword">true</span>,     <span class="comment">-- Optional, Angebote werden mit Verlassen des Schiffs wieder entfernt (Standard: false)
+</span>    Name       = <span class="string">"Route1"</span>, <span class="comment">-- Optional, Pro Hafen kann nur eine Route diesen Namen haben. Wird zum Entfernen und Verändern von Routen benutzt.
+</span>    Offers = {
+        <span class="comment">-- Angebot, Menge
+</span>        {<span class="string">"G_Gems"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Iron"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Beer"</span>, <span class="number">2</span>},
+        {<span class="string">"G_Stone"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Sheep"</span>, <span class="number">1</span>},
+        {<span class="string">"G_Cheese"</span>, <span class="number">2</span>},
+        {<span class="string">"G_Milk"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Grain"</span>, <span class="number">5</span>},
+        {<span class="string">"G_Broom"</span>, <span class="number">2</span>},
+        {<span class="string">"U_CatapultCart"</span>, <span class="number">1</span>},
+        {<span class="string">"U_MilitarySword"</span>, <span class="number">3</span>},
+        {<span class="string">"U_MilitaryBow"</span>, <span class="number">3</span>}
+    },
+};
+API.TravelingSalesmanCreate(TraderDescription);</pre>
 
-**Parameter:**
 
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Cutscene | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Cutscene table |
-
-
-**Rückgabe:**
-
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | ID der Cutscene |
-
+</ul>
 
 
 
@@ -673,100 +831,6 @@ Errechnet eine Position relativ im angegebenen Winkel und Position zur
 
 
 
-### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
-
-Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
- der beiden möglichen Buttons verwendet wird.
-
- Mit dieser Funktion können zwei ungenutzte Buttons im Gebäudemenu mit einer
- Funktionalität versehen werden. Es obliegt dem Mapper für welche Gebäude
- der Button angezeigt wird und welche Funktion er hat. Es ist nicht möglich
- Kosten im Tooltip anzuzeigen.
-
- Jeder Button kann immer nur mit einer Aktion versehen werden. Soll die
- Aktion für verschiedene Gebäudetypen unterschiedlich sein, muss in der
- Aktion eine Fallunterscheidung durchgeführt werden.
-
- Ein optionaler Button benötigt immer drei Funktionen:
- <ul>
- <li>Action: Steuert, was der Button tut.</li>
- <li>Tooltip: Steuert, welcher Beschreibungstext angezeigt wird.</li>
- <li>Update: Steuert, wann und wie der Button angezeigt wird.</li>
- </ul>
- Alle drei Funktionen erhalten die ID des Buttons und die ID des Gebäudes,
- das gerade selektiert ist.
-
- <b>QSB:</b> API.AddBuildingButton(_Action, _Tooltip, _Update)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Index | <span class="type">number</span> |  Index des Buttons |
-| _Action | <span class="type">function</span> |  Aktion des Buttons |
-| _Tooltip | <span class="type">function</span> |  Tooltip Control |
-| _Update | <span class="type">function</span> |  Button Update |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="comment">-- Aktion
-</span><span class="keyword">function</span> ExampleButtonAction(_WidgetID, _BuildingID)
-    GUI.AddNote(<span class="string">"Hier passiert etwas!"</span>);
-<span class="keyword">end</span>
-<span class="comment">-- Tooltip
-</span><span class="keyword">function</span> ExampleButtonTooltip(_WidgetID, _BuildingID)
-    UserSetTextNormal(<span class="string">"Beschreibung"</span>, <span class="string">"Das ist die Beschreibung!"</span>);
-<span class="keyword">end</span>
-<span class="comment">-- Update
-</span><span class="keyword">function</span> ExampleButtonUpdate(_WidgetID, _BuildingID)
-    SetIcon(_WidgetID, {<span class="number">1</span>, <span class="number">1</span>});
-<span class="keyword">end</span>
-
-<span class="comment">-- Beispiel für einen einfachen Button, der immer angezeigt wird, das Bild
-</span><span class="comment">-- eines Apfels trägt und eine Nachricht anzeigt.
-</span>API.AddCustomBuildingButton(<span class="number">1</span>, ExampleButtonAction, ExampleButtonTooltip, ExampleButtonUpdate);</pre>
-
-
-</ul>
-
-
-
-### API.RemoveCustomBuildingButton (_Index)
-
-Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
-
- <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Index | <span class="type">number</span> |  Index des Buttons |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
-</span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
-
-
-</ul>
-
-
-
 ### API.AddHotKey (_Key, _Description)
 
 Fügt eine Beschreibung zu einem selbst gewählten Hotkey hinzu.
@@ -1267,75 +1331,5 @@ Setzt das Portrait eines Spielers.
 | _Portrait | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.4">string</a> |  Name des Models |
 
 
-
-
-
-### API.TravelingSalesmanCreate (_Description)
-
-Erstellt einen fahrender Händler mit zufälligen Angeboten.
-
- Soll immer das selbe angeboten werden, darf es nur genauso viele Angebote
- geben, wie als Maximum gesetzt wird.
-
- Es kann mehr als einen fahrender Händler auf der Map geben.
-
- <h5>Angebote</h5>
- Es können Waren, Soldaten oder Entertainer angeboten werden. Aus allen
- definierten Angeboten werden zufällig Angebote in der angegebenen Mange
- ausgesucht und gesetzt.
-
- <h5>Routen</h5>
- Um die Route anzugeben, wird ein Name eingegeben. Es werden alle fortlaufend
- nummerierte Punkte mit diesem Namen gesucht. Alternativ kann auch eine
- Liste von Punkten angegeben werden. Es muss mindestens 2 Punkte geben.
-
- <b>Alias</b>: TravelingSalesmanActivate
-
- <b>QSB:</b> API.InitHarbor(_PlayerID, ...)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Description | <a class="type" href="https://www.lua.org/manual/5.1/manual.html#5.5">table</a> |  Definition des Händlers |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="keyword">local</span> TraderDescription = {
-    PlayerID   = <span class="number">2</span>,       <span class="comment">-- Partei des Hafen
-</span>    Path       = <span class="string">"SH2WP"</span>, <span class="comment">-- Pfad (auch als Table einzelner Punkte möglich)
-</span>    Duration   = <span class="number">150</span>,     <span class="comment">-- Ankerzeit in Sekunden (Standard: 360)
-</span>    Interval   = <span class="number">3</span>,       <span class="comment">-- Monate zwischen zwei Anfarten (Standard: 2)
-</span>    OfferCount = <span class="number">4</span>,       <span class="comment">-- Anzahl Angebote (1 bis 4) (Standard: 4)
-</span>    NoIce      = <span class="keyword">true</span>,    <span class="comment">-- Schiff kommt nicht im Winter (Standard: false)
-</span>    OldHarbor  = <span class="keyword">true</span>,     <span class="comment">-- Optional, Angebote werden mit Verlassen des Schiffs wieder entfernt (Standard: false)
-</span>    Name       = <span class="string">"Route1"</span>, <span class="comment">-- Optional, Pro Hafen kann nur eine Route diesen Namen haben. Wird zum Entfernen und Verändern von Routen benutzt.
-</span>    Offers = {
-        <span class="comment">-- Angebot, Menge
-</span>        {<span class="string">"G_Gems"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Iron"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Beer"</span>, <span class="number">2</span>},
-        {<span class="string">"G_Stone"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Sheep"</span>, <span class="number">1</span>},
-        {<span class="string">"G_Cheese"</span>, <span class="number">2</span>},
-        {<span class="string">"G_Milk"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Grain"</span>, <span class="number">5</span>},
-        {<span class="string">"G_Broom"</span>, <span class="number">2</span>},
-        {<span class="string">"U_CatapultCart"</span>, <span class="number">1</span>},
-        {<span class="string">"U_MilitarySword"</span>, <span class="number">3</span>},
-        {<span class="string">"U_MilitaryBow"</span>, <span class="number">3</span>}
-    },
-};
-API.TravelingSalesmanCreate(TraderDescription);</pre>
-
-
-</ul>
 
 
