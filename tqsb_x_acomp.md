@@ -46,100 +46,6 @@ Startet eine Cutscene.
 
 
 
-### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
-
-Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
- der beiden möglichen Buttons verwendet wird.
-
- Mit dieser Funktion können zwei ungenutzte Buttons im Gebäudemenu mit einer
- Funktionalität versehen werden. Es obliegt dem Mapper für welche Gebäude
- der Button angezeigt wird und welche Funktion er hat. Es ist nicht möglich
- Kosten im Tooltip anzuzeigen.
-
- Jeder Button kann immer nur mit einer Aktion versehen werden. Soll die
- Aktion für verschiedene Gebäudetypen unterschiedlich sein, muss in der
- Aktion eine Fallunterscheidung durchgeführt werden.
-
- Ein optionaler Button benötigt immer drei Funktionen:
- <ul>
- <li>Action: Steuert, was der Button tut.</li>
- <li>Tooltip: Steuert, welcher Beschreibungstext angezeigt wird.</li>
- <li>Update: Steuert, wann und wie der Button angezeigt wird.</li>
- </ul>
- Alle drei Funktionen erhalten die ID des Buttons und die ID des Gebäudes,
- das gerade selektiert ist.
-
- <b>QSB:</b> API.AddBuildingButton(_Action, _Tooltip, _Update)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Index | <span class="type">number</span> |  Index des Buttons |
-| _Action | <span class="type">function</span> |  Aktion des Buttons |
-| _Tooltip | <span class="type">function</span> |  Tooltip Control |
-| _Update | <span class="type">function</span> |  Button Update |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="comment">-- Aktion
-</span><span class="keyword">function</span> ExampleButtonAction(_WidgetID, _BuildingID)
-    GUI.AddNote(<span class="string">"Hier passiert etwas!"</span>);
-<span class="keyword">end</span>
-<span class="comment">-- Tooltip
-</span><span class="keyword">function</span> ExampleButtonTooltip(_WidgetID, _BuildingID)
-    UserSetTextNormal(<span class="string">"Beschreibung"</span>, <span class="string">"Das ist die Beschreibung!"</span>);
-<span class="keyword">end</span>
-<span class="comment">-- Update
-</span><span class="keyword">function</span> ExampleButtonUpdate(_WidgetID, _BuildingID)
-    SetIcon(_WidgetID, {<span class="number">1</span>, <span class="number">1</span>});
-<span class="keyword">end</span>
-
-<span class="comment">-- Beispiel für einen einfachen Button, der immer angezeigt wird, das Bild
-</span><span class="comment">-- eines Apfels trägt und eine Nachricht anzeigt.
-</span>API.AddCustomBuildingButton(<span class="number">1</span>, ExampleButtonAction, ExampleButtonTooltip, ExampleButtonUpdate);</pre>
-
-
-</ul>
-
-
-
-### API.RemoveCustomBuildingButton (_Index)
-
-Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
-
- <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Index | <span class="type">number</span> |  Index des Buttons |
-
-
-
-
-**Beispiel:**
-<ul>
-
-
-<pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
-</span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
-
-
-</ul>
-
-
-
 ### API.UseBreedSheeps (_Flag)
 
 Erlaube oder verbiete dem Spieler Schafe zu züchten.
@@ -224,21 +130,53 @@ Aktiviert oder deaktiviert den "Baby Mode" für Kühe.
 
 
 
-### API.GetControllingPlayer ()
+### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
 
-Gibt die ID des kontrollierenden Spielers zurück.  Der erste als menschlich
- definierte Spieler wird als kontrollierender Spieler angenommen.
+Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
+ sie als Liste zurück.
 
- <p><b>Alias:</b> PlayerGetPlayerID</p>
+ <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
+ <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
+| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
+| _Territory | <span class="type">number</span> |  Zielterritorium |
 
 
 
 
-**Rückgabe:**
+**Beispiel:**
+<ul>
 
-| Typ | Beschreibung |
-|---|---|
-| <span class="type">number</span> | PlayerID |
+
+<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
+
+
+</ul>
+
+
+
+### API.SetEntityOrientation (_Entity, _Orientation)
+
+Setzt die Ausrichtung des Entity.
+
+ <b>Alias</b>: SetOrientation
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Entity |  |   Entity (Scriptname oder ID) |
+| _Orientation | <span class="type">number</span> |  Neue Ausrichtung |
+
 
 
 
@@ -313,53 +251,21 @@ API.TravelingSalesmanCreate(TraderDescription);</pre>
 
 
 
-### API.GetEntitiesOfCategoryInTerritory (_PlayerID, _Category, _Territory)
+### API.GetControllingPlayer ()
 
-Ermittelt alle Entities in der Kategorie auf dem Territorium und gibt
- sie als Liste zurück.
+Gibt die ID des kontrollierenden Spielers zurück.  Der erste als menschlich
+ definierte Spieler wird als kontrollierender Spieler angenommen.
 
- <b>QSB:</b> API.SearchEntitiesOfCategoryInTerritory(_Territory, _Category, _PlayerID)
- <p><b>Alias:</b> GetEntitiesOfCategoryInTerritory</p>
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _PlayerID | <span class="type">number</span> |     PlayerID [0-8] oder -1 für alle |
-| _Category | <span class="type">number</span> |   Kategorie, der die Entities angehören |
-| _Territory | <span class="type">number</span> |  Zielterritorium |
+ <p><b>Alias:</b> PlayerGetPlayerID</p>
 
 
 
 
-**Beispiel:**
-<ul>
+**Rückgabe:**
 
-
-<pre class="example"><span class="keyword">local</span> Found = API.GetEntitiesOfCategoryInTerritory(<span class="number">1</span>, EntityCategories.Hero, <span class="number">5</span>)</pre>
-
-
-</ul>
-
-
-
-### API.SetEntityOrientation (_Entity, _Orientation)
-
-Setzt die Ausrichtung des Entity.
-
- <b>Alias</b>: SetOrientation
-
-
-
-**Parameter:**
-
-| Name | Typ | Beschreibung |
-|---|---|---|
-| _Entity |  |   Entity (Scriptname oder ID) |
-| _Orientation | <span class="type">number</span> |  Neue Ausrichtung |
-
+| Typ | Beschreibung |
+|---|---|
+| <span class="type">number</span> | PlayerID |
 
 
 
@@ -825,6 +731,100 @@ Errechnet eine Position relativ im angegebenen Winkel und Position zur
 <pre class="example"><span class="keyword">local</span> RelativePostion = API.GetRelativePosition(<span class="string">"pos1"</span>, <span class="number">1000</span>, <span class="number">32</span>);
 
 <span class="keyword">local</span> RelativePostion = API.GetRelativePosition(<span class="string">"pos1"</span>, <span class="number">1000</span>, <span class="number">32</span>, <span class="keyword">true</span>);</pre>
+
+
+</ul>
+
+
+
+### API.AddCustomBuildingButton (_Index, _Action, _Tooltip, _Update)
+
+Fügt einen optionalen Gebäudeschalter hinzu.  Der Index bestimmt, welcher
+ der beiden möglichen Buttons verwendet wird.
+
+ Mit dieser Funktion können zwei ungenutzte Buttons im Gebäudemenu mit einer
+ Funktionalität versehen werden. Es obliegt dem Mapper für welche Gebäude
+ der Button angezeigt wird und welche Funktion er hat. Es ist nicht möglich
+ Kosten im Tooltip anzuzeigen.
+
+ Jeder Button kann immer nur mit einer Aktion versehen werden. Soll die
+ Aktion für verschiedene Gebäudetypen unterschiedlich sein, muss in der
+ Aktion eine Fallunterscheidung durchgeführt werden.
+
+ Ein optionaler Button benötigt immer drei Funktionen:
+ <ul>
+ <li>Action: Steuert, was der Button tut.</li>
+ <li>Tooltip: Steuert, welcher Beschreibungstext angezeigt wird.</li>
+ <li>Update: Steuert, wann und wie der Button angezeigt wird.</li>
+ </ul>
+ Alle drei Funktionen erhalten die ID des Buttons und die ID des Gebäudes,
+ das gerade selektiert ist.
+
+ <b>QSB:</b> API.AddBuildingButton(_Action, _Tooltip, _Update)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Index | <span class="type">number</span> |  Index des Buttons |
+| _Action | <span class="type">function</span> |  Aktion des Buttons |
+| _Tooltip | <span class="type">function</span> |  Tooltip Control |
+| _Update | <span class="type">function</span> |  Button Update |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Aktion
+</span><span class="keyword">function</span> ExampleButtonAction(_WidgetID, _BuildingID)
+    GUI.AddNote(<span class="string">"Hier passiert etwas!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Tooltip
+</span><span class="keyword">function</span> ExampleButtonTooltip(_WidgetID, _BuildingID)
+    UserSetTextNormal(<span class="string">"Beschreibung"</span>, <span class="string">"Das ist die Beschreibung!"</span>);
+<span class="keyword">end</span>
+<span class="comment">-- Update
+</span><span class="keyword">function</span> ExampleButtonUpdate(_WidgetID, _BuildingID)
+    SetIcon(_WidgetID, {<span class="number">1</span>, <span class="number">1</span>});
+<span class="keyword">end</span>
+
+<span class="comment">-- Beispiel für einen einfachen Button, der immer angezeigt wird, das Bild
+</span><span class="comment">-- eines Apfels trägt und eine Nachricht anzeigt.
+</span>API.AddCustomBuildingButton(<span class="number">1</span>, ExampleButtonAction, ExampleButtonTooltip, ExampleButtonUpdate);</pre>
+
+
+</ul>
+
+
+
+### API.RemoveCustomBuildingButton (_Index)
+
+Entfernt den optionalen Gebäudeschalter mit dem angegebenen Index.
+
+ <b>QSB:</b> API.RemoveCustomBuildingButton(_Index)
+
+
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+|---|---|---|
+| _Index | <span class="type">number</span> |  Index des Buttons |
+
+
+
+
+**Beispiel:**
+<ul>
+
+
+<pre class="example"><span class="comment">-- Entfernt die Konfiguration für Button 1
+</span>API.RemoveCustomBuildingButton(<span class="number">1</span>);</pre>
 
 
 </ul>
